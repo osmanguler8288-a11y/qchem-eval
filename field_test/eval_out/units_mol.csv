@@ -1,0 +1,5 @@
+run_id,mol_id,max_neighbors,n_units,n_bad,n_ok,n_undefined,n_lost,n_new,n_absent,worst_bond,mol_label
+BARQIV/mn20,BARQIV,20,13,0,10,3,0,0,3,,ok
+TISHEI/mn100,TISHEI,100,13,4,7,2,1,0,2,Ti1-C9,bad
+TISHEI/mn20,TISHEI,20,13,1,10,2,1,0,2,Ti1-C9,bad
+XUYCAV/mn20,XUYCAV,20,13,0,9,4,0,0,4,,ok

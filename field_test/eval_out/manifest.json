@@ -1,0 +1,35 @@
+{
+  "schema_version": "0.1",
+  "generated_at": "2026-11-27T23:08:21",
+  "generator": "eval_table.py",
+  "config": "eval_config.json",
+  "protocol": {
+    "electronic_structure": "PBE1PBE/def2TZVP EmpiricalDispersion=GD3BJ 5D 7F int(ultrafine) scf=(tight,xqc) nosymm",
+    "qtaim": "Multiwfn_noGUI, 输入序列 2 2 3 8 0 7 0 -10 q",
+    "mlip": "eq2_31M_ec4_allmd.pt (EqV2 with direct forces, job eq2s_...)",
+    "relax": "ASE BFGS, fmax<=0.05 eV/A, 固定 30 A 盒, CPU",
+    "ref_geometry": "tmQM+ High 层级几何（PBE-D3BJ/def2-SVP 优化）",
+    "ref_density": "PBE0-D3BJ/def2-TZVP 单点（本次重算，非 tmQM+ 发布值）"
+  },
+  "severity_thresholds": {
+    "rel_ok_below": 0.05,
+    "rel_bad_from": 0.2,
+    "min_abs_value_for_rel": 0.001,
+    "note": "|rel_dev|<ok → ok；ok..bad → border；>=bad → bad。|value_ref| 小于 min 时 rel_dev 记 NaN，只用 abs_dev 判。阈值暂定，待 tmQM+ Low/Mid 分布标定后替换。"
+  },
+  "rows": {
+    "molecules": 4,
+    "bonds_long": 2288,
+    "atoms_long": 760,
+    "bonds_wide": 172,
+    "labels_bonds": 528,
+    "dist_summary": 12,
+    "pair_bias": 42
+  },
+  "runs": [
+    "TISHEI/mn20",
+    "TISHEI/mn100",
+    "BARQIV/mn20",
+    "XUYCAV/mn20"
+  ]
+}

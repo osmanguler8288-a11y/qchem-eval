@@ -1,0 +1,32 @@
+run_id,mol_id,bond,status,absent_side,old_class,new_class,reason
+HIXYES/mn20,HIXYES,Ti1-Cl3,lost,mlip,data_bug,data_bug,两侧同一份波函数/算在起始几何，与搜索深浅无关
+HIXYES/mn20,HIXYES,Ti1-O4,lost,mlip,data_bug,data_bug,两侧同一份波函数/算在起始几何，与搜索深浅无关
+HIXYES/mn20,HIXYES,Ti1-C27,lost,mlip,data_bug,data_bug,两侧同一份波函数/算在起始几何，与搜索深浅无关
+HIXYES/mn20,HIXYES,Ti1-C29,new,orig,data_bug,data_bug,两侧同一份波函数/算在起始几何，与搜索深浅无关
+COKGIS/mn20,COKGIS,Ti1-C10,lost,mlip,missed_candidate,undetermined,加强后仍不自洽：mlip侧1、orig侧0
+COKGIS/mn20,COKGIS,Ti1-C18,lost,mlip,missed_candidate,undetermined,加强后仍不自洽：mlip侧1、orig侧0
+HUFKOI/mn20,HUFKOI,Ti1-C18,lost,mlip,missed_candidate,confirmed,加强后两侧均自洽，缺失侧仍无此边
+HUFKOI/mn20,HUFKOI,Ti1-C20,new,orig,missed_candidate,confirmed,加强后两侧均自洽，缺失侧仍无此边
+HUFKOI/mn20,HUFKOI,Ti1-C26,new,orig,missed_candidate,confirmed,加强后两侧均自洽，缺失侧仍无此边
+IHORON/mn20,IHORON,Ti1-C34,new,orig,missed_candidate,retracted,加强搜索在orig侧补出了这条边（该侧残差 4->1）→ 原标签是搜索漏点
+IHOSAA/mn20,IHOSAA,Ti1-C14,lost,mlip,missed_candidate,confirmed,加强后两侧均自洽，缺失侧仍无此边
+JOBCIM/mn20,JOBCIM,Ti1-C13,lost,mlip,missed_candidate,confirmed,加强后两侧均自洽，缺失侧仍无此边
+JOBCIM/mn20,JOBCIM,Ti1-C29,lost,mlip,missed_candidate,confirmed,加强后两侧均自洽，缺失侧仍无此边
+MAPHAN/mn20,MAPHAN,Ti1-C11,new,orig,missed_candidate,confirmed,加强后两侧均自洽，缺失侧仍无此边
+MAPHAN/mn20,MAPHAN,Ti1-C14,new,orig,missed_candidate,confirmed,加强后两侧均自洽，缺失侧仍无此边
+MAPHAN/mn20,MAPHAN,Ti1-C20,new,orig,missed_candidate,confirmed,加强后两侧均自洽，缺失侧仍无此边
+PIWNAL/mn20,PIWNAL,Ti1-C4,lost,mlip,missed_candidate,confirmed,加强后两侧均自洽，缺失侧仍无此边
+PIWNAL/mn20,PIWNAL,Ti1-C7,lost,mlip,missed_candidate,confirmed,加强后两侧均自洽，缺失侧仍无此边
+QIFWUZ/mn20,QIFWUZ,C33-Ti49,lost,mlip,missed_candidate,confirmed,加强后两侧均自洽，缺失侧仍无此边
+QIFWUZ/mn20,QIFWUZ,C27-Ti49,new,orig,missed_candidate,confirmed,加强后两侧均自洽，缺失侧仍无此边
+QIFWUZ/mn20,QIFWUZ,C37-Ti49,new,orig,missed_candidate,confirmed,加强后两侧均自洽，缺失侧仍无此边
+QIFWUZ/mn20,QIFWUZ,C41-Ti49,new,orig,missed_candidate,confirmed,加强后两侧均自洽，缺失侧仍无此边
+TISHEI/mn100,TISHEI,Ti1-C9,lost,mlip,missed_candidate,undetermined,缺 deep 产物，无法复核
+TISHEI/mn20,TISHEI,Ti1-C9,lost,mlip,undetermined,confirmed,加强后两侧均自洽，缺失侧仍无此边
+WILDON/mn20,WILDON,Ti1-C38,lost,mlip,missed_candidate,confirmed,加强后两侧均自洽，缺失侧仍无此边
+WILDON/mn20,WILDON,Ti1-C28,new,orig,undetermined,confirmed,加强后两侧均自洽，缺失侧仍无此边
+YUPCIV/mn20,YUPCIV,Ti1-C7,lost,mlip,missed_candidate,undetermined,缺 deep 产物，无法复核
+YUPCIV/mn20,YUPCIV,Ti1-C12,lost,mlip,missed_candidate,undetermined,缺 deep 产物，无法复核
+YUPCIV/mn20,YUPCIV,Ti1-C15,lost,mlip,missed_candidate,undetermined,缺 deep 产物，无法复核
+YUPCIV/mn20,YUPCIV,Ti1-C11,new,orig,missed_candidate,undetermined,缺 deep 产物，无法复核
+ZIHDUR/mn20,ZIHDUR,Ti1-C5,new,orig,missed_candidate,undetermined,缺 deep 产物，无法复核

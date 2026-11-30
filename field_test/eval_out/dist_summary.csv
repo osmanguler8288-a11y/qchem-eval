@@ -1,0 +1,13 @@
+run_id,mol_id,max_neighbors,descriptor,n,p50_rel,p90_rel,max_rel,n_bad,n_border,n_ok,n_lost
+TISHEI/mn20,TISHEI,20,density_alpha,30,0.0132,0.0874,0.2641,2,3,25,1
+TISHEI/mn20,TISHEI,20,lap_e_density,30,0.0236,0.1136,0.2686,3,6,21,1
+TISHEI/mn20,TISHEI,20,e_loc_func,30,0.0002,0.0432,0.2978,2,1,27,1
+TISHEI/mn100,TISHEI,100,density_alpha,28,0.0209,0.1301,0.6733,1,10,17,3
+TISHEI/mn100,TISHEI,100,lap_e_density,28,0.0373,0.2204,0.6520,5,8,15,3
+TISHEI/mn100,TISHEI,100,e_loc_func,28,0.0010,0.0546,0.7655,1,2,25,3
+BARQIV/mn20,BARQIV,20,density_alpha,53,0.0143,0.1480,0.4617,4,3,46,0
+BARQIV/mn20,BARQIV,20,lap_e_density,53,0.0254,0.1298,0.4616,3,5,45,0
+BARQIV/mn20,BARQIV,20,e_loc_func,53,0.0003,0.1862,0.5256,6,3,44,0
+XUYCAV/mn20,XUYCAV,20,density_alpha,61,0.0056,0.0169,0.0449,0,0,61,0
+XUYCAV/mn20,XUYCAV,20,lap_e_density,61,0.0091,0.0298,0.0713,0,3,58,0
+XUYCAV/mn20,XUYCAV,20,e_loc_func,61,0.0001,0.0003,0.0218,0,0,61,0

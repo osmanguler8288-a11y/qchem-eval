@@ -1,0 +1,32 @@
+run_id,mol_id,bond,bond_std,status,missing_side,nearest_cp_belongs_to,d_mid_A,same_bond,ph_residual,ph_ok,value_ref,pred_value_mlip,code,verdict
+COKGIS/mn20,COKGIS,Ti1-C10,Ti1-C10,lost,mlip,Ti1-C11,0.671,0,2,0,+0.15096,+0.13566,far,附近 0.6Å 内没有 BCP，且该侧PH不自洽(2) → 待定
+COKGIS/mn20,COKGIS,Ti1-C18,Ti1-C18,lost,mlip,Ti1-C19,0.737,0,2,0,+0.14619,+0.13128,far,附近 0.6Å 内没有 BCP，且该侧PH不自洽(2) → 待定
+HIXYES/mn20,HIXYES,Ti1-Cl3,Ti1-Cl3,lost,mlip,Ti1-Cl3,0.081,1,-1,0,+0.23037,+0.21118,same,★ 就近BCP就是本键 → 配对判据挡住了真BCP
+HIXYES/mn20,HIXYES,Ti1-O4,Ti1-O4,lost,mlip,Ti1-O4,0.037,1,-1,0,+0.68032,+0.65842,same,★ 就近BCP就是本键 → 配对判据挡住了真BCP
+HIXYES/mn20,HIXYES,Ti1-C27,Ti1-C27,lost,mlip,Ti1-C27,0.036,1,-1,0,+0.14912,+0.13969,same,★ 就近BCP就是本键 → 配对判据挡住了真BCP
+HUFKOI/mn20,HUFKOI,Ti1-C18,Ti1-C18,lost,mlip,Ti1-C20,0.621,0,2,0,+0.14063,+0.11122,far,附近 0.6Å 内没有 BCP，且该侧PH不自洽(2) → 待定
+IHOSAA/mn20,IHOSAA,Ti1-C14,Ti1-C14,lost,mlip,Ti1-C12,0.653,0,2,0,+0.12595,+0.10882,far,附近 0.6Å 内没有 BCP，且该侧PH不自洽(2) → 待定
+JOBCIM/mn20,JOBCIM,Ti1-C13,Ti1-C13,lost,mlip,Ti1-C12,0.637,0,3,0,+0.13392,+0.11168,far,附近 0.6Å 内没有 BCP，且该侧PH不自洽(3) → 待定
+JOBCIM/mn20,JOBCIM,Ti1-C29,Ti1-C29,lost,mlip,Ti1-C28,0.637,0,3,0,+0.13392,+0.11168,far,附近 0.6Å 内没有 BCP，且该侧PH不自洽(3) → 待定
+PIWNAL/mn20,PIWNAL,Ti1-C4,Ti1-C4,lost,mlip,Ti1-C3,0.675,0,-1,0,+0.14723,+0.13619,far,附近 0.6Å 内没有 BCP，且该侧PH不自洽(-1) → 待定
+PIWNAL/mn20,PIWNAL,Ti1-C7,Ti1-C7,lost,mlip,Ti1-C3,0.735,0,-1,0,+0.14730,+0.13330,far,附近 0.6Å 内没有 BCP，且该侧PH不自洽(-1) → 待定
+QIFWUZ/mn20,QIFWUZ,C33-Ti49,C33-Ti49,lost,mlip,C31-Ti49,0.717,0,0,0,+0.13518,+0.10812,far,附近 0.6Å 内没有 BCP，且该侧PH不自洽(0) → 待定
+TISHEI/mn100,TISHEI,Ti1-C9,Ti1-C9,lost,mlip,Ti1-C7,1.114,0,0,0,+0.12822,+0.07416,far,附近 0.6Å 内没有 BCP，且该侧PH不自洽(0) → 待定
+TISHEI/mn20,TISHEI,Ti1-C9,Ti1-C9,lost,mlip,Ti1-C7,1.167,0,0,0,+0.12822,+0.11034,far,附近 0.6Å 内没有 BCP，且该侧PH不自洽(0) → 待定
+WILDON/mn20,WILDON,Ti1-C38,Ti1-C38,lost,mlip,Ti1-C46,0.677,0,0,0,+0.13883,+0.11231,far,附近 0.6Å 内没有 BCP，且该侧PH不自洽(0) → 待定
+YUPCIV/mn20,YUPCIV,Ti1-C7,Ti1-C7,lost,mlip,Ti1-C8,0.565,0,0,0,+0.14477,+0.14097,other_ph,✗ 属于Ti1-C8，本键BCP确实不在列表，但PH不自洽(0) → 搜索不可信
+YUPCIV/mn20,YUPCIV,Ti1-C12,Ti1-C12,lost,mlip,Ti1-C11,0.807,0,0,0,+0.13657,+0.12951,far,附近 0.6Å 内没有 BCP，且该侧PH不自洽(0) → 待定
+YUPCIV/mn20,YUPCIV,Ti1-C15,Ti1-C15,lost,mlip,Ti1-C11,0.608,0,0,0,+0.13643,+0.13788,far,附近 0.6Å 内没有 BCP，且该侧PH不自洽(0) → 待定
+HIXYES/mn20,HIXYES,Ti1-C29,Ti1-C29,new,orig,Ti1-C31,0.699,0,-1,0,,,far,附近 0.6Å 内没有 BCP，且该侧PH不自洽(-1) → 待定
+HUFKOI/mn20,HUFKOI,Ti1-C20,Ti1-C20,new,orig,Ti1-C18,0.640,0,0,0,,,far,附近 0.6Å 内没有 BCP，且该侧PH不自洽(0) → 待定
+HUFKOI/mn20,HUFKOI,Ti1-C26,Ti1-C26,new,orig,Ti1-C34,0.747,0,0,0,,,far,附近 0.6Å 内没有 BCP，且该侧PH不自洽(0) → 待定
+IHORON/mn20,IHORON,Ti1-C34,Ti1-C34,new,orig,Ti1-C36,0.648,0,4,0,,,far,附近 0.6Å 内没有 BCP，且该侧PH不自洽(4) → 待定
+MAPHAN/mn20,MAPHAN,Ti1-C11,Ti1-C11,new,orig,Ti1-C4,0.678,0,3,0,,,far,附近 0.6Å 内没有 BCP，且该侧PH不自洽(3) → 待定
+MAPHAN/mn20,MAPHAN,Ti1-C14,Ti1-C14,new,orig,Ti1-C13,0.673,0,3,0,,,far,附近 0.6Å 内没有 BCP，且该侧PH不自洽(3) → 待定
+MAPHAN/mn20,MAPHAN,Ti1-C20,Ti1-C20,new,orig,Ti1-C13,0.678,0,3,0,,,far,附近 0.6Å 内没有 BCP，且该侧PH不自洽(3) → 待定
+QIFWUZ/mn20,QIFWUZ,C27-Ti49,C27-Ti49,new,orig,C35-Ti49,0.700,0,0,0,,,far,附近 0.6Å 内没有 BCP，且该侧PH不自洽(0) → 待定
+QIFWUZ/mn20,QIFWUZ,C37-Ti49,C37-Ti49,new,orig,C45-Ti49,0.654,0,0,0,,,far,附近 0.6Å 内没有 BCP，且该侧PH不自洽(0) → 待定
+QIFWUZ/mn20,QIFWUZ,C41-Ti49,C41-Ti49,new,orig,C43-Ti49,0.684,0,0,0,,,far,附近 0.6Å 内没有 BCP，且该侧PH不自洽(0) → 待定
+WILDON/mn20,WILDON,Ti1-C28,Ti1-C28,new,orig,Ti1-C36,0.586,0,1,1,,,other,✗ 属于Ti1-C36，本键BCP确实不在列表，该侧PH自洽 → 真消失
+YUPCIV/mn20,YUPCIV,Ti1-C11,Ti1-C11,new,orig,Ti1-C12,0.486,0,0,0,,,other_ph,✗ 属于Ti1-C12，本键BCP确实不在列表，但PH不自洽(0) → 搜索不可信
+ZIHDUR/mn20,ZIHDUR,Ti1-C5,Ti1-C5,new,orig,Ti1-C4,0.693,0,0,0,,,far,附近 0.6Å 内没有 BCP，且该侧PH不自洽(0) → 待定

@@ -1,0 +1,5 @@
+run_id,mol_id,n_atoms,max_neighbors,geom_tag,geom_rmsd_A,geom_med_disp_A,geom_max_disp_A,n_disp_gt_0p1A,e_ref_ha,e_mlip_ha,de_ha,de_kcal,n_bcp_ref,n_bcp_mlip,n_bcp_paired,n_bcp_lost,n_bcp_new,topology_changed,n_atom_cp_ref,n_atom_cp_mlip
+TISHEI/mn20,TISHEI,26,20,MLIP relax (training setting),0.0462,0.0271,0.1166,1,-2580.21258709,-2580.20996012,0.00262697,1.6484,31,30,30,1,0,1,26,26
+TISHEI/mn100,TISHEI,26,100,"MLIP relax (all edges, out of training distribution)",0.2314,0.2049,0.4460,24,-2580.21258709,-2580.18743516,0.02515193,15.7831,31,28,28,3,0,1,26,26
+BARQIV/mn20,BARQIV,45,20,MLIP relax (training setting),0.0929,0.0769,0.2767,10,-2714.29769544,-2714.29579209,0.00190335,1.1944,53,53,53,0,0,0,45,45
+XUYCAV/mn20,XUYCAV,55,20,MLIP relax (training setting),0.0077,0.0065,0.0244,0,-3285.14344258,-3285.14574908,-0.00230650,-1.4474,61,61,61,0,0,0,55,55

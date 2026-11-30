@@ -1,0 +1,7 @@
+method,ap,score_sd_across_seeds,blind_folds
+LR 逻辑回归,0.4119,0.0,0
+RF 随机森林,0.3823,0.0078,0
+GBDT（XGBoost 同类）,0.4239,0.0079,0
+MLP 2×8,0.3157,0.0207,0
+XGBoost,0.3518,0.0094,0
+rule:tuned（折内调参）,0.3849,0.0,0

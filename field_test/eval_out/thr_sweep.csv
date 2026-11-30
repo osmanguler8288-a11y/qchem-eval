@@ -1,0 +1,61 @@
+descriptor,bad_from,level,budget,method,n_units,n_bad,cost,n_caught,recall,n_miss,efficiency,ap
+lap_e_density,0.1,bond,0.1,rule:U1 按元素对,41,11,4,3,0.2727,8,0.75,0.5129
+lap_e_density,0.1,bond,0.1,rule:U2 1/|lap_mlip|,41,11,4,4,0.3636,7,1.0,0.6715
+lap_e_density,0.1,bond,0.1,rule:U3 长键 r_mlip,41,11,4,4,0.3636,7,1.0,0.6996
+lap_e_density,0.1,bond,0.1,score:U6 r_mlip/|lap|,41,11,4,4,0.3636,7,1.0,0.6715
+lap_e_density,0.1,bond,0.1,oracle,41,11,4,4,0.3636,7,1.0,1.0
+lap_e_density,0.15,bond,0.1,rule:U1 按元素对,41,5,4,2,0.4,3,0.5,0.4237
+lap_e_density,0.15,bond,0.1,rule:U2 1/|lap_mlip|,41,5,4,4,0.8,1,1.0,0.8244
+lap_e_density,0.15,bond,0.1,rule:U3 长键 r_mlip,41,5,4,4,0.8,1,1.0,0.8244
+lap_e_density,0.15,bond,0.1,score:U6 r_mlip/|lap|,41,5,4,4,0.8,1,1.0,0.8244
+lap_e_density,0.15,bond,0.1,oracle,41,5,4,4,0.8,1,1.0,1.0
+lap_e_density,0.2,bond,0.1,rule:U1 按元素对,41,5,4,2,0.4,3,0.5,0.4237
+lap_e_density,0.2,bond,0.1,rule:U2 1/|lap_mlip|,41,5,4,4,0.8,1,1.0,0.8244
+lap_e_density,0.2,bond,0.1,rule:U3 长键 r_mlip,41,5,4,4,0.8,1,1.0,0.8244
+lap_e_density,0.2,bond,0.1,score:U6 r_mlip/|lap|,41,5,4,4,0.8,1,1.0,0.8244
+lap_e_density,0.2,bond,0.1,oracle,41,5,4,4,0.8,1,1.0,1.0
+lap_e_density,0.3,bond,0.1,rule:U1 按元素对,41,2,4,1,0.5,1,0.25,0.225
+lap_e_density,0.3,bond,0.1,rule:U2 1/|lap_mlip|,41,2,4,2,1.0,0,0.5,1.0
+lap_e_density,0.3,bond,0.1,rule:U3 长键 r_mlip,41,2,4,2,1.0,0,0.5,1.0
+lap_e_density,0.3,bond,0.1,score:U6 r_mlip/|lap|,41,2,4,2,1.0,0,0.5,1.0
+lap_e_density,0.3,bond,0.1,oracle,41,2,4,2,1.0,0,0.5,1.0
+density_alpha,0.1,bond,0.1,rule:U1 按元素对,41,6,4,2,0.3333,4,0.5,0.477
+density_alpha,0.1,bond,0.1,rule:U2 1/|lap_mlip|,41,6,4,4,0.6667,2,1.0,0.7606
+density_alpha,0.1,bond,0.1,rule:U3 长键 r_mlip,41,6,4,4,0.6667,2,1.0,0.7581
+density_alpha,0.1,bond,0.1,score:U6 r_mlip/|lap|,41,6,4,4,0.6667,2,1.0,0.7581
+density_alpha,0.1,bond,0.1,oracle,41,6,4,4,0.6667,2,1.0,1.0
+density_alpha,0.15,bond,0.1,rule:U1 按元素对,41,4,4,2,0.5,2,0.5,0.4833
+density_alpha,0.15,bond,0.1,rule:U2 1/|lap_mlip|,41,4,4,4,1.0,0,1.0,1.0
+density_alpha,0.15,bond,0.1,rule:U3 长键 r_mlip,41,4,4,4,1.0,0,1.0,1.0
+density_alpha,0.15,bond,0.1,score:U6 r_mlip/|lap|,41,4,4,4,1.0,0,1.0,1.0
+density_alpha,0.15,bond,0.1,oracle,41,4,4,4,1.0,0,1.0,1.0
+density_alpha,0.2,bond,0.1,rule:U1 按元素对,41,2,4,1,0.5,1,0.25,0.225
+density_alpha,0.2,bond,0.1,rule:U2 1/|lap_mlip|,41,2,4,2,1.0,0,0.5,1.0
+density_alpha,0.2,bond,0.1,rule:U3 长键 r_mlip,41,2,4,2,1.0,0,0.5,1.0
+density_alpha,0.2,bond,0.1,score:U6 r_mlip/|lap|,41,2,4,2,1.0,0,0.5,1.0
+density_alpha,0.2,bond,0.1,oracle,41,2,4,2,1.0,0,0.5,1.0
+density_alpha,0.3,bond,0.1,rule:U1 按元素对,41,2,4,1,0.5,1,0.25,0.225
+density_alpha,0.3,bond,0.1,rule:U2 1/|lap_mlip|,41,2,4,2,1.0,0,0.5,1.0
+density_alpha,0.3,bond,0.1,rule:U3 长键 r_mlip,41,2,4,2,1.0,0,0.5,1.0
+density_alpha,0.3,bond,0.1,score:U6 r_mlip/|lap|,41,2,4,2,1.0,0,0.5,1.0
+density_alpha,0.3,bond,0.1,oracle,41,2,4,2,1.0,0,0.5,1.0
+e_loc_func,0.1,bond,0.1,rule:U1 按元素对,41,3,4,2,0.6667,1,0.5,0.3694
+e_loc_func,0.1,bond,0.1,rule:U2 1/|lap_mlip|,41,3,4,2,0.6667,1,0.5,0.8667
+e_loc_func,0.1,bond,0.1,rule:U3 长键 r_mlip,41,3,4,3,1.0,0,0.75,0.9167
+e_loc_func,0.1,bond,0.1,score:U6 r_mlip/|lap|,41,3,4,2,0.6667,1,0.5,0.8667
+e_loc_func,0.1,bond,0.1,oracle,41,3,4,3,1.0,0,0.75,1.0
+e_loc_func,0.15,bond,0.1,rule:U1 按元素对,41,2,4,1,0.5,1,0.25,0.225
+e_loc_func,0.15,bond,0.1,rule:U2 1/|lap_mlip|,41,2,4,2,1.0,0,0.5,1.0
+e_loc_func,0.15,bond,0.1,rule:U3 长键 r_mlip,41,2,4,2,1.0,0,0.5,1.0
+e_loc_func,0.15,bond,0.1,score:U6 r_mlip/|lap|,41,2,4,2,1.0,0,0.5,1.0
+e_loc_func,0.15,bond,0.1,oracle,41,2,4,2,1.0,0,0.5,1.0
+e_loc_func,0.2,bond,0.1,rule:U1 按元素对,41,2,4,1,0.5,1,0.25,0.225
+e_loc_func,0.2,bond,0.1,rule:U2 1/|lap_mlip|,41,2,4,2,1.0,0,0.5,1.0
+e_loc_func,0.2,bond,0.1,rule:U3 长键 r_mlip,41,2,4,2,1.0,0,0.5,1.0
+e_loc_func,0.2,bond,0.1,score:U6 r_mlip/|lap|,41,2,4,2,1.0,0,0.5,1.0
+e_loc_func,0.2,bond,0.1,oracle,41,2,4,2,1.0,0,0.5,1.0
+e_loc_func,0.3,bond,0.1,rule:U1 按元素对,41,2,4,1,0.5,1,0.25,0.225
+e_loc_func,0.3,bond,0.1,rule:U2 1/|lap_mlip|,41,2,4,2,1.0,0,0.5,1.0
+e_loc_func,0.3,bond,0.1,rule:U3 长键 r_mlip,41,2,4,2,1.0,0,0.5,1.0
+e_loc_func,0.3,bond,0.1,score:U6 r_mlip/|lap|,41,2,4,2,1.0,0,0.5,1.0
+e_loc_func,0.3,bond,0.1,oracle,41,2,4,2,1.0,0,0.5,1.0

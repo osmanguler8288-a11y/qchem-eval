@@ -1,0 +1,32 @@
+run_id,mol_id,bond,status,absent_side,log_id,ph,warn,clean,verdict,note
+HIXYES/mn20,HIXYES,Ti1-Cl3,lost,mlip,HIXYES_mlip,-1,1,0,data_bug,缺失侧残差 -1 且有警告 → 可用漏搜解释
+HIXYES/mn20,HIXYES,Ti1-O4,lost,mlip,HIXYES_mlip,-1,1,0,data_bug,缺失侧残差 -1 且有警告 → 可用漏搜解释
+HIXYES/mn20,HIXYES,Ti1-C27,lost,mlip,HIXYES_mlip,-1,1,0,data_bug,缺失侧残差 -1 且有警告 → 可用漏搜解释
+HIXYES/mn20,HIXYES,Ti1-C29,new,orig,HIXYES_orig,-1,1,0,data_bug,缺失侧残差 -1 且有警告 → 可用漏搜解释
+COKGIS/mn20,COKGIS,Ti1-C10,lost,mlip,COKGIS_mlip,2,1,0,candidate,缺失侧残差 +2 且有警告 → 可用漏搜解释
+COKGIS/mn20,COKGIS,Ti1-C18,lost,mlip,COKGIS_mlip,2,1,0,candidate,缺失侧残差 +2 且有警告 → 可用漏搜解释
+HUFKOI/mn20,HUFKOI,Ti1-C18,lost,mlip,HUFKOI_mlip,2,1,0,candidate,缺失侧残差 +2 且有警告 → 可用漏搜解释
+HUFKOI/mn20,HUFKOI,Ti1-C20,new,orig,HUFKOI_orig,0,1,0,candidate,缺失侧残差 +0 且有警告 → 可用漏搜解释
+HUFKOI/mn20,HUFKOI,Ti1-C26,new,orig,HUFKOI_orig,0,1,0,candidate,缺失侧残差 +0 且有警告 → 可用漏搜解释
+IHORON/mn20,IHORON,Ti1-C34,new,orig,IHORON_orig,4,1,0,candidate,缺失侧残差 +4 且有警告 → 可用漏搜解释
+IHOSAA/mn20,IHOSAA,Ti1-C14,lost,mlip,IHOSAA_mlip,2,1,0,candidate,缺失侧残差 +2 且有警告 → 可用漏搜解释
+JOBCIM/mn20,JOBCIM,Ti1-C13,lost,mlip,JOBCIM_mlip,3,1,0,candidate,缺失侧残差 +3 且有警告 → 可用漏搜解释
+JOBCIM/mn20,JOBCIM,Ti1-C29,lost,mlip,JOBCIM_mlip,3,1,0,candidate,缺失侧残差 +3 且有警告 → 可用漏搜解释
+MAPHAN/mn20,MAPHAN,Ti1-C11,new,orig,MAPHAN_orig,3,1,0,candidate,缺失侧残差 +3 且有警告 → 可用漏搜解释
+MAPHAN/mn20,MAPHAN,Ti1-C14,new,orig,MAPHAN_orig,3,1,0,candidate,缺失侧残差 +3 且有警告 → 可用漏搜解释
+MAPHAN/mn20,MAPHAN,Ti1-C20,new,orig,MAPHAN_orig,3,1,0,candidate,缺失侧残差 +3 且有警告 → 可用漏搜解释
+PIWNAL/mn20,PIWNAL,Ti1-C4,lost,mlip,PIWNAL_mlip,-1,1,0,candidate,缺失侧残差 -1 且有警告 → 可用漏搜解释
+PIWNAL/mn20,PIWNAL,Ti1-C7,lost,mlip,PIWNAL_mlip,-1,1,0,candidate,缺失侧残差 -1 且有警告 → 可用漏搜解释
+QIFWUZ/mn20,QIFWUZ,C33-Ti49,lost,mlip,QIFWUZ_mlip,0,1,0,candidate,缺失侧残差 +0 且有警告 → 可用漏搜解释
+QIFWUZ/mn20,QIFWUZ,C27-Ti49,new,orig,QIFWUZ_orig,0,1,0,candidate,缺失侧残差 +0 且有警告 → 可用漏搜解释
+QIFWUZ/mn20,QIFWUZ,C37-Ti49,new,orig,QIFWUZ_orig,0,1,0,candidate,缺失侧残差 +0 且有警告 → 可用漏搜解释
+QIFWUZ/mn20,QIFWUZ,C41-Ti49,new,orig,QIFWUZ_orig,0,1,0,candidate,缺失侧残差 +0 且有警告 → 可用漏搜解释
+TISHEI/mn100,TISHEI,Ti1-C9,lost,mlip,tishei_mlip_mn100,0,1,0,candidate,缺失侧残差 +0 且有警告 → 可用漏搜解释
+TISHEI/mn20,TISHEI,Ti1-C9,lost,mlip,tishei_mlip,1,0,1,candidate,缺失侧搜索自洽，找不到漏搜迹象
+WILDON/mn20,WILDON,Ti1-C38,lost,mlip,WILDON_mlip,0,1,0,candidate,缺失侧残差 +0 且有警告 → 可用漏搜解释
+WILDON/mn20,WILDON,Ti1-C28,new,orig,WILDON_orig,1,0,1,candidate,缺失侧搜索自洽，找不到漏搜迹象
+YUPCIV/mn20,YUPCIV,Ti1-C7,lost,mlip,YUPCIV_mlip,0,1,0,candidate,缺失侧残差 +0 且有警告 → 可用漏搜解释
+YUPCIV/mn20,YUPCIV,Ti1-C12,lost,mlip,YUPCIV_mlip,0,1,0,candidate,缺失侧残差 +0 且有警告 → 可用漏搜解释
+YUPCIV/mn20,YUPCIV,Ti1-C15,lost,mlip,YUPCIV_mlip,0,1,0,candidate,缺失侧残差 +0 且有警告 → 可用漏搜解释
+YUPCIV/mn20,YUPCIV,Ti1-C11,new,orig,YUPCIV_orig,0,1,0,candidate,缺失侧残差 +0 且有警告 → 可用漏搜解释
+ZIHDUR/mn20,ZIHDUR,Ti1-C5,new,orig,ZIHDUR_orig,0,1,0,candidate,缺失侧残差 +0 且有警告 → 可用漏搜解释

@@ -1,0 +1,49 @@
+track,run_id,mol_id,bond,elem_pair,dr_A,rel_dev,abs_dev,verdict,reason
+拓扑,HIXYES/mn20,HIXYES,Ti1-Cl3,,0.0331,,,data_bug,mlip文件其实是起始几何/MLIP侧仍有CP
+拓扑,HIXYES/mn20,HIXYES,Ti1-O4,,0.0470,,,data_bug,mlip文件其实是起始几何/MLIP侧仍有CP
+拓扑,HIXYES/mn20,HIXYES,Ti1-C27,,0.0370,,,data_bug,mlip文件其实是起始几何/MLIP侧仍有CP
+拓扑,HIXYES/mn20,HIXYES,Ti1-C29,,0.0201,,,data_bug,mlip文件其实是起始几何/MLIP侧没匹配到
+拓扑,COKGIS/mn20,COKGIS,Ti1-C10,,0.0600,,,candidate,与 Multiwfn 键路径图一致（参照侧有、MLIP侧无）；但搜索完整性未证，存在性待定向重搜
+拓扑,COKGIS/mn20,COKGIS,Ti1-C18,,0.0585,,,candidate,与 Multiwfn 键路径图一致（参照侧有、MLIP侧无）；但搜索完整性未证，存在性待定向重搜
+拓扑,HUFKOI/mn20,HUFKOI,Ti1-C18,,0.1153,,,confirmed,与 Multiwfn 键路径图一致（参照侧有、MLIP侧无）；但搜索完整性未证，存在性待定向重搜
+拓扑,HUFKOI/mn20,HUFKOI,Ti1-C20,,0.0909,,,confirmed,与 Multiwfn 键路径图一致（参照侧无、MLIP侧有）；但搜索完整性未证，存在性待定向重搜
+拓扑,HUFKOI/mn20,HUFKOI,Ti1-C26,,0.0729,,,confirmed,与 Multiwfn 键路径图一致（参照侧无、MLIP侧有）；但搜索完整性未证，存在性待定向重搜
+拓扑,IHORON/mn20,IHORON,Ti1-C34,,0.0547,,,retracted,与 Multiwfn 键路径图一致（参照侧无、MLIP侧有）；但搜索完整性未证，存在性待定向重搜
+拓扑,IHOSAA/mn20,IHOSAA,Ti1-C14,,0.0672,,,confirmed,与 Multiwfn 键路径图一致（参照侧有、MLIP侧无）；但搜索完整性未证，存在性待定向重搜
+拓扑,JOBCIM/mn20,JOBCIM,Ti1-C13,,0.0872,,,confirmed,与 Multiwfn 键路径图一致（参照侧有、MLIP侧无）；但搜索完整性未证，存在性待定向重搜
+拓扑,JOBCIM/mn20,JOBCIM,Ti1-C29,,0.0872,,,confirmed,与 Multiwfn 键路径图一致（参照侧有、MLIP侧无）；但搜索完整性未证，存在性待定向重搜
+拓扑,MAPHAN/mn20,MAPHAN,Ti1-C11,,-0.0189,,,confirmed,与 Multiwfn 键路径图一致（参照侧无、MLIP侧有）；但搜索完整性未证，存在性待定向重搜
+拓扑,MAPHAN/mn20,MAPHAN,Ti1-C14,,-0.0168,,,confirmed,与 Multiwfn 键路径图一致（参照侧无、MLIP侧有）；但搜索完整性未证，存在性待定向重搜
+拓扑,MAPHAN/mn20,MAPHAN,Ti1-C20,,-0.0178,,,confirmed,与 Multiwfn 键路径图一致（参照侧无、MLIP侧有）；但搜索完整性未证，存在性待定向重搜
+拓扑,PIWNAL/mn20,PIWNAL,Ti1-C4,,0.0433,,,confirmed,与 Multiwfn 键路径图一致（参照侧有、MLIP侧无）；但搜索完整性未证，存在性待定向重搜
+拓扑,PIWNAL/mn20,PIWNAL,Ti1-C7,,0.0549,,,confirmed,与 Multiwfn 键路径图一致（参照侧有、MLIP侧无）；但搜索完整性未证，存在性待定向重搜
+拓扑,QIFWUZ/mn20,QIFWUZ,C33-Ti49,,0.1061,,,confirmed,与 Multiwfn 键路径图一致（参照侧有、MLIP侧无）；但搜索完整性未证，存在性待定向重搜
+拓扑,QIFWUZ/mn20,QIFWUZ,C27-Ti49,,0.0639,,,confirmed,与 Multiwfn 键路径图一致（参照侧无、MLIP侧有）；但搜索完整性未证，存在性待定向重搜
+拓扑,QIFWUZ/mn20,QIFWUZ,C37-Ti49,,0.1049,,,confirmed,与 Multiwfn 键路径图一致（参照侧无、MLIP侧有）；但搜索完整性未证，存在性待定向重搜
+拓扑,QIFWUZ/mn20,QIFWUZ,C41-Ti49,,0.0811,,,confirmed,与 Multiwfn 键路径图一致（参照侧无、MLIP侧有）；但搜索完整性未证，存在性待定向重搜
+拓扑,TISHEI/mn100,TISHEI,Ti1-C9,,0.2120,,,candidate,与 Multiwfn 键路径图一致（参照侧有、MLIP侧无）；但搜索完整性未证，存在性待定向重搜
+拓扑,TISHEI/mn20,TISHEI,Ti1-C9,,0.0701,,,confirmed,与 Multiwfn 键路径图一致（参照侧有、MLIP侧无）；但搜索完整性未证，存在性待定向重搜
+拓扑,WILDON/mn20,WILDON,Ti1-C38,,0.1040,,,confirmed,与 Multiwfn 键路径图一致（参照侧有、MLIP侧无）；但搜索完整性未证，存在性待定向重搜
+拓扑,WILDON/mn20,WILDON,Ti1-C28,,0.1084,,,confirmed,与 Multiwfn 键路径图一致（参照侧无、MLIP侧有）；但搜索完整性未证，存在性待定向重搜
+拓扑,YUPCIV/mn20,YUPCIV,Ti1-C7,,0.0149,,,candidate,与 Multiwfn 键路径图一致（参照侧有、MLIP侧无）；但搜索完整性未证，存在性待定向重搜
+拓扑,YUPCIV/mn20,YUPCIV,Ti1-C12,,0.0277,,,candidate,与 Multiwfn 键路径图一致（参照侧有、MLIP侧无）；但搜索完整性未证，存在性待定向重搜
+拓扑,YUPCIV/mn20,YUPCIV,Ti1-C15,,-0.0057,,,candidate,与 Multiwfn 键路径图一致（参照侧有、MLIP侧无）；但搜索完整性未证，存在性待定向重搜
+拓扑,YUPCIV/mn20,YUPCIV,Ti1-C11,,-0.0205,,,candidate,与 Multiwfn 键路径图一致（参照侧无、MLIP侧有）；但搜索完整性未证，存在性待定向重搜
+拓扑,ZIHDUR/mn20,ZIHDUR,Ti1-C5,,0.0279,,,candidate,与 Multiwfn 键路径图一致（参照侧无、MLIP侧有）；但搜索完整性未证，存在性待定向重搜
+数值,HIXYES/mn20,HIXYES,Ti1-C26,C-Ti,+0.0369,-6.9184,-1.04736,data_bug,复核发现数据错误（两侧同一份波函数）
+数值,HIXYES/mn20,HIXYES,Ti1-Cl2,Cl-Ti,+0.0395,-3.6967,-0.85393,data_bug,复核发现数据错误（两侧同一份波函数）
+数值,HIXYES/mn20,HIXYES,C27-C29,C-C,+0.0019,-1.1911,+0.94354,data_bug,复核发现数据错误（两侧同一份波函数）
+数值,QIFWUZ/mn20,QIFWUZ,C43-Ti49,C-Ti,+0.1098,-0.2120,-0.02736,marginal,|rel|=-0.212 距阈值不到 0.02；abs/量级=0.20
+数值,QOLPEM/mn20,QOLPEM,Ti1-N6,N-Ti,+0.2131,-0.2036,-0.09069,marginal,|rel|=-0.204 距阈值不到 0.02；abs/量级=0.26
+数值,TISHEI/mn100,TISHEI,C5-C6,C-C,-0.0460,+0.2024,-0.16023,marginal,|rel|=+0.202 距阈值不到 0.02；abs/量级=0.20
+数值,WILDON/mn20,WILDON,Ti1-C40,C-Ti,+0.1012,-0.2137,-0.02842,marginal,|rel|=-0.214 距阈值不到 0.02；abs/量级=0.20
+数值,WILDON/mn20,WILDON,Ti1-C30,C-Ti,+0.0900,-0.2090,-0.02864,marginal,|rel|=-0.209 距阈值不到 0.02；abs/量级=0.20
+数值,HUFKOI/mn20,HUFKOI,Ti1-C16,C-Ti,+0.1195,-0.2235,-0.02974,definite,rel=-0.224，abs/量级=0.21 双口径显著
+数值,NEQYOA/mn20,NEQYOA,Ti1-O36,O-Ti,+0.1858,-0.3995,-0.08930,definite,rel=-0.400，abs/量级=0.17 双口径显著
+数值,QIFWUZ/mn20,QIFWUZ,C45-Ti49,C-Ti,+0.1176,-0.2367,-0.03202,definite,rel=-0.237，abs/量级=0.23 双口径显著
+数值,TISHEI/mn100,TISHEI,Ti1-C6,C-Ti,+0.1117,-0.2391,-0.03507,definite,rel=-0.239，abs/量级=0.25 双口径显著
+数值,TISHEI/mn100,TISHEI,Ti1-C7,C-Ti,+0.1069,-0.2305,-0.03472,definite,rel=-0.231，abs/量级=0.25 双口径显著
+数值,WILDON/mn20,WILDON,Ti1-C36,C-Ti,+0.1149,-0.2568,-0.03603,definite,rel=-0.257，abs/量级=0.26 双口径显著
+数值,WILDON/mn20,WILDON,Ti1-C34,C-Ti,+0.1223,-0.2357,-0.03114,definite,rel=-0.236，abs/量级=0.22 双口径显著
+数值,YUPCIV/mn20,YUPCIV,Ti1-I3,I-Ti,-0.3736,+3.8329,+0.19673,definite,rel=+3.833，abs/量级=3.63 双口径显著
+数值,YUPCIV/mn20,YUPCIV,Ti1-I2,I-Ti,-0.3410,+2.1078,+0.11420,definite,rel=+2.108，abs/量级=2.11 双口径显著

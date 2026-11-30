@@ -1,0 +1,14 @@
+task,kind,model,n_features,ap,ap_jk_lo,ap_jk_hi
+topo 临界点变化,single,r_mlip,1,0.2987,,
+topo 临界点变化,single,rel_len,1,0.1228,,
+topo 临界点变化,single,f0_max,1,0.2023,,
+topo 临界点变化,single,f0_mean,1,0.2401,,
+topo 临界点变化,single,f0_stretch,1,0.0736,,
+topo 临界点变化,single,f0_shear,1,0.2955,,
+topo 临界点变化,logo_lr,r,1,0.2958,0.2685,0.3264
+topo 临界点变化,logo_lr,r+len,2,0.2779,0.251,0.299
+topo 临界点变化,logo_lr,r+f0max,2,0.4126,0.2596,0.4357
+topo 临界点变化,logo_lr,r+f0shear,2,0.4055,0.2467,0.4282
+topo 临界点变化,logo_lr,r+f0stretch,2,0.2614,0.2307,0.3795
+topo 临界点变化,logo_lr,r+f0max+f0shear,3,0.3975,0.2357,0.4223
+topo 临界点变化,logo_lr,r+len+f0max+f0shear,4,0.3822,0.2301,0.4043

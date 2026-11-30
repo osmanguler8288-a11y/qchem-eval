@@ -1,0 +1,15 @@
+task,kind,model,n_features,ap,ap_jk_lo,ap_jk_hi
+numeric 数值偏差,single,r_mlip,1,0.2505,,
+numeric 数值偏差,single,rel_len,1,0.1382,,
+numeric 数值偏差,single,f0_max,1,0.1411,,
+numeric 数值偏差,single,f0_mean,1,0.1484,,
+numeric 数值偏差,single,f0_stretch,1,0.064,,
+numeric 数值偏差,single,f0_shear,1,0.0825,,
+numeric 数值偏差,logo_lr,r,1,0.2314,0.1885,0.2657
+numeric 数值偏差,logo_lr,r+len,2,0.1697,0.1083,0.2541
+numeric 数值偏差,logo_lr,r+f0max,2,0.1605,0.071,0.2942
+numeric 数值偏差,logo_lr,r+f0shear,2,0.2087,0.1328,0.2426
+numeric 数值偏差,logo_lr,r+f0stretch,2,0.1881,0.123,0.2729
+numeric 数值偏差,logo_lr,r+f0max+f0shear,3,0.1846,0.1276,0.2977
+numeric 数值偏差,logo_lr,r+len+f0max+f0shear,4,0.1528,0.1017,0.2777
+numeric 数值偏差,logo_lr,r+len+all5,6,0.1804,0.0984,0.2824

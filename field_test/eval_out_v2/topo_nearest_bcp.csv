@@ -1,0 +1,32 @@
+run_id,mol_id,bond,bond_std,status,missing_side,nearest_cp_belongs_to,d_mid_A,dperp_A,t,same_bond,ref_side_dperp_A,verdict
+COKGIS/mn20,COKGIS,Ti1-C10,Ti1-C10,lost,mlip,Ti1-C11,0.671,0.628,0.403,0,0.144,✗ 属于 Ti1-C11，不是本键 → lost/new 成立
+COKGIS/mn20,COKGIS,Ti1-C18,Ti1-C18,lost,mlip,Ti1-C19,0.737,0.683,0.386,0,0.042,✗ 属于 Ti1-C19，不是本键 → lost/new 成立
+HIXYES/mn20,HIXYES,Ti1-Cl3,Ti1-Cl3,lost,mlip,Ti1-Cl3,0.081,0.004,0.464,1,0.004,★ 真同键 BCP → 轴向判据过严
+HIXYES/mn20,HIXYES,Ti1-O4,Ti1-O4,lost,mlip,Ti1-O4,0.037,0.033,0.509,1,0.033,★ 真同键 BCP → 轴向判据过严
+HIXYES/mn20,HIXYES,Ti1-C27,Ti1-C27,lost,mlip,Ti1-C27,0.036,0.005,0.485,1,0.005,★ 真同键 BCP → 轴向判据过严
+HUFKOI/mn20,HUFKOI,Ti1-C18,Ti1-C18,lost,mlip,Ti1-C20,0.621,0.582,0.415,0,0.061,✗ 属于 Ti1-C20，不是本键 → lost/new 成立
+IHOSAA/mn20,IHOSAA,Ti1-C14,Ti1-C14,lost,mlip,Ti1-C12,0.653,0.607,0.403,0,0.090,✗ 属于 Ti1-C12，不是本键 → lost/new 成立
+JOBCIM/mn20,JOBCIM,Ti1-C13,Ti1-C13,lost,mlip,Ti1-C12,0.637,0.595,0.409,0,0.140,✗ 属于 Ti1-C12，不是本键 → lost/new 成立
+JOBCIM/mn20,JOBCIM,Ti1-C29,Ti1-C29,lost,mlip,Ti1-C28,0.637,0.595,0.409,0,0.140,✗ 属于 Ti1-C28，不是本键 → lost/new 成立
+PIWNAL/mn20,PIWNAL,Ti1-C4,Ti1-C4,lost,mlip,Ti1-C3,0.675,0.623,0.392,0,0.195,✗ 属于 Ti1-C3，不是本键 → lost/new 成立
+PIWNAL/mn20,PIWNAL,Ti1-C7,Ti1-C7,lost,mlip,Ti1-C3,0.735,0.671,0.377,0,0.162,✗ 属于 Ti1-C3，不是本键 → lost/new 成立
+QIFWUZ/mn20,QIFWUZ,C33-Ti49,C33-Ti49,lost,mlip,C31-Ti49,0.717,0.663,0.608,0,0.095,✗ 属于 C31-Ti49，不是本键 → lost/new 成立
+TISHEI/mn100,TISHEI,Ti1-C9,Ti1-C9,lost,mlip,Ti1-C7,1.114,0.938,0.271,0,0.092,✗ 属于 Ti1-C7，不是本键 → lost/new 成立
+TISHEI/mn20,TISHEI,Ti1-C9,Ti1-C9,lost,mlip,Ti1-C7,1.167,0.979,0.244,0,0.092,✗ 属于 Ti1-C7，不是本键 → lost/new 成立
+WILDON/mn20,WILDON,Ti1-C38,Ti1-C38,lost,mlip,Ti1-C46,0.677,0.632,0.402,0,0.154,✗ 属于 Ti1-C46，不是本键 → lost/new 成立
+YUPCIV/mn20,YUPCIV,Ti1-C7,Ti1-C7,lost,mlip,Ti1-C8,0.565,0.542,0.432,0,0.017,✗ 属于 Ti1-C8，不是本键 → lost/new 成立
+YUPCIV/mn20,YUPCIV,Ti1-C12,Ti1-C12,lost,mlip,Ti1-C11,0.807,0.744,0.370,0,0.240,✗ 属于 Ti1-C11，不是本键 → lost/new 成立
+YUPCIV/mn20,YUPCIV,Ti1-C15,Ti1-C15,lost,mlip,Ti1-C11,0.608,0.584,0.427,0,0.018,✗ 属于 Ti1-C11，不是本键 → lost/new 成立
+HIXYES/mn20,HIXYES,Ti1-C29,Ti1-C29,new,orig,Ti1-C31,0.699,0.652,0.393,0,,✗ 属于 Ti1-C31，不是本键 → lost/new 成立
+HUFKOI/mn20,HUFKOI,Ti1-C20,Ti1-C20,new,orig,Ti1-C18,0.640,0.599,0.407,0,0.081,✗ 属于 Ti1-C18，不是本键 → lost/new 成立
+HUFKOI/mn20,HUFKOI,Ti1-C26,Ti1-C26,new,orig,Ti1-C34,0.747,0.693,0.384,0,0.068,✗ 属于 Ti1-C34，不是本键 → lost/new 成立
+IHORON/mn20,IHORON,Ti1-C34,Ti1-C34,new,orig,Ti1-C36,0.648,0.610,0.409,0,0.094,✗ 属于 Ti1-C36，不是本键 → lost/new 成立
+MAPHAN/mn20,MAPHAN,Ti1-C11,Ti1-C11,new,orig,Ti1-C4,0.678,0.631,0.396,0,0.223,✗ 属于 Ti1-C4，不是本键 → lost/new 成立
+MAPHAN/mn20,MAPHAN,Ti1-C14,Ti1-C14,new,orig,Ti1-C13,0.673,0.627,0.397,0,0.253,✗ 属于 Ti1-C13，不是本键 → lost/new 成立
+MAPHAN/mn20,MAPHAN,Ti1-C20,Ti1-C20,new,orig,Ti1-C13,0.678,0.631,0.396,0,0.233,✗ 属于 Ti1-C13，不是本键 → lost/new 成立
+QIFWUZ/mn20,QIFWUZ,C27-Ti49,C27-Ti49,new,orig,C35-Ti49,0.700,0.652,0.605,0,0.040,✗ 属于 C35-Ti49，不是本键 → lost/new 成立
+QIFWUZ/mn20,QIFWUZ,C37-Ti49,C37-Ti49,new,orig,C45-Ti49,0.654,0.612,0.595,0,0.015,✗ 属于 C45-Ti49，不是本键 → lost/new 成立
+QIFWUZ/mn20,QIFWUZ,C41-Ti49,C41-Ti49,new,orig,C43-Ti49,0.684,0.638,0.601,0,0.107,✗ 属于 C43-Ti49，不是本键 → lost/new 成立
+WILDON/mn20,WILDON,Ti1-C28,Ti1-C28,new,orig,Ti1-C36,0.586,0.554,0.420,0,0.146,✗ 属于 Ti1-C36，不是本键 → lost/new 成立
+YUPCIV/mn20,YUPCIV,Ti1-C11,Ti1-C11,new,orig,Ti1-C12,0.486,0.468,0.444,0,0.125,✗ 属于 Ti1-C12，不是本键 → lost/new 成立
+ZIHDUR/mn20,ZIHDUR,Ti1-C5,Ti1-C5,new,orig,Ti1-C4,0.693,0.647,0.396,0,0.082,✗ 属于 Ti1-C4，不是本键 → lost/new 成立

@@ -1,0 +1,29 @@
+{
+  "generated_at": "2026-11-27T23:08:26",
+  "generator": "units.py",
+  "descriptor": "lap_e_density",
+  "scope": "scope_r3.csv",
+  "bad_from": 0.2,
+  "min_abs": 0.001,
+  "rows": {
+    "units": 52,
+    "units_mol": 4
+  },
+  "status_counts": {
+    "paired": 39,
+    "absent": 11,
+    "lost": 2
+  },
+  "label_counts": {
+    "ok": 36,
+    "undefined": 11,
+    "bad": 5
+  },
+  "feature_whitelist": [
+    "charge",
+    "coordination",
+    "n_atoms",
+    "r_mlip_A",
+    "rho_mlip"
+  ]
+}
