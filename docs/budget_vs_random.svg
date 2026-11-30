@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="400" viewBox="0 0 820 400" font-family="system-ui,-apple-system,Segoe UI,sans-serif">
+<rect width="820" height="400" fill="#ffffff"/>
+<text x="20" y="26" font-size="15" font-weight="600" fill="#111827">模型复核排序 vs 同预算随机抽取：随机基线随预算剧烈变化，不画出来就没法解读</text>
+<text x="20" y="44" font-size="11" fill="#6b7280">灰虚线 = 2000 次随机打乱的均值，灰带 = p05–p95。固定标签集：41 根坏键 / 356 个单元。</text>
+<text x="62" y="34" font-size="13" font-weight="600" fill="#111827">异常召回率</text>
+<text x="62" y="50" font-size="10.5" fill="#6b7280">越高越好；100 核时差 27 个百分点</text>
+<line x1="62" y1="338.0" x2="392.0" y2="338.0" stroke="#f3f4f6" stroke-width="1"/>
+<text x="53" y="341.5" font-size="10.5" fill="#6b7280" text-anchor="end">0%</text>
+<line x1="62" y1="285.6" x2="392.0" y2="285.6" stroke="#f3f4f6" stroke-width="1"/>
+<text x="53" y="289.1" font-size="10.5" fill="#6b7280" text-anchor="end">20%</text>
+<line x1="62" y1="233.2" x2="392.0" y2="233.2" stroke="#f3f4f6" stroke-width="1"/>
+<text x="53" y="236.7" font-size="10.5" fill="#6b7280" text-anchor="end">40%</text>
+<line x1="62" y1="180.8" x2="392.0" y2="180.8" stroke="#f3f4f6" stroke-width="1"/>
+<text x="53" y="184.3" font-size="10.5" fill="#6b7280" text-anchor="end">60%</text>
+<line x1="62" y1="128.4" x2="392.0" y2="128.4" stroke="#f3f4f6" stroke-width="1"/>
+<text x="53" y="131.9" font-size="10.5" fill="#6b7280" text-anchor="end">80%</text>
+<line x1="62" y1="76.0" x2="392.0" y2="76.0" stroke="#f3f4f6" stroke-width="1"/>
+<text x="53" y="79.5" font-size="10.5" fill="#6b7280" text-anchor="end">100%</text>
+<line x1="62" y1="338" x2="392.0" y2="338" stroke="#374151" stroke-width="1.2"/>
+<line x1="62" y1="76" x2="62" y2="338" stroke="#374151" stroke-width="1.2"/>
+<text x="227" y="372" font-size="11" fill="#374151" text-anchor="middle">核时预算</text>
+<text x="22" y="207" font-size="11" fill="#374151" text-anchor="middle" transform="rotate(-90 22 207)">召回率</text>
+<rect x="84.0" y="235.8" width="66.0" height="83.1" fill="#e5e7eb" rx="2"/>
+<rect x="194.0" y="165.5" width="66.0" height="102.2" fill="#e5e7eb" rx="2"/>
+<rect x="304.0" y="88.8" width="66.0" height="70.3" fill="#e5e7eb" rx="2"/>
+<polyline points="117.0,276.7 227.0,217.3 337.0,118.1" fill="none" stroke="#9ca3af" stroke-width="2" stroke-dasharray="5 4"/>
+<polyline points="117.0,261.3 227.0,146.3 337.0,82.4" fill="none" stroke="#2563eb" stroke-width="2.4"/>
+<circle cx="117.0" cy="261.3" r="4.6" fill="#2563eb" stroke="#ffffff" stroke-width="1.4"/>
+<circle cx="117.0" cy="276.7" r="3.4" fill="#ffffff" stroke="#9ca3af" stroke-width="1.6"/>
+<text x="117.0" y="251.3" font-size="10.5" font-weight="600" fill="#2563eb" text-anchor="middle" paint-order="stroke" stroke="#ffffff" stroke-width="3">29%</text>
+<text x="117.0" y="355" font-size="11" fill="#374151" text-anchor="middle">40</text>
+<circle cx="227.0" cy="146.3" r="4.6" fill="#2563eb" stroke="#ffffff" stroke-width="1.4"/>
+<circle cx="227.0" cy="217.3" r="3.4" fill="#ffffff" stroke="#9ca3af" stroke-width="1.6"/>
+<text x="227.0" y="136.3" font-size="10.5" font-weight="600" fill="#2563eb" text-anchor="middle" paint-order="stroke" stroke="#ffffff" stroke-width="3">73%</text>
+<text x="227.0" y="355" font-size="11" fill="#374151" text-anchor="middle">100</text>
+<circle cx="337.0" cy="82.4" r="4.6" fill="#2563eb" stroke="#ffffff" stroke-width="1.4"/>
+<circle cx="337.0" cy="118.1" r="3.4" fill="#ffffff" stroke="#9ca3af" stroke-width="1.6"/>
+<text x="337.0" y="72.4" font-size="10.5" font-weight="600" fill="#2563eb" text-anchor="middle" paint-order="stroke" stroke="#ffffff" stroke-width="3">98%</text>
+<text x="337.0" y="355" font-size="11" fill="#374151" text-anchor="middle">200</text>
+<text x="227.0" y="86" font-size="10" fill="#059669" text-anchor="middle">区间外</text>
+<text x="337.0" y="86" font-size="10" fill="#059669" text-anchor="middle">区间外</text>
+<text x="466.0" y="34" font-size="13" font-weight="600" fill="#111827">放行后仍藏着的异常比例</text>
+<text x="466.0" y="50" font-size="10.5" fill="#6b7280">越低越好；这才是验收环节实际承受的风险</text>
+<line x1="466.0" y1="338.0" x2="796.0" y2="338.0" stroke="#f3f4f6" stroke-width="1"/>
+<text x="457.0" y="341.5" font-size="10.5" fill="#6b7280" text-anchor="end">0%</text>
+<line x1="466.0" y1="285.6" x2="796.0" y2="285.6" stroke="#f3f4f6" stroke-width="1"/>
+<text x="457.0" y="289.1" font-size="10.5" fill="#6b7280" text-anchor="end">7%</text>
+<line x1="466.0" y1="233.2" x2="796.0" y2="233.2" stroke="#f3f4f6" stroke-width="1"/>
+<text x="457.0" y="236.7" font-size="10.5" fill="#6b7280" text-anchor="end">14%</text>
+<line x1="466.0" y1="180.8" x2="796.0" y2="180.8" stroke="#f3f4f6" stroke-width="1"/>
+<text x="457.0" y="184.3" font-size="10.5" fill="#6b7280" text-anchor="end">21%</text>
+<line x1="466.0" y1="128.4" x2="796.0" y2="128.4" stroke="#f3f4f6" stroke-width="1"/>
+<text x="457.0" y="131.9" font-size="10.5" fill="#6b7280" text-anchor="end">28%</text>
+<line x1="466.0" y1="76.0" x2="796.0" y2="76.0" stroke="#f3f4f6" stroke-width="1"/>
+<text x="457.0" y="79.5" font-size="10.5" fill="#6b7280" text-anchor="end">35%</text>
+<line x1="466.0" y1="338" x2="796.0" y2="338" stroke="#374151" stroke-width="1.2"/>
+<line x1="466.0" y1="76" x2="466.0" y2="338" stroke="#374151" stroke-width="1.2"/>
+<text x="631" y="372" font-size="11" fill="#374151" text-anchor="middle">核时预算</text>
+<text x="426.0" y="207" font-size="11" fill="#374151" text-anchor="middle" transform="rotate(-90 426.0 207)">放行后异常比例</text>
+<rect x="488.0" y="239.0" width="66.0" height="29.3" fill="#e5e7eb" rx="2"/>
+<rect x="598.0" y="221.7" width="66.0" height="57.6" fill="#e5e7eb" rx="2"/>
+<rect x="708.0" y="101.6" width="66.0" height="216.2" fill="#e5e7eb" rx="2"/>
+<polyline points="521.0,252.9 631.0,251.0 741.0,228.4" fill="none" stroke="#9ca3af" stroke-width="2" stroke-dasharray="5 4"/>
+<polyline points="521.0,259.3 631.0,281.2 741.0,325.3" fill="none" stroke="#2563eb" stroke-width="2.4"/>
+<circle cx="521.0" cy="259.3" r="4.6" fill="#2563eb" stroke="#ffffff" stroke-width="1.4"/>
+<circle cx="521.0" cy="252.9" r="3.4" fill="#ffffff" stroke="#9ca3af" stroke-width="1.6"/>
+<text x="521.0" y="275.3" font-size="10.5" font-weight="600" fill="#2563eb" text-anchor="middle" paint-order="stroke" stroke="#ffffff" stroke-width="3">11%</text>
+<text x="521.0" y="355" font-size="11" fill="#374151" text-anchor="middle">40</text>
+<circle cx="631.0" cy="281.2" r="4.6" fill="#2563eb" stroke="#ffffff" stroke-width="1.4"/>
+<circle cx="631.0" cy="251.0" r="3.4" fill="#ffffff" stroke="#9ca3af" stroke-width="1.6"/>
+<text x="631.0" y="297.2" font-size="10.5" font-weight="600" fill="#2563eb" text-anchor="middle" paint-order="stroke" stroke="#ffffff" stroke-width="3">8%</text>
+<text x="631.0" y="355" font-size="11" fill="#374151" text-anchor="middle">100</text>
+<circle cx="741.0" cy="325.3" r="4.6" fill="#2563eb" stroke="#ffffff" stroke-width="1.4"/>
+<circle cx="741.0" cy="228.4" r="3.4" fill="#ffffff" stroke="#9ca3af" stroke-width="1.6"/>
+<text x="741.0" y="341.3" font-size="10.5" font-weight="600" fill="#2563eb" text-anchor="middle" paint-order="stroke" stroke="#ffffff" stroke-width="3">2%</text>
+<text x="741.0" y="355" font-size="11" fill="#374151" text-anchor="middle">200</text>
+<text x="631.0" y="86" font-size="10" fill="#059669" text-anchor="middle">区间外</text>
+<text x="741.0" y="86" font-size="10" fill="#059669" text-anchor="middle">区间外</text>
+<line x1="466.0" y1="374" x2="492.0" y2="374" stroke="#2563eb" stroke-width="2.4"/>
+<circle cx="479.0" cy="374" r="4.6" fill="#2563eb" stroke="#ffffff" stroke-width="1.4"/>
+<text x="500.0" y="378" font-size="11" fill="#374151">模型排序</text>
+<line x1="574.0" y1="374" x2="600.0" y2="374" stroke="#9ca3af" stroke-width="2" stroke-dasharray="5 4"/>
+<rect x="612.0" y="369" width="24" height="10" fill="#e5e7eb" rx="2"/>
+<text x="644.0" y="378" font-size="11" fill="#374151">随机 均值 / p05–p95</text>
+</svg>

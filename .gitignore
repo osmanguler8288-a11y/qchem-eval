@@ -17,3 +17,21 @@ ea.json
 # 服务器传输中间产物。日志本体已经落在 field_test/*_out/，
 # tgz 只是 sftp 的载体，每次复跑都会重建，提交它等于反复存同一份二进制。
 field_test/server/.*.tgz
+
+# ---- 大体积中间件（可重跑/可下载，不进版本库）----
+# 波函数本体：Multiwfn 的输入，几十 MB 且可从服务器重算。
+# CPprop.txt / ph.tsv 才是判定证据，那两类保留。
+field_test/server/*.zip
+field_test/qtaim/**/*.mwf*
+field_test/qtaim50/**/*.mwf*
+field_test/qtaim_deep/**/*.mwf*
+field_test/qtaim50/*.tgz
+
+# 逐次弛豫日志（12MB，可由 geom + 脚本重跑）
+field_test/logs50/
+
+# EqV2 推理的中间统计（pkl，可由脚本重算）
+field_test/eqv2_stats/
+
+# 画图时的临时渲染检查图，不是最终图
+docs/_fig_check.png

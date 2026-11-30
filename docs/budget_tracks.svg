@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="700" height="452" viewBox="0 0 700 452" font-family="-apple-system,Segoe UI,Helvetica,Arial,Microsoft YaHei,sans-serif">
+<rect width="700" height="452" fill="#ffffff"/>
+<text x="62" y="26" font-size="15" font-weight="600" fill="#0f172a">三档预算下：模型与简单规则的异常召回</text>
+<text x="62" y="45" font-size="11" fill="#64748b">41 根坏键 / 26 个分子 / 全套 257.6 核时　·　<tspan fill="#2563eb">蓝线（LR 模型）没有任何一档越过绿线或紫线</tspan></text>
+<text x="62" y="62" font-size="11" fill="#64748b">100 核时 LR 63.4% vs rule:len 65.8%；200 核时 <tspan fill="#7c3aed">rule:len+relabs 覆盖全部坏键 = oracle</tspan></text>
+<line x1="62" y1="396.0" x2="514" y2="396.0" stroke="#cbd5e1" stroke-width="1"/>
+<text x="52" y="399.5" font-size="10.5" fill="#64748b" text-anchor="end">0%</text>
+<line x1="62" y1="332.0" x2="514" y2="332.0" stroke="#eef2f6" stroke-width="1"/>
+<text x="52" y="335.5" font-size="10.5" fill="#64748b" text-anchor="end">20%</text>
+<line x1="62" y1="268.0" x2="514" y2="268.0" stroke="#eef2f6" stroke-width="1"/>
+<text x="52" y="271.5" font-size="10.5" fill="#64748b" text-anchor="end">40%</text>
+<line x1="62" y1="204.0" x2="514" y2="204.0" stroke="#eef2f6" stroke-width="1"/>
+<text x="52" y="207.5" font-size="10.5" fill="#64748b" text-anchor="end">60%</text>
+<line x1="62" y1="140.0" x2="514" y2="140.0" stroke="#eef2f6" stroke-width="1"/>
+<text x="52" y="143.5" font-size="10.5" fill="#64748b" text-anchor="end">80%</text>
+<line x1="62" y1="76.0" x2="514" y2="76.0" stroke="#cbd5e1" stroke-width="1"/>
+<text x="52" y="79.5" font-size="10.5" fill="#64748b" text-anchor="end">100%</text>
+<line x1="62.0" y1="76" x2="62.0" y2="396" stroke="#f1f5f9" stroke-width="1"/>
+<text x="62.0" y="416" font-size="11.5" fill="#334155" text-anchor="middle">40</text>
+<text x="62.0" y="431" font-size="9.5" fill="#94a3b8" text-anchor="middle">16% 全套</text>
+<line x1="288.0" y1="76" x2="288.0" y2="396" stroke="#cbd5e1" stroke-width="1"/>
+<text x="288.0" y="416" font-size="11.5" fill="#334155" text-anchor="middle">100</text>
+<text x="288.0" y="431" font-size="9.5" fill="#94a3b8" text-anchor="middle">39% 全套</text>
+<line x1="514.0" y1="76" x2="514.0" y2="396" stroke="#f1f5f9" stroke-width="1"/>
+<text x="514.0" y="416" font-size="11.5" fill="#334155" text-anchor="middle">200</text>
+<text x="514.0" y="431" font-size="9.5" fill="#94a3b8" text-anchor="middle">78% 全套</text>
+<text x="288" y="444" font-size="11" fill="#64748b" text-anchor="middle">预算（核时）</text>
+<polyline points="62.0,349.2 288.0,193.1 514.0,99.4" fill="none" stroke="#2563eb" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="62.0" cy="349.2" r="3.6" fill="#2563eb" stroke="#ffffff" stroke-width="1.3"/>
+<circle cx="288.0" cy="193.1" r="3.6" fill="#2563eb" stroke="#ffffff" stroke-width="1.3"/>
+<circle cx="514.0" cy="99.4" r="3.6" fill="#2563eb" stroke="#ffffff" stroke-width="1.3"/>
+<polyline points="62.0,302.3 288.0,161.9 514.0,83.8" fill="none" stroke="#d97706" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 4"/>
+<polyline points="62.0,310.1 288.0,185.3 514.0,99.4" fill="none" stroke="#0e9f6e" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="62.0,255.5 288.0,208.7 514.0,76.0" fill="none" stroke="#ffffff" stroke-width="6.2" stroke-linejoin="round" stroke-linecap="round" opacity="0.85"/>
+<polyline points="62.0,255.5 288.0,208.7 514.0,76.0" fill="none" stroke="#7c3aed" stroke-width="3.0" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="62.0" cy="255.5" r="3.6" fill="#7c3aed" stroke="#ffffff" stroke-width="1.3"/>
+<circle cx="288.0" cy="208.7" r="3.6" fill="#7c3aed" stroke="#ffffff" stroke-width="1.3"/>
+<circle cx="514.0" cy="76.0" r="3.6" fill="#7c3aed" stroke="#ffffff" stroke-width="1.3"/>
+<polyline points="62.0,321.5 288.0,247.6 514.0,127.2" fill="none" stroke="#94a3b8" stroke-width="1.3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="3 3"/>
+<polyline points="62.0,193.1 288.0,122.8 514.0,76.0" fill="none" stroke="#334155" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="2 3"/>
+<text x="528" y="83" font-size="10" font-weight="600" fill="#64748b">策略</text>
+<line x1="528" y1="103" x2="550" y2="103" stroke="#2563eb" stroke-width="2.4"/>
+<circle cx="539" cy="103" r="3.2" fill="#2563eb"/>
+<text x="557" y="106.5" font-size="10" fill="#334155">LR(A2) 免费</text>
+<line x1="528" y1="126" x2="550" y2="126" stroke="#d97706" stroke-width="1.7" stroke-dasharray="5 4"/>
+<text x="557" y="129.5" font-size="10" fill="#334155">LR(B1) 泄漏</text>
+<line x1="528" y1="149" x2="550" y2="149" stroke="#0e9f6e" stroke-width="1.7"/>
+<text x="557" y="152.5" font-size="10" fill="#334155">rule:len 免费</text>
+<line x1="528" y1="172" x2="550" y2="172" stroke="#7c3aed" stroke-width="3.0"/>
+<circle cx="539" cy="172" r="3.2" fill="#7c3aed"/>
+<text x="557" y="175.5" font-size="10" fill="#334155">rule:len+relabs 免费</text>
+<line x1="528" y1="195" x2="550" y2="195" stroke="#94a3b8" stroke-width="1.6" stroke-dasharray="3 3"/>
+<text x="557" y="198.5" font-size="10" fill="#334155">随机均值</text>
+<line x1="528" y1="218" x2="550" y2="218" stroke="#334155" stroke-width="1.6" stroke-dasharray="2 3"/>
+<text x="557" y="221.5" font-size="10" fill="#334155">oracle 上界</text>
+</svg>
