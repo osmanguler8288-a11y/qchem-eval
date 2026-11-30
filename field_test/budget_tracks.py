@@ -233,10 +233,18 @@ def main(argv):
                          "对应要求『不把存疑记录当正常』。缺 --relabel 时无效，"
                          "因为光看 verdict 字段分不出『跑过仍可疑』和『还没跑』")
     ap.add_argument("--n-rand", type=int, default=N_RAND_DEFAULT)
+    ap.add_argument("--budgets", default=None,
+                    help="逗号分隔的核时档，覆盖默认的 40/100/200/260。"
+                         "补中间档（如 40,60,80,100,120）时用，"
+                         "避免为了看一个中间点重跑全部默认档")
     ap.add_argument("--out", default=None,
                     help="默认 budget_tracks.csv；--strict 时默认 budget_tracks_strict.csv，"
                          "两个口径并存，别互相覆盖")
     args = ap.parse_args(argv[1:])
+
+    if args.budgets:
+        global BUDGETS
+        BUDGETS = tuple(float(x) for x in args.budgets.split(","))
 
     if args.out is None:
         args.out = os.path.join(

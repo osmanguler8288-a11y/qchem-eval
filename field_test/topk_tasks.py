@@ -43,7 +43,7 @@ import miss_audit as ma  # noqa: E402
 import ml_baseline as mb  # noqa: E402
 import two_track as tt  # noqa: E402
 
-FRACS = (0.10, 0.20, 0.30, 0.50)
+FRACS = (0.10, 0.20, 0.30, 0.40, 0.50, 0.60, 0.70, 0.80, 0.90, 1.00)
 N_RAND = 2000
 
 
@@ -182,7 +182,13 @@ def main(argv):
     ap.add_argument("--relabel", default=os.path.join(HERE, "eval_out_v2", "label_relabel_deep.csv"))
     ap.add_argument("--forces", default=os.path.join(HERE, "eqv2_stats", "atomforce.json"))
     ap.add_argument("--out", default=os.path.join(HERE, "eval_out_v2", "topk_tasks.md"))
+    ap.add_argument("--fracs", default=None,
+                    help="逗号分隔的比例，如 0.1,0.2,...,1.0。默认用模块级 FRACS")
     args = ap.parse_args(argv[1:])
+
+    if args.fracs:
+        global FRACS
+        FRACS = tuple(float(x) for x in args.fracs.split(","))
 
     # 同时落盘，免得表格只能从终端复制
     orig = sys.stdout
