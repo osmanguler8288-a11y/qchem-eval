@@ -43,7 +43,7 @@ import miss_audit as ma  # noqa: E402
 import ml_baseline as mb  # noqa: E402
 import two_track as tt  # noqa: E402
 
-FRACS = (0.10, 0.20)
+FRACS = (0.10, 0.20, 0.30, 0.50)
 N_RAND = 2000
 
 
