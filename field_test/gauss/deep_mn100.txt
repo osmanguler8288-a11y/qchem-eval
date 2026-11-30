@@ -1,0 +1,18 @@
+# 待补清单（组 3 跑完之后单独跑）—— 只有一项
+#
+# tishei_mlip_mn100
+#   TISHEI/mn100 的 Ti1-C9 标签判不了，因为主清单 `deep_targets.txt` 有意
+#   没放这个 run（理由见那里：mn20/mn100 是两趟不同几何，混在一起会出错）。
+#   主清单跑完后，用这个清单单独补一趟。
+#
+#   成本：26 原子 PBE0/def2-TZVP 单点。COKGIS 是 45 原子、1 h 18 min，
+#   按原子数缩放这一趟约 20–30 min，加加强 Multiwfn 60 s。
+#   gjf 已在 gauss/tishei_mlip_mn100.gjf，不用重新生成。
+#
+#   预期：orig 侧共用 tishei_orig（已有深搜、残差 1）。若 mlip 侧加强后
+#   残差收到 1 且仍无 Ti1-C9，这条标签就是 confirmed，且不依赖 mlip 超参。
+#
+# 用法：
+#   bash qtaim_deep_batch.sh deep_mn100.txt 1 --hessian
+# 跑完照常：deep_fetch.py -> deep_relabel.py -> label_verdict_deep.py
+tishei_mlip_mn100

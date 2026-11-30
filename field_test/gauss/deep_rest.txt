@@ -1,0 +1,108 @@
+# 加强搜索靶子清单 —— 按「回答哪个问题」分组，不按字母序
+#
+# 为什么不是全跑 28 个分子
+# -----------------------
+# 全跑是 56 个 run，每个 run 要重跑一次 PBE0/def2-TZVP 单点（约 20 分钟，
+# 因为 qtaim_batch.sh 跑完把 chk/fchk 删了）+ 一次加强 Multiwfn（约 10 分钟）。
+# 3 并行也要 9 小时以上。而三个组回答的是三个不同的问题，优先级差很多。
+#
+# 组 1（对照）—— 16 个 run
+#   这 8 个分子是 28 个里**唯二两侧 Poincare-Hopf 残差都等于 1** 的
+#   （另一类是不等于 1 但也没出坏键的 7 个）。它们现在在拓扑轨上
+#   一条标签都没有，是天然的负例。
+#   重搜要回答两件事，第二件比第一件重要得多：
+#     a) 重搜后仍然是 ph=1、仍然零拓扑差异 -> 拿到第一批「已验证负例」
+#     b) **加强搜索会不会凭空造出拓扑差异** -> 如果会，说明之前的漏搜
+#        是不对称的（MLIP 侧几何更弥散、更容易漏），那 27 条标签全部作废
+#   b) 一旦成立，后面所有工作都得重来，所以这一组必须先跑。
+#
+# 组 2（一锤定音）—— 2 个 run
+#   TISHEI 的 Ti1-C9 是 v0.9 的头号案例，也是唯一有 mn20/mn100 两趟
+#   弛豫可做敏感性对照的体系。它在复核表里被判 undetermined，理由是
+#   「缺失侧自洽，但对侧残差不为 1+有警告」—— 也就是基准侧自己就不可靠。
+#   原话见 docs/评测表_v0.10 与 label_review_table.csv 的 reason 列。
+#   TISHEI 有 mn100 的额外一趟，注意 mn100 只跑了 mlip 侧（tishei_mlip_mn100），
+#   orig 侧共用 tishei_orig。清单里不放 tishei_mlip_mn100，避免把两趟
+#   不同几何混成一个分子（perturb_cmp.py 的自检就是被这个坑咬过）。
+#
+# 组 3（出标签主体）—— 22 个 run
+#   其余 11 个分子承担全部 27 条拓扑候选。这组要回答：
+#   25 条 missed_candidate 里，多少能被加强搜索「补出临界点」从而
+#   降级为「搜索漏点」，多少补不出来从而升级为「确认变化」。
+#
+# 不在这份清单里的 7 个分子（BARQIV / CEYCOY / JOFCIQ / SUPVOP / WOQNOH /
+# XISCAD / XUYCAV）：PH 不符但一条坏键都没有。它们只影响「有没有漏掉的
+# 坏键」，不影响现有结论，等前三组结果出来再说。
+
+# ---------------- 组 1：正常对照 ----------------
+# FEVWEL_orig   <- 已单独试跑完成
+FEVWEL_mlip
+GUKSEM_orig
+GUKSEM_mlip
+MOGHIA_orig
+MOGHIA_mlip
+NEQYOA_orig
+NEQYOA_mlip
+QAGRUM_orig
+QAGRUM_mlip
+QOLPEM_orig
+QOLPEM_mlip
+RUGMUB_orig
+RUGMUB_mlip
+VAQXAN_orig
+VAQXAN_mlip
+
+# ---------------- 组 2：一锤定音 ----------------
+# tishei_orig   <- 已单独试跑完成
+tishei_mlip
+
+# ---------------- 组 3：出标签主体 ----------------
+COKGIS_orig
+COKGIS_mlip
+HUFKOI_orig
+HUFKOI_mlip
+IHORON_orig
+IHORON_mlip
+IHOSAA_orig
+IHOSAA_mlip
+JOBCIM_orig
+JOBCIM_mlip
+MAPHAN_orig
+MAPHAN_mlip
+PIWNAL_orig
+PIWNAL_mlip
+QIFWUZ_orig
+QIFWUZ_mlip
+WILDON_orig
+WILDON_mlip
+YUPCIV_orig
+YUPCIV_mlip
+ZIHDUR_orig
+ZIHDUR_mlip
+
+# ---------------- 组 3 追加：补漏（这些分子 PH 不符但没有坏键） ----------------
+# 加这一组的理由：组 1 的 b) 问「加强搜索会不会凭空造出差异」。如果组 1
+# 答「不会」，那还需要知道「原本就不可靠的那一侧，加强后会不会造出差异」。
+# 这 6 个是 PH 不符、却一条坏键都没出的分子 —— 如果它们重搜后突然冒出坏键，
+# 就说明「PH 不符 + 没坏键」不等于「真的没坏键」，负例集立刻缩水。
+# 如果它们重搜后仍是零坏键，那这 6 个可以并入负例集，负例数从 8 涨到 14，
+# 对 P1 重评测的帮助比组 3 的 22 个 run 还大。
+#
+# 命名注意：下面的 run 名必须与 units.csv 的 run_id 一致，不是与 mol_id 一致。
+# BARQIV 与 TISHEI 一样是小写（barqiv_orig / barqiv_mlip），其余是大写。
+# 预检脚本按文件名查，写错大小写会报「缺 gjf」，浪费一次往返。
+#
+# 不在这份清单里的：HIXYES 与 XUYCAV —— 两者在 two_track.EXCLUDE_MOL 里，
+# 是已确认的数据 bug 分子（两侧同一份波函数/算在起始几何），任何重搜都不改变结论。
+barqiv_orig
+barqiv_mlip
+CEYCOY_orig
+CEYCOY_mlip
+JOFCIQ_orig
+JOFCIQ_mlip
+SUPVOP_orig
+SUPVOP_mlip
+WOQNOH_orig
+WOQNOH_mlip
+XISCAD_orig
+XISCAD_mlip
