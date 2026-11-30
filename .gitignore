@@ -38,3 +38,18 @@ docs/_fig_check.png
 
 # 连通性测试留下的占位文件（内容只有 "hi"）
 field_test/server/.t.txt
+
+# ---- README更新配套：开发缓存与本地配置（保留科学评测证据）----
+.venv/
+venv/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+.DS_Store
+Thumbs.db
+*.tmp
+*.bak
+.env
+.env.local
+.env.*.local
