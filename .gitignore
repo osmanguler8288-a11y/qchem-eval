@@ -35,3 +35,6 @@ field_test/eqv2_stats/
 
 # 画图时的临时渲染检查图，不是最终图
 docs/_fig_check.png
+
+# 连通性测试留下的占位文件（内容只有 "hi"）
+field_test/server/.t.txt

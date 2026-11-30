@@ -1,0 +1,45 @@
+cu04 上已完成 41 个 deep run
+  ✓ CEYCOY_mlip           CPprop:318593  clean:152240  ph:124
+  ✓ CEYCOY_orig           CPprop:318593  clean:152401  ph:124
+  ✓ COKGIS_mlip           CPprop:432603  clean:191437  ph:124
+  ✓ COKGIS_orig           CPprop:435966  clean:192396  ph:124
+  ✓ FEVWEL_mlip           CPprop:338855  clean:163776  ph:118
+  ✓ FEVWEL_orig           CPprop:338855  clean:163704  ph:118
+  ✓ GUKSEM_mlip           CPprop:345649  clean:168581  ph:118
+  ✓ GUKSEM_orig           CPprop:345649  clean:168495  ph:118
+  ✓ HUFKOI_mlip           CPprop:298476  clean:146170  ph:124
+  ✓ HUFKOI_orig           CPprop:291793  clean:144087  ph:118
+  ✓ IHORON_mlip           CPprop:345461  clean:163359  ph:124
+  ✓ IHORON_orig           CPprop:345461  clean:163425  ph:124
+  ✓ IHOSAA_mlip           CPprop:345461  clean:163243  ph:124
+  ✓ IHOSAA_orig           CPprop:352144  clean:164582  ph:124
+  ✓ JOBCIM_mlip           CPprop:378969  clean:174945  ph:124
+  ✓ JOBCIM_orig           CPprop:405701  clean:179160  ph:124
+  ✓ MAPHAN_mlip           CPprop:258208  clean:131478  ph:119
+  ✓ MAPHAN_orig           CPprop:231476  clean:127166  ph:118
+  ✓ MOGHIA_mlip           CPprop:379234  clean:182301  ph:118
+  ✓ MOGHIA_orig           CPprop:379234  clean:181571  ph:118
+  ✓ NEQYOA_mlip           CPprop:392566  clean:182465  ph:124
+  ✓ NEQYOA_orig           CPprop:399249  clean:183670  ph:124
+  ✓ PIWNAL_mlip           CPprop:372508  clean:181358  ph:119
+  ✓ PIWNAL_orig           CPprop:399240  clean:185224  ph:123
+  ✓ QAGRUM_mlip           CPprop:345649  clean:168415  ph:118
+  ✓ QAGRUM_orig           CPprop:345649  clean:168415  ph:118
+  ✓ QIFWUZ_mlip           CPprop:432569  clean:189719  ph:124
+  ✓ QIFWUZ_orig           CPprop:432569  clean:190128  ph:124
+  ✓ QOLPEM_mlip           CPprop:285298  clean:149245  ph:118
+  ✓ QOLPEM_orig           CPprop:285298  clean:149427  ph:118
+  ✓ RUGMUB_mlip           CPprop:358895  clean:168838  ph:124
+  ✓ RUGMUB_orig           CPprop:358895  clean:168844  ph:124
+  ✓ VAQXAN_mlip           CPprop:251713  clean:135232  ph:118
+  ✓ VAQXAN_orig           CPprop:251713  clean:135734  ph:118
+  ✓ WILDON_mlip           CPprop:385763  clean:179618  ph:124
+  ✓ WILDON_orig           CPprop:392446  clean:180563  ph:124
+  ✓ YUPCIV_orig           CPprop:332027  clean:158103  ph:123
+  ✓ barqiv_mlip           CPprop:365689  clean:173150  ph:123
+  ✓ barqiv_orig           CPprop:372329  clean:174190  ph:124
+  ✓ tishei_mlip           CPprop:211334  clean:117077  ph:118
+  ✓ tishei_orig           CPprop:218017  clean:118427  ph:118
+  ✓ deep_ph_summary.tsv  673 B
+
+共 20326 KB -> qtaim_deep
