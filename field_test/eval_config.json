@@ -1,0 +1,84 @@
+{
+  "schema_version": "0.1",
+  "note": "评测表配置。改这里 + 重跑 eval_table.py 即可完整重建所有 CSV，不要手改输出。",
+  "protocol": {
+    "electronic_structure": "PBE1PBE/def2TZVP EmpiricalDispersion=GD3BJ 5D 7F int(ultrafine) scf=(tight,xqc) nosymm",
+    "qtaim": "Multiwfn_noGUI, 输入序列 2 2 3 8 0 7 0 -10 q",
+    "mlip": "eq2_31M_ec4_allmd.pt (EqV2 with direct forces, job eq2s_...)",
+    "relax": "ASE BFGS, fmax<=0.05 eV/A, 固定 30 A 盒, CPU",
+    "ref_geometry": "tmQM+ High 层级几何（PBE-D3BJ/def2-SVP 优化）",
+    "ref_density": "PBE0-D3BJ/def2-TZVP 单点（本次重算，非 tmQM+ 发布值）"
+  },
+  "severity_thresholds": {
+    "rel_ok_below": 0.05,
+    "rel_bad_from": 0.20,
+    "min_abs_value_for_rel": 0.001,
+    "note": "|rel_dev|<ok → ok；ok..bad → border；>=bad → bad。|value_ref| 小于 min 时 rel_dev 记 NaN，只用 abs_dev 判。阈值暂定，待 tmQM+ Low/Mid 分布标定后替换。"
+  },
+  "runs": [
+    {
+      "run_id": "TISHEI/mn20",
+      "mol_id": "TISHEI",
+      "max_neighbors": 20,
+      "geom_tag": "MLIP relax (training setting)",
+      "ref": {
+        "cpprop": "qtaim/tishei_orig.CPprop.txt",
+        "xyz": "gauss/TISHEI.xyz",
+        "energy_ha": -2580.21258709
+      },
+      "mlip": {
+        "cpprop": "qtaim/tishei_mlip.CPprop.txt",
+        "xyz": "geom_eqv2/TISHEI.eqv2.xyz",
+        "energy_ha": -2580.20996012
+      }
+    },
+    {
+      "run_id": "TISHEI/mn100",
+      "mol_id": "TISHEI",
+      "max_neighbors": 100,
+      "geom_tag": "MLIP relax (all edges, out of training distribution)",
+      "ref": {
+        "cpprop": "qtaim/tishei_orig.CPprop.txt",
+        "xyz": "gauss/TISHEI.xyz",
+        "energy_ha": -2580.21258709
+      },
+      "mlip": {
+        "cpprop": "qtaim/tishei_mlip_mn100.CPprop.txt",
+        "xyz": "geom_eqv2/TISHEI.mn100.eqv2.xyz",
+        "energy_ha": -2580.18743516
+      }
+    },
+    {
+      "run_id": "BARQIV/mn20",
+      "mol_id": "BARQIV",
+      "max_neighbors": 20,
+      "geom_tag": "MLIP relax (training setting)",
+      "ref": {
+        "cpprop": "qtaim/barqiv_orig.CPprop.txt",
+        "xyz": "gauss/BARQIV.xyz",
+        "energy_ha": -2714.29769544
+      },
+      "mlip": {
+        "cpprop": "qtaim/barqiv_mlip.CPprop.txt",
+        "xyz": "geom_eqv2/BARQIV.eqv2.xyz",
+        "energy_ha": -2714.29579209
+      }
+    },
+    {
+      "run_id": "XUYCAV/mn20",
+      "mol_id": "XUYCAV",
+      "max_neighbors": 20,
+      "geom_tag": "MLIP relax (training setting)",
+      "ref": {
+        "cpprop": "qtaim/xuycav_orig.CPprop.txt",
+        "xyz": "gauss/XUYCAV.xyz",
+        "energy_ha": -3285.14344258
+      },
+      "mlip": {
+        "cpprop": "qtaim/xuycav_mlip.CPprop.txt",
+        "xyz": "geom_eqv2/XUYCAV.eqv2.xyz",
+        "energy_ha": -3285.14574908
+      }
+    }
+  ]
+}

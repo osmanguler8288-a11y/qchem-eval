@@ -1,0 +1,484 @@
+{
+  "schema_version": "0.2",
+  "note": "评测表配置。改这里 + 重跑 eval_table.py 即可完整重建所有 CSV，不要手改输出。  扩样本 25 个（第三步），阈值仍未标定。",
+  "protocol": {
+    "electronic_structure": "PBE1PBE/def2TZVP EmpiricalDispersion=GD3BJ 5D 7F int(ultrafine) scf=(tight,xqc) nosymm",
+    "qtaim": "Multiwfn_noGUI, 输入序列 2 2 3 8 0 7 0 -10 q",
+    "mlip": "eq2_31M_ec4_allmd.pt (EqV2 with direct forces, job eq2s_...)",
+    "relax": "ASE BFGS, fmax<=0.05 eV/A, 固定 30 A 盒, CPU",
+    "ref_geometry": "tmQM+ High 层级几何（PBE-D3BJ/def2-SVP 优化）",
+    "ref_density": "PBE0-D3BJ/def2-TZVP 单点（本次重算，非 tmQM+ 发布值）"
+  },
+  "severity_thresholds": {
+    "rel_ok_below": 0.05,
+    "rel_bad_from": 0.2,
+    "min_abs_value_for_rel": 0.001,
+    "note": "|rel_dev|<ok → ok；ok..bad → border；>=bad → bad。|value_ref| 小于 min 时 rel_dev 记 NaN，只用 abs_dev 判。阈值暂定，待 tmQM+ Low/Mid 分布标定后替换。"
+  },
+  "runs": [
+    {
+      "run_id": "TISHEI/mn20",
+      "mol_id": "TISHEI",
+      "max_neighbors": 20,
+      "geom_tag": "MLIP relax (training setting)",
+      "ref": {
+        "cpprop": "qtaim/tishei_orig.CPprop.txt",
+        "xyz": "gauss/TISHEI.xyz",
+        "energy_ha": -2580.21258709
+      },
+      "mlip": {
+        "cpprop": "qtaim/tishei_mlip.CPprop.txt",
+        "xyz": "geom_eqv2/TISHEI.eqv2.xyz",
+        "energy_ha": -2580.20996012
+      }
+    },
+    {
+      "run_id": "TISHEI/mn100",
+      "mol_id": "TISHEI",
+      "max_neighbors": 100,
+      "geom_tag": "MLIP relax (all edges, out of training distribution)",
+      "ref": {
+        "cpprop": "qtaim/tishei_orig.CPprop.txt",
+        "xyz": "gauss/TISHEI.xyz",
+        "energy_ha": -2580.21258709
+      },
+      "mlip": {
+        "cpprop": "qtaim/tishei_mlip_mn100.CPprop.txt",
+        "xyz": "geom_eqv2/TISHEI.mn100.eqv2.xyz",
+        "energy_ha": -2580.18743516
+      }
+    },
+    {
+      "run_id": "BARQIV/mn20",
+      "mol_id": "BARQIV",
+      "max_neighbors": 20,
+      "geom_tag": "MLIP relax (training setting)",
+      "ref": {
+        "cpprop": "qtaim/barqiv_orig.CPprop.txt",
+        "xyz": "gauss/BARQIV.xyz",
+        "energy_ha": -2714.29769544
+      },
+      "mlip": {
+        "cpprop": "qtaim/barqiv_mlip.CPprop.txt",
+        "xyz": "geom_eqv2/BARQIV.eqv2.xyz",
+        "energy_ha": -2714.29579209
+      }
+    },
+    {
+      "run_id": "XUYCAV/mn20",
+      "mol_id": "XUYCAV",
+      "max_neighbors": 20,
+      "geom_tag": "MLIP relax (training setting)",
+      "ref": {
+        "cpprop": "qtaim/xuycav_orig.CPprop.txt",
+        "xyz": "gauss/XUYCAV.xyz",
+        "energy_ha": -3285.14344258
+      },
+      "mlip": {
+        "cpprop": "qtaim/xuycav_mlip.CPprop.txt",
+        "xyz": "geom_eqv2/XUYCAV.eqv2.xyz",
+        "energy_ha": -3285.14574908
+      }
+    },
+    {
+      "run_id": "NEQYOA/mn20",
+      "mol_id": "NEQYOA",
+      "max_neighbors": 20,
+      "geom_tag": "MLIP relax (training setting) set A h1",
+      "ref": {
+        "cpprop": "qtaim\\NEQYOA_orig.CPprop.txt",
+        "xyz": "sample/xyz\\NEQYOA.xyz",
+        "energy_ha": -2749.13340819
+      },
+      "mlip": {
+        "cpprop": "qtaim\\NEQYOA_mlip.CPprop.txt",
+        "xyz": "sample/xyz\\NEQYOA.eqv2.xyz",
+        "energy_ha": -2749.12446281
+      }
+    },
+    {
+      "run_id": "GUKSEM/mn20",
+      "mol_id": "GUKSEM",
+      "max_neighbors": 20,
+      "geom_tag": "MLIP relax (training setting) set A h2_4",
+      "ref": {
+        "cpprop": "qtaim\\GUKSEM_orig.CPprop.txt",
+        "xyz": "sample/xyz\\GUKSEM.xyz",
+        "energy_ha": -3074.08034259
+      },
+      "mlip": {
+        "cpprop": "qtaim\\GUKSEM_mlip.CPprop.txt",
+        "xyz": "sample/xyz\\GUKSEM.eqv2.xyz",
+        "energy_ha": -3074.0776735
+      }
+    },
+    {
+      "run_id": "MOGHIA/mn20",
+      "mol_id": "MOGHIA",
+      "max_neighbors": 20,
+      "geom_tag": "MLIP relax (training setting) set A h2_4",
+      "ref": {
+        "cpprop": "qtaim\\MOGHIA_orig.CPprop.txt",
+        "xyz": "sample/xyz\\MOGHIA.xyz",
+        "energy_ha": -3490.96771752
+      },
+      "mlip": {
+        "cpprop": "qtaim\\MOGHIA_mlip.CPprop.txt",
+        "xyz": "sample/xyz\\MOGHIA.eqv2.xyz",
+        "energy_ha": -3490.96317734
+      }
+    },
+    {
+      "run_id": "VAQXAN/mn20",
+      "mol_id": "VAQXAN",
+      "max_neighbors": 20,
+      "geom_tag": "MLIP relax (training setting) set A h2_4",
+      "ref": {
+        "cpprop": "qtaim\\VAQXAN_orig.CPprop.txt",
+        "xyz": "sample/xyz\\VAQXAN.xyz",
+        "energy_ha": -3256.46537238
+      },
+      "mlip": {
+        "cpprop": "qtaim\\VAQXAN_mlip.CPprop.txt",
+        "xyz": "sample/xyz\\VAQXAN.eqv2.xyz",
+        "energy_ha": -3256.46215109
+      }
+    },
+    {
+      "run_id": "HIXYES/mn20",
+      "mol_id": "HIXYES",
+      "max_neighbors": 20,
+      "geom_tag": "MLIP relax (training setting) set A h5_6",
+      "ref": {
+        "cpprop": "qtaim\\HIXYES_orig.CPprop.txt",
+        "xyz": "sample/xyz\\HIXYES.xyz",
+        "energy_ha": -2538.61122283
+      },
+      "mlip": {
+        "cpprop": "qtaim\\HIXYES_mlip.CPprop.txt",
+        "xyz": "sample/xyz\\HIXYES.eqv2.xyz",
+        "energy_ha": -2538.60872069
+      }
+    },
+    {
+      "run_id": "SUPVOP/mn20",
+      "mol_id": "SUPVOP",
+      "max_neighbors": 20,
+      "geom_tag": "MLIP relax (training setting) set A h5_6",
+      "ref": {
+        "cpprop": "qtaim\\SUPVOP_orig.CPprop.txt",
+        "xyz": "sample/xyz\\SUPVOP.xyz",
+        "energy_ha": -2463.44394121
+      },
+      "mlip": {
+        "cpprop": "qtaim\\SUPVOP_mlip.CPprop.txt",
+        "xyz": "sample/xyz\\SUPVOP.eqv2.xyz",
+        "energy_ha": -2463.43823952
+      }
+    },
+    {
+      "run_id": "WOQNOH/mn20",
+      "mol_id": "WOQNOH",
+      "max_neighbors": 20,
+      "geom_tag": "MLIP relax (training setting) set A h5_6",
+      "ref": {
+        "cpprop": "qtaim\\WOQNOH_orig.CPprop.txt",
+        "xyz": "sample/xyz\\WOQNOH.xyz",
+        "energy_ha": -3396.12462304
+      },
+      "mlip": {
+        "cpprop": "qtaim\\WOQNOH_mlip.CPprop.txt",
+        "xyz": "sample/xyz\\WOQNOH.eqv2.xyz",
+        "energy_ha": -3396.12581413
+      }
+    },
+    {
+      "run_id": "XISCAD/mn20",
+      "mol_id": "XISCAD",
+      "max_neighbors": 20,
+      "geom_tag": "MLIP relax (training setting) set A h5_6",
+      "ref": {
+        "cpprop": "qtaim\\XISCAD_orig.CPprop.txt",
+        "xyz": "sample/xyz\\XISCAD.xyz",
+        "energy_ha": -2851.28266764
+      },
+      "mlip": {
+        "cpprop": "qtaim\\XISCAD_mlip.CPprop.txt",
+        "xyz": "sample/xyz\\XISCAD.eqv2.xyz",
+        "energy_ha": -2851.27839016
+      }
+    },
+    {
+      "run_id": "ZIHDUR/mn20",
+      "mol_id": "ZIHDUR",
+      "max_neighbors": 20,
+      "geom_tag": "MLIP relax (training setting) set A h5_6",
+      "ref": {
+        "cpprop": "qtaim\\ZIHDUR_orig.CPprop.txt",
+        "xyz": "sample/xyz\\ZIHDUR.xyz",
+        "energy_ha": -2526.55003164
+      },
+      "mlip": {
+        "cpprop": "qtaim\\ZIHDUR_mlip.CPprop.txt",
+        "xyz": "sample/xyz\\ZIHDUR.eqv2.xyz",
+        "energy_ha": -2526.54411036
+      }
+    },
+    {
+      "run_id": "COKGIS/mn20",
+      "mol_id": "COKGIS",
+      "max_neighbors": 20,
+      "geom_tag": "MLIP relax (training setting) set A h7_10",
+      "ref": {
+        "cpprop": "qtaim\\COKGIS_orig.CPprop.txt",
+        "xyz": "sample/xyz\\COKGIS.xyz",
+        "energy_ha": -4043.52069312
+      },
+      "mlip": {
+        "cpprop": "qtaim\\COKGIS_mlip.CPprop.txt",
+        "xyz": "sample/xyz\\COKGIS.eqv2.xyz",
+        "energy_ha": -4043.5173991
+      }
+    },
+    {
+      "run_id": "JOBCIM/mn20",
+      "mol_id": "JOBCIM",
+      "max_neighbors": 20,
+      "geom_tag": "MLIP relax (training setting) set A h7_10",
+      "ref": {
+        "cpprop": "qtaim\\JOBCIM_orig.CPprop.txt",
+        "xyz": "sample/xyz\\JOBCIM.xyz",
+        "energy_ha": -1849.45929142
+      },
+      "mlip": {
+        "cpprop": "qtaim\\JOBCIM_mlip.CPprop.txt",
+        "xyz": "sample/xyz\\JOBCIM.eqv2.xyz",
+        "energy_ha": -1849.45361834
+      }
+    },
+    {
+      "run_id": "MAPHAN/mn20",
+      "mol_id": "MAPHAN",
+      "max_neighbors": 20,
+      "geom_tag": "MLIP relax (training setting) set A h7_10",
+      "ref": {
+        "cpprop": "qtaim\\MAPHAN_orig.CPprop.txt",
+        "xyz": "sample/xyz\\MAPHAN.xyz",
+        "energy_ha": -1552.44996302
+      },
+      "mlip": {
+        "cpprop": "qtaim\\MAPHAN_mlip.CPprop.txt",
+        "xyz": "sample/xyz\\MAPHAN.eqv2.xyz",
+        "energy_ha": -1552.26500761
+      }
+    },
+    {
+      "run_id": "PIWNAL/mn20",
+      "mol_id": "PIWNAL",
+      "max_neighbors": 20,
+      "geom_tag": "MLIP relax (training setting) set A h7_10",
+      "ref": {
+        "cpprop": "qtaim\\PIWNAL_orig.CPprop.txt",
+        "xyz": "sample/xyz\\PIWNAL.xyz",
+        "energy_ha": -1681.83504832
+      },
+      "mlip": {
+        "cpprop": "qtaim\\PIWNAL_mlip.CPprop.txt",
+        "xyz": "sample/xyz\\PIWNAL.eqv2.xyz",
+        "energy_ha": -1681.83130689
+      }
+    },
+    {
+      "run_id": "QIFWUZ/mn20",
+      "mol_id": "QIFWUZ",
+      "max_neighbors": 20,
+      "geom_tag": "MLIP relax (training setting) set A h7_10",
+      "ref": {
+        "cpprop": "qtaim\\QIFWUZ_orig.CPprop.txt",
+        "xyz": "sample/xyz\\QIFWUZ.xyz",
+        "energy_ha": -1926.79611902
+      },
+      "mlip": {
+        "cpprop": "qtaim\\QIFWUZ_mlip.CPprop.txt",
+        "xyz": "sample/xyz\\QIFWUZ.eqv2.xyz",
+        "energy_ha": -1926.78831974
+      }
+    },
+    {
+      "run_id": "YUPCIV/mn20",
+      "mol_id": "YUPCIV",
+      "max_neighbors": 20,
+      "geom_tag": "MLIP relax (training setting) set A h7_10",
+      "ref": {
+        "cpprop": "qtaim\\YUPCIV_orig.CPprop.txt",
+        "xyz": "sample/xyz\\YUPCIV.xyz",
+        "energy_ha": -2066.15165906
+      },
+      "mlip": {
+        "cpprop": "qtaim\\YUPCIV_mlip.CPprop.txt",
+        "xyz": "sample/xyz\\YUPCIV.eqv2.xyz",
+        "energy_ha": -2065.85135039
+      }
+    },
+    {
+      "run_id": "CEYCOY/mn20",
+      "mol_id": "CEYCOY",
+      "max_neighbors": 20,
+      "geom_tag": "MLIP relax (training setting) set A h11p",
+      "ref": {
+        "cpprop": "qtaim\\CEYCOY_orig.CPprop.txt",
+        "xyz": "sample/xyz\\CEYCOY.xyz",
+        "energy_ha": -1545.49344477
+      },
+      "mlip": {
+        "cpprop": "qtaim\\CEYCOY_mlip.CPprop.txt",
+        "xyz": "sample/xyz\\CEYCOY.eqv2.xyz",
+        "energy_ha": -1545.49347348
+      }
+    },
+    {
+      "run_id": "IHORON/mn20",
+      "mol_id": "IHORON",
+      "max_neighbors": 20,
+      "geom_tag": "MLIP relax (training setting) set A h11p",
+      "ref": {
+        "cpprop": "qtaim\\IHORON_orig.CPprop.txt",
+        "xyz": "sample/xyz\\IHORON.xyz",
+        "energy_ha": -3187.64698967
+      },
+      "mlip": {
+        "cpprop": "qtaim\\IHORON_mlip.CPprop.txt",
+        "xyz": "sample/xyz\\IHORON.eqv2.xyz",
+        "energy_ha": -3187.63898024
+      }
+    },
+    {
+      "run_id": "IHOSAA/mn20",
+      "mol_id": "IHOSAA",
+      "max_neighbors": 20,
+      "geom_tag": "MLIP relax (training setting) set A h11p",
+      "ref": {
+        "cpprop": "qtaim\\IHOSAA_orig.CPprop.txt",
+        "xyz": "sample/xyz\\IHOSAA.xyz",
+        "energy_ha": -2268.7217003
+      },
+      "mlip": {
+        "cpprop": "qtaim\\IHOSAA_mlip.CPprop.txt",
+        "xyz": "sample/xyz\\IHOSAA.eqv2.xyz",
+        "energy_ha": -2268.71522468
+      }
+    },
+    {
+      "run_id": "JOFCIQ/mn20",
+      "mol_id": "JOFCIQ",
+      "max_neighbors": 20,
+      "geom_tag": "MLIP relax (training setting) set A h11p",
+      "ref": {
+        "cpprop": "qtaim\\JOFCIQ_orig.CPprop.txt",
+        "xyz": "sample/xyz\\JOFCIQ.xyz",
+        "energy_ha": -1885.84544142
+      },
+      "mlip": {
+        "cpprop": "qtaim\\JOFCIQ_mlip.CPprop.txt",
+        "xyz": "sample/xyz\\JOFCIQ.eqv2.xyz",
+        "energy_ha": -1885.84708777
+      }
+    },
+    {
+      "run_id": "RUGMUB/mn20",
+      "mol_id": "RUGMUB",
+      "max_neighbors": 20,
+      "geom_tag": "MLIP relax (training setting) set A h11p",
+      "ref": {
+        "cpprop": "qtaim\\RUGMUB_orig.CPprop.txt",
+        "xyz": "sample/xyz\\RUGMUB.xyz",
+        "energy_ha": -2051.79950812
+      },
+      "mlip": {
+        "cpprop": "qtaim\\RUGMUB_mlip.CPprop.txt",
+        "xyz": "sample/xyz\\RUGMUB.eqv2.xyz",
+        "energy_ha": -2051.79553139
+      }
+    },
+    {
+      "run_id": "QOLPEM/mn20",
+      "mol_id": "QOLPEM",
+      "max_neighbors": 20,
+      "geom_tag": "MLIP relax (training setting) set B h2_4",
+      "ref": {
+        "cpprop": "qtaim\\QOLPEM_orig.CPprop.txt",
+        "xyz": "sample/xyz\\QOLPEM.xyz",
+        "energy_ha": -1872.41075352
+      },
+      "mlip": {
+        "cpprop": "qtaim\\QOLPEM_mlip.CPprop.txt",
+        "xyz": "sample/xyz\\QOLPEM.eqv2.xyz",
+        "energy_ha": -1872.19546821
+      }
+    },
+    {
+      "run_id": "FEVWEL/mn20",
+      "mol_id": "FEVWEL",
+      "max_neighbors": 20,
+      "geom_tag": "MLIP relax (training setting) set B h5_6",
+      "ref": {
+        "cpprop": "qtaim\\FEVWEL_orig.CPprop.txt",
+        "xyz": "sample/xyz\\FEVWEL.xyz",
+        "energy_ha": -2559.20537395
+      },
+      "mlip": {
+        "cpprop": "qtaim\\FEVWEL_mlip.CPprop.txt",
+        "xyz": "sample/xyz\\FEVWEL.eqv2.xyz",
+        "energy_ha": -2559.20167277
+      }
+    },
+    {
+      "run_id": "QAGRUM/mn20",
+      "mol_id": "QAGRUM",
+      "max_neighbors": 20,
+      "geom_tag": "MLIP relax (training setting) set B h2_4",
+      "ref": {
+        "cpprop": "qtaim\\QAGRUM_orig.CPprop.txt",
+        "xyz": "sample/xyz\\QAGRUM.xyz",
+        "energy_ha": -2770.11679307
+      },
+      "mlip": {
+        "cpprop": "qtaim\\QAGRUM_mlip.CPprop.txt",
+        "xyz": "sample/xyz\\QAGRUM.eqv2.xyz",
+        "energy_ha": -2770.1126096
+      }
+    },
+    {
+      "run_id": "WILDON/mn20",
+      "mol_id": "WILDON",
+      "max_neighbors": 20,
+      "geom_tag": "MLIP relax (training setting) set B h11p",
+      "ref": {
+        "cpprop": "qtaim\\WILDON_orig.CPprop.txt",
+        "xyz": "sample/xyz\\WILDON.xyz",
+        "energy_ha": -2530.39828612
+      },
+      "mlip": {
+        "cpprop": "qtaim\\WILDON_mlip.CPprop.txt",
+        "xyz": "sample/xyz\\WILDON.eqv2.xyz",
+        "energy_ha": -2530.38704223
+      }
+    },
+    {
+      "run_id": "HUFKOI/mn20",
+      "mol_id": "HUFKOI",
+      "max_neighbors": 20,
+      "geom_tag": "MLIP relax (training setting) set B h11p",
+      "ref": {
+        "cpprop": "qtaim\\HUFKOI_orig.CPprop.txt",
+        "xyz": "sample/xyz\\HUFKOI.xyz",
+        "energy_ha": -1730.67657251
+      },
+      "mlip": {
+        "cpprop": "qtaim\\HUFKOI_mlip.CPprop.txt",
+        "xyz": "sample/xyz\\HUFKOI.eqv2.xyz",
+        "energy_ha": -1730.66808711
+      }
+    }
+  ]
+}
