@@ -1,0 +1,85 @@
+mol_id,step,nproc,wall_h,core_h,basis,note
+BARQIV,mlip_sp,16,0.311,4.97,measured,
+BARQIV,qtaim,8,,,missing,批处理日志缺失或跨零点，成本低估
+BARQIV,ref_sp,16,0.316,5.06,measured,A 场景不付，B 场景要付
+CEYCOY,mlip_sp,8,0.891,7.13,measured,
+CEYCOY,qtaim,8,0.0063,0.05,measured,线程数为常数假设
+CEYCOY,ref_sp,8,0.401,3.21,measured,A 场景不付，B 场景要付
+COKGIS,mlip_sp,8,1.301,10.4,measured,
+COKGIS,qtaim,8,0.0163,0.13,measured,线程数为常数假设
+COKGIS,ref_sp,16,1.261,20.18,measured,A 场景不付，B 场景要付
+FEVWEL,mlip_sp,8,0.879,7.03,measured,
+FEVWEL,qtaim,8,0.01,0.08,measured,线程数为常数假设
+FEVWEL,ref_sp,8,0.928,7.43,measured,A 场景不付，B 场景要付
+GUKSEM,mlip_sp,8,1.211,9.68,measured,
+GUKSEM,qtaim,8,0.0138,0.11,measured,线程数为常数假设
+GUKSEM,ref_sp,8,1.14,9.12,measured,A 场景不付，B 场景要付
+HIXYES,mlip_sp,16,0.341,5.46,measured,
+HIXYES,qtaim,8,,,missing,批处理日志缺失或跨零点，成本低估
+HIXYES,ref_sp,16,0.693,11.09,measured,A 场景不付，B 场景要付
+HUFKOI,mlip_sp,8,0.677,5.42,measured,
+HUFKOI,qtaim,8,0.0075,0.06,measured,线程数为常数假设
+HUFKOI,ref_sp,8,0.73,5.84,measured,A 场景不付，B 场景要付
+IHORON,mlip_sp,8,1.205,9.64,measured,
+IHORON,qtaim,8,0.0125,0.1,measured,线程数为常数假设
+IHORON,ref_sp,8,1.306,10.45,measured,A 场景不付，B 场景要付
+IHOSAA,mlip_sp,8,1.004,8.03,measured,
+IHOSAA,qtaim,8,0.01,0.08,measured,线程数为常数假设
+IHOSAA,ref_sp,16,1.051,16.81,measured,A 场景不付，B 场景要付
+JOBCIM,mlip_sp,8,0.737,5.89,measured,
+JOBCIM,qtaim,8,0.0075,0.06,measured,线程数为常数假设
+JOBCIM,ref_sp,8,1.07,8.56,measured,A 场景不付，B 场景要付
+JOFCIQ,mlip_sp,8,1.519,12.15,measured,
+JOFCIQ,qtaim,8,0.015,0.12,measured,线程数为常数假设
+JOFCIQ,ref_sp,8,1.517,12.14,measured,A 场景不付，B 场景要付
+MAPHAN,mlip_sp,8,0.454,3.63,measured,
+MAPHAN,qtaim,8,0.0037,0.03,measured,线程数为常数假设
+MAPHAN,ref_sp,8,0.597,4.77,measured,A 场景不付，B 场景要付
+MOGHIA,mlip_sp,8,1.289,10.32,measured,
+MOGHIA,qtaim,8,0.0163,0.13,measured,线程数为常数假设
+MOGHIA,ref_sp,8,1.308,10.46,measured,A 场景不付，B 场景要付
+NEQYOA,mlip_sp,8,1.443,11.54,measured,
+NEQYOA,qtaim,8,0.0138,0.11,measured,线程数为常数假设
+NEQYOA,ref_sp,16,1.142,18.27,measured,A 场景不付，B 场景要付
+PIWNAL,mlip_sp,8,1.181,9.45,measured,
+PIWNAL,qtaim,8,0.01,0.08,measured,线程数为常数假设
+PIWNAL,ref_sp,8,1.196,9.57,measured,A 场景不付，B 场景要付
+QAGRUM,mlip_sp,8,0.74,5.92,measured,
+QAGRUM,qtaim,8,0.01,0.08,measured,线程数为常数假设
+QAGRUM,ref_sp,8,0.739,5.92,measured,A 场景不付，B 场景要付
+QIFWUZ,mlip_sp,8,1.297,10.38,measured,
+QIFWUZ,qtaim,8,0.0175,0.14,measured,线程数为常数假设
+QIFWUZ,ref_sp,8,1.474,11.79,measured,A 场景不付，B 场景要付
+QOLPEM,mlip_sp,8,1.011,8.09,measured,
+QOLPEM,qtaim,8,0.0063,0.05,measured,线程数为常数假设
+QOLPEM,ref_sp,8,0.508,4.06,measured,A 场景不付，B 场景要付
+RUGMUB,mlip_sp,8,0.698,5.59,measured,
+RUGMUB,qtaim,8,0.0075,0.06,measured,线程数为常数假设
+RUGMUB,ref_sp,8,0.795,6.36,measured,A 场景不付，B 场景要付
+SUPVOP,mlip_sp,8,0.693,5.54,measured,
+SUPVOP,qtaim,8,0.0075,0.06,measured,线程数为常数假设
+SUPVOP,ref_sp,8,0.773,6.18,measured,A 场景不付，B 场景要付
+TISHEI,mlip_sp,16,0.065,1.03,measured,
+TISHEI,qtaim,8,,,missing,批处理日志缺失或跨零点，成本低估
+TISHEI,ref_sp,16,0.066,1.05,measured,A 场景不付，B 场景要付
+VAQXAN,mlip_sp,8,0.563,4.5,measured,
+VAQXAN,qtaim,8,0.0063,0.05,measured,线程数为常数假设
+VAQXAN,ref_sp,8,0.569,4.55,measured,A 场景不付，B 场景要付
+WILDON,mlip_sp,8,1.294,10.35,measured,
+WILDON,qtaim,8,0.0175,0.14,measured,线程数为常数假设
+WILDON,ref_sp,8,1.327,10.62,measured,A 场景不付，B 场景要付
+WOQNOH,mlip_sp,8,1.532,12.25,measured,
+WOQNOH,qtaim,8,0.0175,0.14,measured,线程数为常数假设
+WOQNOH,ref_sp,8,1.804,14.43,measured,A 场景不付，B 场景要付
+XISCAD,mlip_sp,8,1.154,9.24,measured,
+XISCAD,qtaim,8,0.0125,0.1,measured,线程数为常数假设
+XISCAD,ref_sp,8,1.104,8.83,measured,A 场景不付，B 场景要付
+XUYCAV,mlip_sp,16,0.749,11.99,measured,
+XUYCAV,qtaim,8,,,missing,批处理日志缺失或跨零点，成本低估
+XUYCAV,ref_sp,16,0.729,11.66,measured,A 场景不付，B 场景要付
+YUPCIV,mlip_sp,8,5.761,46.09,measured,
+YUPCIV,qtaim,8,0.005,0.04,measured,线程数为常数假设
+YUPCIV,ref_sp,8,0.869,6.95,measured,A 场景不付，B 场景要付
+ZIHDUR,mlip_sp,8,0.481,3.85,measured,
+ZIHDUR,qtaim,8,0.005,0.04,measured,线程数为常数假设
+ZIHDUR,ref_sp,8,0.494,3.95,measured,A 场景不付，B 场景要付

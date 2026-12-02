@@ -1,0 +1,469 @@
+run_id,mol_id,bond,elem_pair,status_raw,r_ref_A,r_mlip_A,value_ref,value_mlip,abs_dev,rel_dev,label_status,track,label_any,severity_grade,evidence,review_version
+BARQIV/mn20,BARQIV,Ti1-Cl2,Cl-Ti,paired,2.2920,2.2895,0.205629,0.203500,-0.002129,-0.010353,confirmed,numeric,0,0,rel=-0.010 abs=-0.0021,v1
+BARQIV/mn20,BARQIV,Ti1-Cl3,Cl-Ti,paired,2.2860,2.2835,0.209780,0.207419,-0.002360,-0.011252,confirmed,numeric,0,0,rel=-0.011 abs=-0.0024,v1
+BARQIV/mn20,BARQIV,Ti1-N5,N-Ti,paired,1.7739,1.8192,0.592109,0.554142,-0.037967,-0.064121,confirmed,numeric,0,0,rel=-0.064 abs=-0.0380,v1
+BARQIV/mn20,BARQIV,C9-Ti1,,absent,,,,,,,absent,none,0,0,absent,v1
+BARQIV/mn20,BARQIV,Ti1-C10,C-Ti,paired,2.3561,2.3743,0.144671,0.138910,-0.005761,-0.039822,confirmed,numeric,0,0,rel=-0.040 abs=-0.0058,v1
+BARQIV/mn20,BARQIV,Ti1-C11,C-Ti,paired,2.3623,2.3759,0.153462,0.146857,-0.006605,-0.043039,confirmed,numeric,0,0,rel=-0.043 abs=-0.0066,v1
+BARQIV/mn20,BARQIV,C15-Ti1,,absent,,,,,,,absent,none,0,0,absent,v1
+BARQIV/mn20,BARQIV,C17-Ti1,,absent,,,,,,,absent,none,0,0,absent,v1
+BARQIV/mn20,BARQIV,C9-C15,C-C,paired,1.4258,1.4242,-0.785669,-0.792145,-0.006475,0.008242,confirmed,numeric,0,0,rel=+0.008 abs=-0.0065,v1
+BARQIV/mn20,BARQIV,C9-C17,C-C,paired,1.4204,1.4210,-0.798254,-0.797517,0.000737,-0.000923,confirmed,numeric,0,0,rel=-0.001 abs=+0.0007,v1
+BARQIV/mn20,BARQIV,C10-C11,C-C,paired,1.4271,1.4272,-0.770979,-0.773474,-0.002495,0.003236,confirmed,numeric,0,0,rel=+0.003 abs=-0.0025,v1
+BARQIV/mn20,BARQIV,C10-C17,C-C,paired,1.4279,1.4258,-0.776462,-0.784630,-0.008168,0.010519,confirmed,numeric,0,0,rel=+0.011 abs=-0.0082,v1
+BARQIV/mn20,BARQIV,C11-C15,C-C,paired,1.4247,1.4239,-0.783322,-0.787743,-0.004421,0.005644,confirmed,numeric,0,0,rel=+0.006 abs=-0.0044,v1
+CEYCOY/mn20,CEYCOY,Ti1-C2,C-Ti,paired,2.1936,2.2246,0.066802,0.057611,-0.009191,-0.137585,confirmed,numeric,0,0,rel=-0.138 abs=-0.0092,v1
+CEYCOY/mn20,CEYCOY,C3-Ti1,,absent,,,,,,,absent,none,0,0,absent,v1
+CEYCOY/mn20,CEYCOY,C4-Ti1,,absent,,,,,,,absent,none,0,0,absent,v1
+CEYCOY/mn20,CEYCOY,Ti1-C9,C-Ti,paired,2.1936,2.2206,0.066765,0.058752,-0.008012,-0.120011,confirmed,numeric,0,0,rel=-0.120 abs=-0.0080,v1
+CEYCOY/mn20,CEYCOY,Ti1-C10,C-Ti,paired,2.3754,2.4173,0.143630,0.130818,-0.012812,-0.089203,confirmed,numeric,0,0,rel=-0.089 abs=-0.0128,v1
+CEYCOY/mn20,CEYCOY,Ti1-C11,C-Ti,paired,2.3753,2.4163,0.143566,0.130491,-0.013075,-0.091072,confirmed,numeric,0,0,rel=-0.091 abs=-0.0131,v1
+CEYCOY/mn20,CEYCOY,C12-Ti1,,absent,,,,,,,absent,none,0,0,absent,v1
+CEYCOY/mn20,CEYCOY,Ti1-C13,C-Ti,paired,2.4408,2.4580,0.140900,0.132196,-0.008704,-0.061772,confirmed,numeric,0,0,rel=-0.062 abs=-0.0087,v1
+CEYCOY/mn20,CEYCOY,C14-Ti1,,absent,,,,,,,absent,none,0,0,absent,v1
+CEYCOY/mn20,CEYCOY,Ti1-C15,C-Ti,paired,2.4028,2.4273,0.147758,0.137836,-0.009922,-0.067154,confirmed,numeric,0,0,rel=-0.067 abs=-0.0099,v1
+CEYCOY/mn20,CEYCOY,Ti1-C16,C-Ti,paired,2.4021,2.4241,0.148105,0.138924,-0.009181,-0.061991,confirmed,numeric,0,0,rel=-0.062 abs=-0.0092,v1
+CEYCOY/mn20,CEYCOY,Ti1-C17,C-Ti,paired,2.3917,2.4198,0.136389,0.128299,-0.008090,-0.059318,confirmed,numeric,0,0,rel=-0.059 abs=-0.0081,v1
+CEYCOY/mn20,CEYCOY,C18-Ti1,,absent,,,,,,,absent,none,0,0,absent,v1
+CEYCOY/mn20,CEYCOY,Ti1-C19,C-Ti,paired,2.3926,2.4246,0.136340,0.127560,-0.008779,-0.064394,confirmed,numeric,0,0,rel=-0.064 abs=-0.0088,v1
+CEYCOY/mn20,CEYCOY,C2-C3,C-C,paired,1.4931,1.4898,-0.662684,-0.670941,-0.008257,0.012460,confirmed,numeric,0,0,rel=+0.012 abs=-0.0083,v1
+CEYCOY/mn20,CEYCOY,C3-C4,C-C,paired,1.4325,1.4355,-0.826365,-0.816249,0.010116,-0.012242,confirmed,numeric,0,0,rel=-0.012 abs=+0.0101,v1
+CEYCOY/mn20,CEYCOY,C4-C9,C-C,paired,1.4931,1.4912,-0.662881,-0.666863,-0.003982,0.006008,confirmed,numeric,0,0,rel=+0.006 abs=-0.0040,v1
+CEYCOY/mn20,CEYCOY,C10-C11,C-C,paired,1.4291,1.4295,-0.766369,-0.768952,-0.002583,0.003371,confirmed,numeric,0,0,rel=+0.003 abs=-0.0026,v1
+CEYCOY/mn20,CEYCOY,C10-C14,C-C,paired,1.4217,1.4209,-0.793112,-0.798238,-0.005126,0.006463,confirmed,numeric,0,0,rel=+0.006 abs=-0.0051,v1
+CEYCOY/mn20,CEYCOY,C11-C12,C-C,paired,1.4217,1.4217,-0.793078,-0.795953,-0.002874,0.003624,confirmed,numeric,0,0,rel=+0.004 abs=-0.0029,v1
+CEYCOY/mn20,CEYCOY,C12-C13,C-C,paired,1.4217,1.4225,-0.796510,-0.795151,0.001359,-0.001706,confirmed,numeric,0,0,rel=-0.002 abs=+0.0014,v1
+CEYCOY/mn20,CEYCOY,C13-C14,C-C,paired,1.4218,1.4237,-0.796349,-0.791441,0.004909,-0.006164,confirmed,numeric,0,0,rel=-0.006 abs=+0.0049,v1
+CEYCOY/mn20,CEYCOY,C15-C16,C-C,paired,1.4228,1.4250,-0.792307,-0.787019,0.005288,-0.006674,confirmed,numeric,0,0,rel=-0.007 abs=+0.0053,v1
+CEYCOY/mn20,CEYCOY,C15-C19,C-C,paired,1.4248,1.4233,-0.789818,-0.796243,-0.006425,0.008134,confirmed,numeric,0,0,rel=+0.008 abs=-0.0064,v1
+CEYCOY/mn20,CEYCOY,C16-C17,C-C,paired,1.4248,1.4233,-0.789580,-0.795330,-0.005750,0.007282,confirmed,numeric,0,0,rel=+0.007 abs=-0.0057,v1
+CEYCOY/mn20,CEYCOY,C17-C18,C-C,paired,1.4227,1.4244,-0.789819,-0.786362,0.003456,-0.004376,confirmed,numeric,0,0,rel=-0.004 abs=+0.0035,v1
+CEYCOY/mn20,CEYCOY,C18-C19,C-C,paired,1.4226,1.4235,-0.790068,-0.789476,0.000592,-0.000749,confirmed,numeric,0,0,rel=-0.001 abs=+0.0006,v1
+COKGIS/mn20,COKGIS,Ti1-S2,S-Ti,paired,2.4103,2.4577,0.103754,0.086600,-0.017154,-0.165335,confirmed,numeric,0,0,rel=-0.165 abs=-0.0172,v1
+COKGIS/mn20,COKGIS,Ti1-S6,S-Ti,paired,2.4342,2.4817,0.099542,0.083416,-0.016125,-0.161997,confirmed,numeric,0,0,rel=-0.162 abs=-0.0161,v1
+COKGIS/mn20,COKGIS,C9-Ti1,,absent,,,,,,,absent,none,0,0,absent,v1
+COKGIS/mn20,COKGIS,Ti1-C10,C-Ti,lost,2.3712,2.4312,0.150963,,,,pending,unknown,,,D 待定标签,v1
+COKGIS/mn20,COKGIS,Ti1-C11,C-Ti,paired,2.3605,2.4138,0.143530,0.124848,-0.018682,-0.130164,confirmed,numeric,0,0,rel=-0.130 abs=-0.0187,v1
+COKGIS/mn20,COKGIS,C12-Ti1,,absent,,,,,,,absent,none,0,0,absent,v1
+COKGIS/mn20,COKGIS,C13-Ti1,,absent,,,,,,,absent,none,0,0,absent,v1
+COKGIS/mn20,COKGIS,C17-Ti1,,absent,,,,,,,absent,none,0,0,absent,v1
+COKGIS/mn20,COKGIS,Ti1-C18,C-Ti,lost,2.3805,2.4390,0.146194,,,,pending,unknown,,,D 待定标签,v1
+COKGIS/mn20,COKGIS,Ti1-C19,C-Ti,paired,2.3672,2.4119,0.139429,0.124311,-0.015118,-0.108425,confirmed,numeric,0,0,rel=-0.108 abs=-0.0151,v1
+COKGIS/mn20,COKGIS,C20-Ti1,,absent,,,,,,,absent,none,0,0,absent,v1
+COKGIS/mn20,COKGIS,Ti1-C21,C-Ti,paired,2.3852,2.4243,0.141145,0.127575,-0.013571,-0.096148,confirmed,numeric,0,0,rel=-0.096 abs=-0.0136,v1
+COKGIS/mn20,COKGIS,C9-C10,C-C,paired,1.4332,1.4341,-0.756813,-0.760218,-0.003405,0.004499,confirmed,numeric,0,0,rel=+0.004 abs=-0.0034,v1
+COKGIS/mn20,COKGIS,C9-C13,C-C,paired,1.4378,1.4374,-0.748575,-0.753994,-0.005419,0.007240,confirmed,numeric,0,0,rel=+0.007 abs=-0.0054,v1
+COKGIS/mn20,COKGIS,C10-C11,C-C,paired,1.4235,1.4222,-0.790026,-0.797691,-0.007665,0.009702,confirmed,numeric,0,0,rel=+0.010 abs=-0.0077,v1
+COKGIS/mn20,COKGIS,C11-C12,C-C,paired,1.4241,1.4230,-0.797818,-0.803404,-0.005586,0.007001,confirmed,numeric,0,0,rel=+0.007 abs=-0.0056,v1
+COKGIS/mn20,COKGIS,C12-C13,C-C,paired,1.4233,1.4221,-0.799752,-0.807987,-0.008235,0.010297,confirmed,numeric,0,0,rel=+0.010 abs=-0.0082,v1
+COKGIS/mn20,COKGIS,C17-C18,C-C,paired,1.4279,1.4289,-0.767062,-0.770848,-0.003785,0.004935,confirmed,numeric,0,0,rel=+0.005 abs=-0.0038,v1
+COKGIS/mn20,COKGIS,C17-C21,C-C,paired,1.4394,1.4399,-0.739935,-0.742801,-0.002866,0.003873,confirmed,numeric,0,0,rel=+0.004 abs=-0.0029,v1
+COKGIS/mn20,COKGIS,C18-C19,C-C,paired,1.4288,1.4257,-0.777329,-0.790542,-0.013212,0.016997,confirmed,numeric,0,0,rel=+0.017 abs=-0.0132,v1
+COKGIS/mn20,COKGIS,C19-C20,C-C,paired,1.4204,1.4217,-0.805302,-0.803846,0.001457,-0.001809,confirmed,numeric,0,0,rel=-0.002 abs=+0.0015,v1
+COKGIS/mn20,COKGIS,C20-C21,C-C,paired,1.4202,1.4202,-0.804271,-0.807292,-0.003020,0.003756,confirmed,numeric,0,0,rel=+0.004 abs=-0.0030,v1
+FEVWEL/mn20,FEVWEL,Ti1-Cl2,Cl-Ti,paired,2.2548,2.2665,0.230242,0.221926,-0.008317,-0.036121,confirmed,numeric,0,0,rel=-0.036 abs=-0.0083,v1
+FEVWEL/mn20,FEVWEL,Ti1-Cl3,Cl-Ti,paired,2.2583,2.2770,0.228625,0.214383,-0.014242,-0.062293,confirmed,numeric,0,0,rel=-0.062 abs=-0.0142,v1
+FEVWEL/mn20,FEVWEL,Ti1-N4,N-Ti,paired,1.8871,1.9466,0.427888,0.375668,-0.052220,-0.122042,confirmed,numeric,0,0,rel=-0.122 abs=-0.0522,v1
+FEVWEL/mn20,FEVWEL,Ti1-C5,C-Ti,paired,2.3486,2.3570,0.144100,0.137043,-0.007058,-0.048977,confirmed,numeric,0,0,rel=-0.049 abs=-0.0071,v1
+FEVWEL/mn20,FEVWEL,C6-Ti1,,absent,,,,,,,absent,none,0,0,absent,v1
+FEVWEL/mn20,FEVWEL,Ti1-C8,C-Ti,paired,2.3474,2.3820,0.135207,0.127627,-0.007580,-0.056064,confirmed,numeric,0,0,rel=-0.056 abs=-0.0076,v1
+FEVWEL/mn20,FEVWEL,C10-Ti1,,absent,,,,,,,absent,none,0,0,absent,v1
+FEVWEL/mn20,FEVWEL,C19-Ti1,,absent,,,,,,,absent,none,0,0,absent,v1
+FEVWEL/mn20,FEVWEL,C26-Ti1,,absent,,,,,,,absent,none,0,0,absent,v1
+FEVWEL/mn20,FEVWEL,C5-C6,C-C,paired,1.4236,1.4265,-0.785385,-0.777382,0.008002,-0.010189,confirmed,numeric,0,0,rel=-0.010 abs=+0.0080,v1
+FEVWEL/mn20,FEVWEL,C5-C19,C-C,paired,1.4455,1.4470,-0.745021,-0.741501,0.003519,-0.004724,confirmed,numeric,0,0,rel=-0.005 abs=+0.0035,v1
+FEVWEL/mn20,FEVWEL,C6-C8,C-C,paired,1.4229,1.4253,-0.787341,-0.782166,0.005175,-0.006573,confirmed,numeric,0,0,rel=-0.007 abs=+0.0052,v1
+FEVWEL/mn20,FEVWEL,C8-C10,C-C,paired,1.4393,1.4384,-0.760712,-0.767380,-0.006668,0.008765,confirmed,numeric,0,0,rel=+0.009 abs=-0.0067,v1
+FEVWEL/mn20,FEVWEL,C10-C19,C-C,paired,1.4521,1.4504,-0.752565,-0.759588,-0.007023,0.009332,confirmed,numeric,0,0,rel=+0.009 abs=-0.0070,v1
+GUKSEM/mn20,GUKSEM,Ti1-Cl2,Cl-Ti,paired,2.2464,2.2695,0.223533,0.209123,-0.014410,-0.064466,confirmed,numeric,0,0,rel=-0.064 abs=-0.0144,v1
+GUKSEM/mn20,GUKSEM,Ti1-Cl3,Cl-Ti,paired,2.2243,2.2529,0.244266,0.223754,-0.020511,-0.083971,confirmed,numeric,0,0,rel=-0.084 abs=-0.0205,v1
+GUKSEM/mn20,GUKSEM,Ti1-Cl4,Cl-Ti,paired,2.2464,2.2717,0.223532,0.207770,-0.015763,-0.070516,confirmed,numeric,0,0,rel=-0.071 abs=-0.0158,v1
+GUKSEM/mn20,GUKSEM,Ti1-N5,N-Ti,paired,2.2811,2.2967,0.167517,0.158892,-0.008625,-0.051486,confirmed,numeric,0,0,rel=-0.051 abs=-0.0086,v1
+GUKSEM/mn20,GUKSEM,Ti1-N6,N-Ti,paired,1.9511,2.0015,0.346928,0.303576,-0.043352,-0.124959,confirmed,numeric,0,0,rel=-0.125 abs=-0.0434,v1
+GUKSEM/mn20,GUKSEM,C7-Ti1,,absent,,,,,,,absent,none,0,0,absent,v1
+HIXYES/mn20,HIXYES,Ti1-Cl2,Cl-Ti,paired,2.2369,2.2764,0.230996,-0.622939,-0.853935,-3.696749,excluded_bug,unknown,,,D 数据bug:HIXYES,v1
+HIXYES/mn20,HIXYES,Ti1-Cl3,Cl-Ti,lost,2.2394,2.2725,0.230374,,,,excluded_bug,unknown,,,D 数据bug:HIXYES,v1
+HIXYES/mn20,HIXYES,Ti1-O4,O-Ti,lost,1.8140,1.8611,0.680318,,,,excluded_bug,unknown,,,D 数据bug:HIXYES,v1
+HIXYES/mn20,HIXYES,Ti1-C26,C-Ti,paired,2.3455,2.3823,0.151388,-0.895974,-1.047362,-6.918388,excluded_bug,unknown,,,D 数据bug:HIXYES,v1
+HIXYES/mn20,HIXYES,Ti1-C27,C-Ti,lost,2.3437,2.3806,0.149120,,,,excluded_bug,unknown,,,D 数据bug:HIXYES,v1
+HIXYES/mn20,HIXYES,Ti1-C29,C-Ti,new,2.3667,2.3869,,-0.960155,,,excluded_bug,unknown,,,D 数据bug:HIXYES,v1
+HIXYES/mn20,HIXYES,Ti1-C31,C-Ti,paired,2.3552,2.3762,0.148193,0.148193,0.000000,0.000000,excluded_bug,unknown,,,D 数据bug:HIXYES,v1
+HIXYES/mn20,HIXYES,C33-Ti1,,absent,,,,,,,absent,none,0,0,absent,v1
+HIXYES/mn20,HIXYES,C26-C27,C-C,paired,1.4346,1.4323,-0.760562,-0.872340,-0.111778,0.146968,excluded_bug,unknown,,,D 数据bug:HIXYES,v1
+HIXYES/mn20,HIXYES,C26-C33,C-C,paired,1.4256,1.4270,-0.785478,-0.785478,0.000000,-0.000000,excluded_bug,unknown,,,D 数据bug:HIXYES,v1
+HIXYES/mn20,HIXYES,C27-C29,C-C,paired,1.4229,1.4248,-0.792149,0.151388,0.943537,-1.191111,excluded_bug,unknown,,,D 数据bug:HIXYES,v1
+HIXYES/mn20,HIXYES,C29-C31,C-C,paired,1.4239,1.4239,-0.791049,-0.791049,0.000000,-0.000000,excluded_bug,unknown,,,D 数据bug:HIXYES,v1
+HIXYES/mn20,HIXYES,C31-C33,C-C,paired,1.4277,1.4276,-0.781927,-0.781927,0.000000,-0.000000,excluded_bug,unknown,,,D 数据bug:HIXYES,v1
+HUFKOI/mn20,HUFKOI,Ti1-O2,O-Ti,paired,1.9063,1.9214,0.484897,0.459674,-0.025222,-0.052016,confirmed,numeric,0,0,rel=-0.052 abs=-0.0252,v1
+HUFKOI/mn20,HUFKOI,Ti1-O3,O-Ti,paired,1.8899,1.9084,0.514354,0.475286,-0.039068,-0.075956,confirmed,numeric,0,0,rel=-0.076 abs=-0.0391,v1
+HUFKOI/mn20,HUFKOI,C5-Ti1,,absent,,,,,,,absent,none,0,0,absent,v1
+HUFKOI/mn20,HUFKOI,C7-Ti1,,absent,,,,,,,absent,none,0,0,absent,v1
+HUFKOI/mn20,HUFKOI,Ti1-C16,C-Ti,paired,2.3875,2.5070,0.133093,0.103353,-0.029740,-0.223456,confirmed,numeric,1,1,rel=-0.223 abs=-0.0297,v1
+HUFKOI/mn20,HUFKOI,Ti1-C18,C-Ti,lost,2.4027,2.5180,0.140626,,,,confirmed,topo,1,2,status=lost,v1
+HUFKOI/mn20,HUFKOI,Ti1-C20,C-Ti,new,2.4225,2.5135,,0.104890,,,confirmed,topo,1,2,status=new,v1
+HUFKOI/mn20,HUFKOI,Ti1-C22,C-Ti,paired,2.4367,2.5082,0.135409,0.111247,-0.024162,-0.178438,confirmed,numeric,0,0,rel=-0.178 abs=-0.0242,v1
+HUFKOI/mn20,HUFKOI,C24-Ti1,,absent,,,,,,,absent,none,0,0,absent,v1
+HUFKOI/mn20,HUFKOI,Ti1-C26,C-Ti,new,2.4132,2.4860,,0.116575,,,confirmed,topo,1,2,status=new,v1
+HUFKOI/mn20,HUFKOI,C28-Ti1,,absent,,,,,,,absent,none,0,0,absent,v1
+HUFKOI/mn20,HUFKOI,Ti1-C30,C-Ti,paired,2.3994,2.4902,0.130024,0.104771,-0.025253,-0.194220,confirmed,numeric,0,0,rel=-0.194 abs=-0.0253,v1
+HUFKOI/mn20,HUFKOI,C32-Ti1,,absent,,,,,,,absent,none,0,0,absent,v1
+HUFKOI/mn20,HUFKOI,Ti1-C34,C-Ti,paired,2.4031,2.4944,0.132350,0.107159,-0.025191,-0.190334,confirmed,numeric,0,0,rel=-0.190 abs=-0.0252,v1
+HUFKOI/mn20,HUFKOI,C16-C18,C-C,paired,1.4334,1.4282,-0.763369,-0.786517,-0.023147,0.030323,confirmed,numeric,0,0,rel=+0.030 abs=-0.0231,v1
+HUFKOI/mn20,HUFKOI,C16-C24,C-C,paired,1.4225,1.4202,-0.794498,-0.808883,-0.014385,0.018105,confirmed,numeric,0,0,rel=+0.018 abs=-0.0144,v1
+HUFKOI/mn20,HUFKOI,C18-C20,C-C,paired,1.4181,1.4168,-0.803846,-0.816439,-0.012594,0.015667,confirmed,numeric,0,0,rel=+0.016 abs=-0.0126,v1
+HUFKOI/mn20,HUFKOI,C20-C22,C-C,paired,1.4274,1.4243,-0.786652,-0.799529,-0.012877,0.016369,confirmed,numeric,0,0,rel=+0.016 abs=-0.0129,v1
+HUFKOI/mn20,HUFKOI,C22-C24,C-C,paired,1.4184,1.4208,-0.806120,-0.803456,0.002665,-0.003305,confirmed,numeric,0,0,rel=-0.003 abs=+0.0027,v1
+HUFKOI/mn20,HUFKOI,C26-C28,C-C,paired,1.4172,1.4192,-0.808247,-0.806787,0.001460,-0.001807,confirmed,numeric,0,0,rel=-0.002 abs=+0.0015,v1
+HUFKOI/mn20,HUFKOI,C26-C34,C-C,paired,1.4277,1.4252,-0.783239,-0.795343,-0.012105,0.015455,confirmed,numeric,0,0,rel=+0.015 abs=-0.0121,v1
+HUFKOI/mn20,HUFKOI,C28-C30,C-C,paired,1.4248,1.4225,-0.789494,-0.803388,-0.013894,0.017598,confirmed,numeric,0,0,rel=+0.018 abs=-0.0139,v1
+HUFKOI/mn20,HUFKOI,C30-C32,C-C,paired,1.4284,1.4273,-0.776552,-0.786597,-0.010044,0.012935,confirmed,numeric,0,0,rel=+0.013 abs=-0.0100,v1
+HUFKOI/mn20,HUFKOI,C32-C34,C-C,paired,1.4208,1.4189,-0.796066,-0.810183,-0.014117,0.017734,confirmed,numeric,0,0,rel=+0.018 abs=-0.0141,v1
+IHORON/mn20,IHORON,Ti1-O5,O-Ti,paired,1.8915,1.9056,0.521943,0.493170,-0.028774,-0.055128,confirmed,numeric,0,0,rel=-0.055 abs=-0.0288,v1
+IHORON/mn20,IHORON,Ti1-O7,O-Ti,paired,1.9231,1.9412,0.475769,0.449909,-0.025860,-0.054355,confirmed,numeric,0,0,rel=-0.054 abs=-0.0259,v1
+IHORON/mn20,IHORON,C8-Ti1,,absent,,,,,,,absent,none,0,0,absent,v1
+IHORON/mn20,IHORON,C10-Ti1,,absent,,,,,,,absent,none,0,0,absent,v1
+IHORON/mn20,IHORON,C16-Ti1,,absent,,,,,,,absent,none,0,0,absent,v1
+IHORON/mn20,IHORON,C17-Ti1,,absent,,,,,,,absent,none,0,0,absent,v1
+IHORON/mn20,IHORON,C19-Ti1,,absent,,,,,,,absent,none,0,0,absent,v1
+IHORON/mn20,IHORON,Ti1-C21,C-Ti,paired,2.3668,2.4311,0.144603,0.121349,-0.023254,-0.160811,confirmed,numeric,0,0,rel=-0.161 abs=-0.0233,v1
+IHORON/mn20,IHORON,Ti1-C23,C-Ti,paired,2.3800,2.4506,0.134780,0.115293,-0.019487,-0.144581,confirmed,numeric,0,0,rel=-0.145 abs=-0.0195,v1
+IHORON/mn20,IHORON,C29-Ti1,,absent,,,,,,,absent,none,0,0,absent,v1
+IHORON/mn20,IHORON,C30-Ti1,,absent,,,,,,,absent,none,0,0,absent,v1
+IHORON/mn20,IHORON,Ti1-C32,C-Ti,paired,2.3835,2.4585,0.136360,0.114983,-0.021377,-0.156771,confirmed,numeric,0,0,rel=-0.157 abs=-0.0214,v1
+IHORON/mn20,IHORON,Ti1-C34,C-Ti,new,2.3950,2.4497,,0.121666,,,confirmed,topo,1,2,status=new,v1
+IHORON/mn20,IHORON,Ti1-C36,C-Ti,paired,2.3902,2.4584,0.134862,0.114029,-0.020833,-0.154477,confirmed,numeric,0,0,rel=-0.154 abs=-0.0208,v1
+IHORON/mn20,IHORON,C16-C17,C-C,paired,1.4231,1.4258,-0.805292,-0.800631,0.004662,-0.005789,confirmed,numeric,0,0,rel=-0.006 abs=+0.0047,v1
+IHORON/mn20,IHORON,C16-C23,C-C,paired,1.4282,1.4260,-0.786674,-0.798458,-0.011784,0.014979,confirmed,numeric,0,0,rel=+0.015 abs=-0.0118,v1
+IHORON/mn20,IHORON,C17-C19,C-C,paired,1.4271,1.4248,-0.789919,-0.800708,-0.010789,0.013658,confirmed,numeric,0,0,rel=+0.014 abs=-0.0108,v1
+IHORON/mn20,IHORON,C19-C21,C-C,paired,1.4186,1.4177,-0.801153,-0.810855,-0.009702,0.012110,confirmed,numeric,0,0,rel=+0.012 abs=-0.0097,v1
+IHORON/mn20,IHORON,C21-C23,C-C,paired,1.4346,1.4332,-0.759446,-0.768931,-0.009484,0.012488,confirmed,numeric,0,0,rel=+0.012 abs=-0.0095,v1
+IHORON/mn20,IHORON,C29-C30,C-C,paired,1.4245,1.4265,-0.792895,-0.793914,-0.001019,0.001285,confirmed,numeric,0,0,rel=+0.001 abs=-0.0010,v1
+IHORON/mn20,IHORON,C29-C36,C-C,paired,1.4330,1.4302,-0.774388,-0.786697,-0.012309,0.015896,confirmed,numeric,0,0,rel=+0.016 abs=-0.0123,v1
+IHORON/mn20,IHORON,C30-C32,C-C,paired,1.4241,1.4215,-0.791742,-0.806600,-0.014859,0.018767,confirmed,numeric,0,0,rel=+0.019 abs=-0.0149,v1
+IHORON/mn20,IHORON,C32-C34,C-C,paired,1.4273,1.4273,-0.779247,-0.783863,-0.004616,0.005924,confirmed,numeric,0,0,rel=+0.006 abs=-0.0046,v1
+IHORON/mn20,IHORON,C34-C36,C-C,paired,1.4206,1.4215,-0.798343,-0.802013,-0.003670,0.004597,confirmed,numeric,0,0,rel=+0.005 abs=-0.0037,v1
+IHOSAA/mn20,IHOSAA,Ti1-O3,O-Ti,paired,1.9276,1.9362,0.461541,0.448111,-0.013430,-0.029098,confirmed,numeric,0,0,rel=-0.029 abs=-0.0134,v1
+IHOSAA/mn20,IHOSAA,Ti1-O4,O-Ti,paired,1.8912,1.9237,0.517573,0.464032,-0.053541,-0.103446,confirmed,numeric,0,0,rel=-0.103 abs=-0.0535,v1
+IHOSAA/mn20,IHOSAA,Ti1-C6,C-Ti,paired,2.4040,2.4652,0.142779,0.122310,-0.020469,-0.143361,confirmed,numeric,0,0,rel=-0.143 abs=-0.0205,v1
+IHOSAA/mn20,IHOSAA,C8-Ti1,,absent,,,,,,,absent,none,0,0,absent,v1
+IHOSAA/mn20,IHOSAA,Ti1-C10,C-Ti,paired,2.3852,2.4431,0.133088,0.115018,-0.018070,-0.135775,confirmed,numeric,0,0,rel=-0.136 abs=-0.0181,v1
+IHOSAA/mn20,IHOSAA,Ti1-C12,C-Ti,paired,2.4090,2.4603,0.137245,0.120133,-0.017112,-0.124679,confirmed,numeric,0,0,rel=-0.125 abs=-0.0171,v1
+IHOSAA/mn20,IHOSAA,Ti1-C14,C-Ti,lost,2.4242,2.4914,0.125953,,,,confirmed,topo,1,2,status=lost,v1
+IHOSAA/mn20,IHOSAA,Ti1-C19,C-Ti,paired,2.3833,2.4765,0.134294,0.108877,-0.025417,-0.189263,confirmed,numeric,0,0,rel=-0.189 abs=-0.0254,v1
+IHOSAA/mn20,IHOSAA,Ti1-C21,C-Ti,paired,2.3798,2.4626,0.141903,0.114297,-0.027607,-0.194546,confirmed,numeric,0,0,rel=-0.195 abs=-0.0276,v1
+IHOSAA/mn20,IHOSAA,C23-Ti1,,absent,,,,,,,absent,none,0,0,absent,v1
+IHOSAA/mn20,IHOSAA,C25-Ti1,,absent,,,,,,,absent,none,0,0,absent,v1
+IHOSAA/mn20,IHOSAA,C27-Ti1,,absent,,,,,,,absent,none,0,0,absent,v1
+IHOSAA/mn20,IHOSAA,C32-Ti1,,absent,,,,,,,absent,none,0,0,absent,v1
+IHOSAA/mn20,IHOSAA,C41-Ti1,,absent,,,,,,,absent,none,0,0,absent,v1
+IHOSAA/mn20,IHOSAA,C6-C8,C-C,paired,1.4172,1.4194,-0.808618,-0.806794,0.001824,-0.002255,confirmed,numeric,0,0,rel=-0.002 abs=+0.0018,v1
+IHOSAA/mn20,IHOSAA,C6-C14,C-C,paired,1.4338,1.4316,-0.772469,-0.782866,-0.010397,0.013459,confirmed,numeric,0,0,rel=+0.013 abs=-0.0104,v1
+IHOSAA/mn20,IHOSAA,C8-C10,C-C,paired,1.4237,1.4234,-0.791689,-0.797594,-0.005905,0.007458,confirmed,numeric,0,0,rel=+0.007 abs=-0.0059,v1
+IHOSAA/mn20,IHOSAA,C10-C12,C-C,paired,1.4287,1.4295,-0.777603,-0.779726,-0.002123,0.002730,confirmed,numeric,0,0,rel=+0.003 abs=-0.0021,v1
+IHOSAA/mn20,IHOSAA,C12-C14,C-C,paired,1.4246,1.4232,-0.790937,-0.801297,-0.010360,0.013098,confirmed,numeric,0,0,rel=+0.013 abs=-0.0104,v1
+IHOSAA/mn20,IHOSAA,C19-C21,C-C,paired,1.4341,1.4313,-0.761643,-0.776822,-0.015179,0.019929,confirmed,numeric,0,0,rel=+0.020 abs=-0.0152,v1
+IHOSAA/mn20,IHOSAA,C19-C27,C-C,paired,1.4263,1.4247,-0.790935,-0.802599,-0.011664,0.014747,confirmed,numeric,0,0,rel=+0.015 abs=-0.0117,v1
+IHOSAA/mn20,IHOSAA,C21-C23,C-C,paired,1.4176,1.4192,-0.804305,-0.806473,-0.002169,0.002696,confirmed,numeric,0,0,rel=+0.003 abs=-0.0022,v1
+IHOSAA/mn20,IHOSAA,C23-C25,C-C,paired,1.4262,1.4250,-0.790207,-0.797850,-0.007643,0.009672,confirmed,numeric,0,0,rel=+0.010 abs=-0.0076,v1
+IHOSAA/mn20,IHOSAA,C25-C27,C-C,paired,1.4254,1.4268,-0.794964,-0.795566,-0.000602,0.000757,confirmed,numeric,0,0,rel=+0.001 abs=-0.0006,v1
+JOBCIM/mn20,JOBCIM,Ti1-O2,O-Ti,paired,1.8955,1.9255,0.528406,0.478806,-0.049601,-0.093868,confirmed,numeric,0,0,rel=-0.094 abs=-0.0496,v1
+JOBCIM/mn20,JOBCIM,Ti1-C9,C-Ti,paired,2.4190,2.5136,0.128167,0.105004,-0.023163,-0.180726,confirmed,numeric,0,0,rel=-0.181 abs=-0.0232,v1
+JOBCIM/mn20,JOBCIM,C10-Ti1,,absent,,,,,,,absent,none,0,0,absent,v1
+JOBCIM/mn20,JOBCIM,C11-Ti1,,absent,,,,,,,absent,none,0,0,absent,v1
+JOBCIM/mn20,JOBCIM,Ti1-C12,C-Ti,paired,2.4071,2.4728,0.133809,0.112995,-0.020814,-0.155547,confirmed,numeric,0,0,rel=-0.156 abs=-0.0208,v1
+JOBCIM/mn20,JOBCIM,Ti1-C13,C-Ti,lost,2.4097,2.4968,0.133917,,,,confirmed,topo,1,2,status=lost,v1
+JOBCIM/mn20,JOBCIM,Ti1-O24,O-Ti,paired,1.8955,1.9255,0.528412,0.478795,-0.049617,-0.093899,confirmed,numeric,0,0,rel=-0.094 abs=-0.0496,v1
+JOBCIM/mn20,JOBCIM,Ti1-C25,C-Ti,paired,2.4190,2.5136,0.128167,0.105003,-0.023164,-0.180731,confirmed,numeric,0,0,rel=-0.181 abs=-0.0232,v1
+JOBCIM/mn20,JOBCIM,C26-Ti1,,absent,,,,,,,absent,none,0,0,absent,v1
+JOBCIM/mn20,JOBCIM,C27-Ti1,,absent,,,,,,,absent,none,0,0,absent,v1
+JOBCIM/mn20,JOBCIM,Ti1-C28,C-Ti,paired,2.4071,2.4728,0.133804,0.112998,-0.020806,-0.155498,confirmed,numeric,0,0,rel=-0.155 abs=-0.0208,v1
+JOBCIM/mn20,JOBCIM,Ti1-C29,C-Ti,lost,2.4097,2.4968,0.133917,,,,confirmed,topo,1,2,status=lost,v1
+JOBCIM/mn20,JOBCIM,C9-C10,C-C,paired,1.4187,1.4170,-0.806462,-0.817671,-0.011209,0.013899,confirmed,numeric,0,0,rel=+0.014 abs=-0.0112,v1
+JOBCIM/mn20,JOBCIM,C9-C13,C-C,paired,1.4335,1.4292,-0.766048,-0.785861,-0.019813,0.025864,confirmed,numeric,0,0,rel=+0.026 abs=-0.0198,v1
+JOBCIM/mn20,JOBCIM,C10-C11,C-C,paired,1.4176,1.4192,-0.809410,-0.808695,0.000715,-0.000883,confirmed,numeric,0,0,rel=-0.001 abs=+0.0007,v1
+JOBCIM/mn20,JOBCIM,C11-C12,C-C,paired,1.4288,1.4275,-0.780736,-0.787868,-0.007131,0.009134,confirmed,numeric,0,0,rel=+0.009 abs=-0.0071,v1
+JOBCIM/mn20,JOBCIM,C12-C13,C-C,paired,1.4178,1.4180,-0.803245,-0.810179,-0.006934,0.008632,confirmed,numeric,0,0,rel=+0.009 abs=-0.0069,v1
+JOBCIM/mn20,JOBCIM,C25-C26,C-C,paired,1.4187,1.4170,-0.806462,-0.817672,-0.011211,0.013901,confirmed,numeric,0,0,rel=+0.014 abs=-0.0112,v1
+JOBCIM/mn20,JOBCIM,C25-C29,C-C,paired,1.4335,1.4292,-0.766049,-0.785848,-0.019798,0.025845,confirmed,numeric,0,0,rel=+0.026 abs=-0.0198,v1
+JOBCIM/mn20,JOBCIM,C26-C27,C-C,paired,1.4176,1.4192,-0.809409,-0.808693,0.000717,-0.000885,confirmed,numeric,0,0,rel=-0.001 abs=+0.0007,v1
+JOBCIM/mn20,JOBCIM,C27-C28,C-C,paired,1.4288,1.4275,-0.780737,-0.787848,-0.007111,0.009108,confirmed,numeric,0,0,rel=+0.009 abs=-0.0071,v1
+JOBCIM/mn20,JOBCIM,C28-C29,C-C,paired,1.4178,1.4180,-0.803245,-0.810199,-0.006954,0.008657,confirmed,numeric,0,0,rel=+0.009 abs=-0.0070,v1
+JOFCIQ/mn20,JOFCIQ,C1-Ti49,C-Ti,paired,2.4461,2.4496,0.131602,0.130318,-0.001283,-0.009750,confirmed,numeric,0,0,rel=-0.010 abs=-0.0013,v1
+JOFCIQ/mn20,JOFCIQ,C3-Ti49,,absent,,,,,,,absent,none,0,0,absent,v1
+JOFCIQ/mn20,JOFCIQ,C5-Ti49,C-Ti,paired,2.4064,2.4102,0.139239,0.137816,-0.001423,-0.010221,confirmed,numeric,0,0,rel=-0.010 abs=-0.0014,v1
+JOFCIQ/mn20,JOFCIQ,C7-Ti49,C-Ti,paired,2.4068,2.4096,0.138525,0.137286,-0.001239,-0.008944,confirmed,numeric,0,0,rel=-0.009 abs=-0.0012,v1
+JOFCIQ/mn20,JOFCIQ,C9-Ti49,,absent,,,,,,,absent,none,0,0,absent,v1
+JOFCIQ/mn20,JOFCIQ,C11-Ti49,,absent,,,,,,,absent,none,0,0,absent,v1
+JOFCIQ/mn20,JOFCIQ,C23-Ti49,C-Ti,paired,2.3608,2.3630,0.150817,0.149489,-0.001328,-0.008806,confirmed,numeric,0,0,rel=-0.009 abs=-0.0013,v1
+JOFCIQ/mn20,JOFCIQ,C25-Ti49,,absent,,,,,,,absent,none,0,0,absent,v1
+JOFCIQ/mn20,JOFCIQ,C27-Ti49,,absent,,,,,,,absent,none,0,0,absent,v1
+JOFCIQ/mn20,JOFCIQ,C29-Ti49,,absent,,,,,,,absent,none,0,0,absent,v1
+JOFCIQ/mn20,JOFCIQ,C31-Ti49,C-Ti,paired,2.3639,2.3678,0.151750,0.150589,-0.001162,-0.007655,confirmed,numeric,0,0,rel=-0.008 abs=-0.0012,v1
+JOFCIQ/mn20,JOFCIQ,C44-Ti49,,absent,,,,,,,absent,none,0,0,absent,v1
+JOFCIQ/mn20,JOFCIQ,N45-Ti49,N-Ti,paired,2.0352,2.0373,0.316741,0.314176,-0.002565,-0.008098,confirmed,numeric,0,0,rel=-0.008 abs=-0.0026,v1
+JOFCIQ/mn20,JOFCIQ,N47-Ti49,N-Ti,paired,2.0057,2.0115,0.350200,0.344401,-0.005799,-0.016558,confirmed,numeric,0,0,rel=-0.017 abs=-0.0058,v1
+JOFCIQ/mn20,JOFCIQ,C1-C3,C-C,paired,1.4247,1.4269,-0.784241,-0.778099,0.006142,-0.007832,confirmed,numeric,0,0,rel=-0.008 abs=+0.0061,v1
+JOFCIQ/mn20,JOFCIQ,C1-C9,C-C,paired,1.4265,1.4281,-0.779845,-0.775516,0.004329,-0.005551,confirmed,numeric,0,0,rel=-0.006 abs=+0.0043,v1
+JOFCIQ/mn20,JOFCIQ,C3-C5,C-C,paired,1.4200,1.4198,-0.795488,-0.796283,-0.000795,0.000999,confirmed,numeric,0,0,rel=+0.001 abs=-0.0008,v1
+JOFCIQ/mn20,JOFCIQ,C5-C7,C-C,paired,1.4313,1.4342,-0.765607,-0.757225,0.008382,-0.010949,confirmed,numeric,0,0,rel=-0.011 abs=+0.0084,v1
+JOFCIQ/mn20,JOFCIQ,C7-C9,C-C,paired,1.4199,1.4212,-0.794423,-0.790739,0.003684,-0.004637,confirmed,numeric,0,0,rel=-0.005 abs=+0.0037,v1
+JOFCIQ/mn20,JOFCIQ,C11-C44,C-C,paired,1.4301,1.4294,-0.819205,-0.819899,-0.000693,0.000846,confirmed,numeric,0,0,rel=+0.001 abs=-0.0007,v1
+JOFCIQ/mn20,JOFCIQ,C23-C25,C-C,paired,1.4275,1.4291,-0.771463,-0.766830,0.004633,-0.006005,confirmed,numeric,0,0,rel=-0.006 abs=+0.0046,v1
+JOFCIQ/mn20,JOFCIQ,C23-C31,C-C,paired,1.4266,1.4282,-0.771719,-0.767133,0.004586,-0.005942,confirmed,numeric,0,0,rel=-0.006 abs=+0.0046,v1
+JOFCIQ/mn20,JOFCIQ,C25-C27,C-C,paired,1.4228,1.4235,-0.789527,-0.787586,0.001940,-0.002458,confirmed,numeric,0,0,rel=-0.002 abs=+0.0019,v1
+JOFCIQ/mn20,JOFCIQ,C27-C29,C-C,paired,1.4211,1.4242,-0.798931,-0.789951,0.008980,-0.011240,confirmed,numeric,0,0,rel=-0.011 abs=+0.0090,v1
+JOFCIQ/mn20,JOFCIQ,C29-C31,C-C,paired,1.4258,1.4256,-0.780260,-0.781299,-0.001039,0.001332,confirmed,numeric,0,0,rel=+0.001 abs=-0.0010,v1
+MAPHAN/mn20,MAPHAN,Ti1-C4,C-Ti,paired,2.3492,2.3218,0.155010,0.162015,0.007005,0.045188,confirmed,numeric,0,0,rel=+0.045 abs=+0.0070,v1
+MAPHAN/mn20,MAPHAN,C5-Ti1,,absent,,,,,,,absent,none,0,0,absent,v1
+MAPHAN/mn20,MAPHAN,C7-Ti1,,absent,,,,,,,absent,none,0,0,absent,v1
+MAPHAN/mn20,MAPHAN,C9-Ti1,,absent,,,,,,,absent,none,0,0,absent,v1
+MAPHAN/mn20,MAPHAN,Ti1-C11,C-Ti,new,2.3805,2.3616,,0.138676,,,confirmed,topo,1,2,status=new,v1
+MAPHAN/mn20,MAPHAN,Ti1-C13,C-Ti,paired,2.3492,2.3224,0.155010,0.161894,0.006884,0.044410,confirmed,numeric,0,0,rel=+0.044 abs=+0.0069,v1
+MAPHAN/mn20,MAPHAN,Ti1-C14,C-Ti,new,2.3804,2.3636,,0.139906,,,confirmed,topo,1,2,status=new,v1
+MAPHAN/mn20,MAPHAN,C16-Ti1,,absent,,,,,,,absent,none,0,0,absent,v1
+MAPHAN/mn20,MAPHAN,C18-Ti1,,absent,,,,,,,absent,none,0,0,absent,v1
+MAPHAN/mn20,MAPHAN,Ti1-C20,C-Ti,new,2.3805,2.3628,,0.139191,,,confirmed,topo,1,2,status=new,v1
+MAPHAN/mn20,MAPHAN,C4-C5,C-C,paired,1.4316,1.4368,-0.753444,-0.745941,0.007502,-0.009957,confirmed,numeric,0,0,rel=-0.010 abs=+0.0075,v1
+MAPHAN/mn20,MAPHAN,C4-C11,C-C,paired,1.4319,1.4380,-0.752925,-0.742053,0.010872,-0.014439,confirmed,numeric,0,0,rel=-0.014 abs=+0.0109,v1
+MAPHAN/mn20,MAPHAN,C5-C7,C-C,paired,1.4257,1.4265,-0.787867,-0.794073,-0.006206,0.007877,confirmed,numeric,0,0,rel=+0.008 abs=-0.0062,v1
+MAPHAN/mn20,MAPHAN,C7-C9,C-C,paired,1.4124,1.4253,-0.822520,-0.794793,0.027727,-0.033710,confirmed,numeric,0,0,rel=-0.034 abs=+0.0277,v1
+MAPHAN/mn20,MAPHAN,C9-C11,C-C,paired,1.4256,1.4267,-0.788279,-0.793164,-0.004885,0.006197,confirmed,numeric,0,0,rel=+0.006 abs=-0.0049,v1
+MAPHAN/mn20,MAPHAN,C13-C14,C-C,paired,1.4316,1.4377,-0.753448,-0.742937,0.010511,-0.013951,confirmed,numeric,0,0,rel=-0.014 abs=+0.0105,v1
+MAPHAN/mn20,MAPHAN,C13-C20,C-C,paired,1.4319,1.4370,-0.752928,-0.745426,0.007502,-0.009963,confirmed,numeric,0,0,rel=-0.010 abs=+0.0075,v1
+MAPHAN/mn20,MAPHAN,C14-C16,C-C,paired,1.4257,1.4266,-0.787869,-0.793728,-0.005860,0.007438,confirmed,numeric,0,0,rel=+0.007 abs=-0.0059,v1
+MAPHAN/mn20,MAPHAN,C16-C18,C-C,paired,1.4124,1.4253,-0.822517,-0.794933,0.027583,-0.033535,confirmed,numeric,0,0,rel=-0.034 abs=+0.0276,v1
+MAPHAN/mn20,MAPHAN,C18-C20,C-C,paired,1.4256,1.4266,-0.788280,-0.793635,-0.005355,0.006793,confirmed,numeric,0,0,rel=+0.007 abs=-0.0054,v1
+MOGHIA/mn20,MOGHIA,Ti1-S2,S-Ti,paired,2.7010,2.7379,0.080510,0.072789,-0.007721,-0.095896,confirmed,numeric,0,0,rel=-0.096 abs=-0.0077,v1
+MOGHIA/mn20,MOGHIA,Ti1-O3,O-Ti,paired,1.8880,1.9387,0.537905,0.456020,-0.081885,-0.152229,confirmed,numeric,0,0,rel=-0.152 abs=-0.0819,v1
+MOGHIA/mn20,MOGHIA,Ti1-Cl4,Cl-Ti,paired,2.2259,2.2547,0.236781,0.217786,-0.018995,-0.080221,confirmed,numeric,0,0,rel=-0.080 abs=-0.0190,v1
+MOGHIA/mn20,MOGHIA,C5-Ti1,,absent,,,,,,,absent,none,0,0,absent,v1
+MOGHIA/mn20,MOGHIA,Ti1-S26,S-Ti,paired,2.7010,2.7379,0.080506,0.072790,-0.007716,-0.095842,confirmed,numeric,0,0,rel=-0.096 abs=-0.0077,v1
+MOGHIA/mn20,MOGHIA,Ti1-O27,O-Ti,paired,1.8880,1.9387,0.537923,0.456020,-0.081903,-0.152258,confirmed,numeric,0,0,rel=-0.152 abs=-0.0819,v1
+MOGHIA/mn20,MOGHIA,Ti1-Cl28,Cl-Ti,paired,2.2259,2.2547,0.236779,0.217786,-0.018994,-0.080216,confirmed,numeric,0,0,rel=-0.080 abs=-0.0190,v1
+MOGHIA/mn20,MOGHIA,C29-Ti1,,absent,,,,,,,absent,none,0,0,absent,v1
+NEQYOA/mn20,NEQYOA,Ti1-Cl2,Cl-Ti,paired,2.2792,2.2960,0.219585,0.205430,-0.014155,-0.064462,confirmed,numeric,0,0,rel=-0.064 abs=-0.0142,v1
+NEQYOA/mn20,NEQYOA,Ti1-Cl3,Cl-Ti,paired,2.2578,2.2814,0.216977,0.196518,-0.020459,-0.094290,confirmed,numeric,0,0,rel=-0.094 abs=-0.0205,v1
+NEQYOA/mn20,NEQYOA,Ti1-N4,N-Ti,paired,2.2068,2.2417,0.203102,0.183956,-0.019146,-0.094270,confirmed,numeric,0,0,rel=-0.094 abs=-0.0191,v1
+NEQYOA/mn20,NEQYOA,Ti1-O5,O-Ti,paired,1.9416,1.9888,0.474901,0.408384,-0.066517,-0.140065,confirmed,numeric,0,0,rel=-0.140 abs=-0.0665,v1
+NEQYOA/mn20,NEQYOA,Ti1-O6,O-Ti,paired,1.8250,1.8635,0.617312,0.544012,-0.073300,-0.118740,confirmed,numeric,0,0,rel=-0.119 abs=-0.0733,v1
+NEQYOA/mn20,NEQYOA,C21-Ti1,,absent,,,,,,,absent,none,0,0,absent,v1
+NEQYOA/mn20,NEQYOA,Ti1-O36,O-Ti,paired,2.2237,2.4094,0.223523,0.134225,-0.089299,-0.399505,confirmed,numeric,1,1,rel=-0.400 abs=-0.0893,v1
+PIWNAL/mn20,PIWNAL,Ti1-N2,N-Ti,paired,1.9450,1.9982,0.389254,0.339622,-0.049633,-0.127507,confirmed,numeric,0,0,rel=-0.128 abs=-0.0496,v1
+PIWNAL/mn20,PIWNAL,Ti1-C3,C-Ti,paired,2.3427,2.3685,0.164659,0.146835,-0.017824,-0.108250,confirmed,numeric,0,0,rel=-0.108 abs=-0.0178,v1
+PIWNAL/mn20,PIWNAL,Ti1-C4,C-Ti,lost,2.3690,2.4123,0.147232,,,,confirmed,topo,1,2,status=lost,v1
+PIWNAL/mn20,PIWNAL,Ti1-C5,C-Ti,paired,2.3762,2.4394,0.143061,0.124849,-0.018212,-0.127300,confirmed,numeric,0,0,rel=-0.127 abs=-0.0182,v1
+PIWNAL/mn20,PIWNAL,Ti1-C6,C-Ti,paired,2.3769,2.4469,0.144125,0.122449,-0.021676,-0.150395,confirmed,numeric,0,0,rel=-0.150 abs=-0.0217,v1
+PIWNAL/mn20,PIWNAL,Ti1-C7,C-Ti,lost,2.3686,2.4236,0.147301,,,,confirmed,topo,1,2,status=lost,v1
+PIWNAL/mn20,PIWNAL,Ti1-C21,C-Ti,paired,2.1065,2.1446,0.096251,0.082082,-0.014169,-0.147211,confirmed,numeric,0,0,rel=-0.147 abs=-0.0142,v1
+PIWNAL/mn20,PIWNAL,Ti1-C22,C-Ti,paired,2.1044,2.1455,0.095868,0.081493,-0.014374,-0.149939,confirmed,numeric,0,0,rel=-0.150 abs=-0.0144,v1
+PIWNAL/mn20,PIWNAL,C3-C4,C-C,paired,1.4343,1.4380,-0.752716,-0.745378,0.007338,-0.009749,confirmed,numeric,0,0,rel=-0.010 abs=+0.0073,v1
+PIWNAL/mn20,PIWNAL,C3-C7,C-C,paired,1.4343,1.4376,-0.752934,-0.747202,0.005732,-0.007613,confirmed,numeric,0,0,rel=-0.008 abs=+0.0057,v1
+PIWNAL/mn20,PIWNAL,C4-C5,C-C,paired,1.4308,1.4297,-0.768656,-0.776241,-0.007585,0.009868,confirmed,numeric,0,0,rel=+0.010 abs=-0.0076,v1
+PIWNAL/mn20,PIWNAL,C5-C6,C-C,paired,1.4432,1.4452,-0.742293,-0.742753,-0.000460,0.000620,confirmed,numeric,0,0,rel=+0.001 abs=-0.0005,v1
+PIWNAL/mn20,PIWNAL,C6-C7,C-C,paired,1.4306,1.4300,-0.769319,-0.776158,-0.006839,0.008889,confirmed,numeric,0,0,rel=+0.009 abs=-0.0068,v1
+QAGRUM/mn20,QAGRUM,Ti1-Cl2,Cl-Ti,paired,2.2322,2.2555,0.238711,0.224781,-0.013930,-0.058353,confirmed,numeric,0,0,rel=-0.058 abs=-0.0139,v1
+QAGRUM/mn20,QAGRUM,Ti1-Cl3,Cl-Ti,paired,2.2832,2.2998,0.218223,0.206577,-0.011647,-0.053370,confirmed,numeric,0,0,rel=-0.053 abs=-0.0116,v1
+QAGRUM/mn20,QAGRUM,Ti1-N5,N-Ti,paired,2.0865,2.1575,0.245458,0.203284,-0.042174,-0.171819,confirmed,numeric,0,0,rel=-0.172 abs=-0.0422,v1
+QAGRUM/mn20,QAGRUM,Ti1-N6,N-Ti,paired,2.0974,2.0838,0.241866,0.244339,0.002473,0.010224,confirmed,numeric,0,0,rel=+0.010 abs=+0.0025,v1
+QAGRUM/mn20,QAGRUM,Ti1-N7,N-Ti,paired,1.8859,1.9400,0.434494,0.381301,-0.053194,-0.122427,confirmed,numeric,0,0,rel=-0.122 abs=-0.0532,v1
+QAGRUM/mn20,QAGRUM,C8-Ti1,,absent,,,,,,,absent,none,0,0,absent,v1
+QAGRUM/mn20,QAGRUM,C21-Ti1,,absent,,,,,,,absent,none,0,0,absent,v1
+QIFWUZ/mn20,QIFWUZ,C27-Ti49,C-Ti,new,2.4315,2.4954,,0.113740,,,confirmed,topo,1,2,status=new,v1
+QIFWUZ/mn20,QIFWUZ,C29-Ti49,C-Ti,paired,2.4228,2.4871,0.136278,0.113386,-0.022891,-0.167975,confirmed,numeric,0,0,rel=-0.168 abs=-0.0229,v1
+QIFWUZ/mn20,QIFWUZ,C31-Ti49,C-Ti,paired,2.4163,2.5032,0.132343,0.109275,-0.023068,-0.174303,confirmed,numeric,0,0,rel=-0.174 abs=-0.0231,v1
+QIFWUZ/mn20,QIFWUZ,C33-Ti49,C-Ti,lost,2.4165,2.5227,0.135178,,,,confirmed,topo,1,2,status=lost,v1
+QIFWUZ/mn20,QIFWUZ,C35-Ti49,C-Ti,paired,2.4111,2.5047,0.128293,0.103733,-0.024561,-0.191440,confirmed,numeric,0,0,rel=-0.191 abs=-0.0246,v1
+QIFWUZ/mn20,QIFWUZ,C37-Ti49,C-Ti,new,2.4254,2.5303,,0.104261,,,confirmed,topo,1,2,status=new,v1
+QIFWUZ/mn20,QIFWUZ,C39-Ti49,C-Ti,paired,2.4238,2.5102,0.135534,0.108822,-0.026712,-0.197089,confirmed,numeric,0,0,rel=-0.197 abs=-0.0267,v1
+QIFWUZ/mn20,QIFWUZ,C41-Ti49,C-Ti,new,2.4265,2.5076,,0.108725,,,confirmed,topo,1,2,status=new,v1
+QIFWUZ/mn20,QIFWUZ,C43-Ti49,C-Ti,paired,2.4074,2.5173,0.129024,0.101668,-0.027356,-0.212019,confirmed,numeric,1,1,rel=-0.212 abs=-0.0274,v1
+QIFWUZ/mn20,QIFWUZ,C45-Ti49,C-Ti,paired,2.4194,2.5370,0.135265,0.103249,-0.032016,-0.236691,confirmed,numeric,1,1,rel=-0.237 abs=-0.0320,v1
+QIFWUZ/mn20,QIFWUZ,O47-Ti49,O-Ti,paired,1.9014,1.9302,0.514852,0.468371,-0.046481,-0.090280,confirmed,numeric,0,0,rel=-0.090 abs=-0.0465,v1
+QIFWUZ/mn20,QIFWUZ,O48-Ti49,O-Ti,paired,1.9030,1.9048,0.513247,0.511507,-0.001740,-0.003390,confirmed,numeric,0,0,rel=-0.003 abs=-0.0017,v1
+QIFWUZ/mn20,QIFWUZ,C27-C29,C-C,paired,1.4189,1.4203,-0.805824,-0.805426,0.000397,-0.000493,confirmed,numeric,0,0,rel=-0.000 abs=+0.0004,v1
+QIFWUZ/mn20,QIFWUZ,C27-C35,C-C,paired,1.4214,1.4210,-0.800643,-0.807229,-0.006586,0.008226,confirmed,numeric,0,0,rel=+0.008 abs=-0.0066,v1
+QIFWUZ/mn20,QIFWUZ,C29-C31,C-C,paired,1.4262,1.4251,-0.787076,-0.794313,-0.007237,0.009194,confirmed,numeric,0,0,rel=+0.009 abs=-0.0072,v1
+QIFWUZ/mn20,QIFWUZ,C31-C33,C-C,paired,1.4188,1.4177,-0.802028,-0.813239,-0.011211,0.013978,confirmed,numeric,0,0,rel=+0.014 abs=-0.0112,v1
+QIFWUZ/mn20,QIFWUZ,C33-C35,C-C,paired,1.4304,1.4285,-0.773411,-0.786567,-0.013156,0.017010,confirmed,numeric,0,0,rel=+0.017 abs=-0.0132,v1
+QIFWUZ/mn20,QIFWUZ,C37-C39,C-C,paired,1.4255,1.4233,-0.789560,-0.799746,-0.010186,0.012901,confirmed,numeric,0,0,rel=+0.013 abs=-0.0102,v1
+QIFWUZ/mn20,QIFWUZ,C37-C45,C-C,paired,1.4180,1.4183,-0.804436,-0.812476,-0.008040,0.009995,confirmed,numeric,0,0,rel=+0.010 abs=-0.0080,v1
+QIFWUZ/mn20,QIFWUZ,C39-C41,C-C,paired,1.4200,1.4216,-0.801778,-0.802149,-0.000371,0.000463,confirmed,numeric,0,0,rel=+0.000 abs=-0.0004,v1
+QIFWUZ/mn20,QIFWUZ,C41-C43,C-C,paired,1.4209,1.4193,-0.800775,-0.811530,-0.010755,0.013430,confirmed,numeric,0,0,rel=+0.013 abs=-0.0108,v1
+QIFWUZ/mn20,QIFWUZ,C43-C45,C-C,paired,1.4313,1.4292,-0.771034,-0.784381,-0.013347,0.017310,confirmed,numeric,0,0,rel=+0.017 abs=-0.0133,v1
+QOLPEM/mn20,QOLPEM,Ti1-I2,I-Ti,paired,2.6531,2.2051,0.081954,0.089467,0.007513,0.091676,confirmed,numeric,0,0,rel=+0.092 abs=+0.0075,v1
+QOLPEM/mn20,QOLPEM,Ti1-N3,N-Ti,paired,1.9956,2.0231,0.320967,0.322301,0.001333,0.004154,confirmed,numeric,0,0,rel=+0.004 abs=+0.0013,v1
+QOLPEM/mn20,QOLPEM,Ti1-N4,N-Ti,paired,2.0019,2.0349,0.313289,0.318161,0.004872,0.015553,confirmed,numeric,0,0,rel=+0.016 abs=+0.0049,v1
+QOLPEM/mn20,QOLPEM,Ti1-N5,N-Ti,paired,2.3291,2.3898,0.144423,0.138210,-0.006213,-0.043019,confirmed,numeric,0,0,rel=-0.043 abs=-0.0062,v1
+QOLPEM/mn20,QOLPEM,Ti1-N6,N-Ti,paired,1.8650,2.0781,0.445487,0.354800,-0.090687,-0.203568,confirmed,numeric,1,1,rel=-0.204 abs=-0.0907,v1
+QOLPEM/mn20,QOLPEM,C21-Ti1,,absent,,,,,,,absent,none,0,0,absent,v1
+QOLPEM/mn20,QOLPEM,C28-Ti1,,absent,,,,,,,absent,none,0,0,absent,v1
+RUGMUB/mn20,RUGMUB,Ti1-C2,C-Ti,paired,2.1477,2.1902,0.074367,0.063416,-0.010950,-0.147249,confirmed,numeric,0,0,rel=-0.147 abs=-0.0109,v1
+RUGMUB/mn20,RUGMUB,Ti1-C3,C-Ti,paired,2.1476,2.1902,0.074384,0.063408,-0.010975,-0.147551,confirmed,numeric,0,0,rel=-0.148 abs=-0.0110,v1
+RUGMUB/mn20,RUGMUB,Ti1-C4,C-Ti,paired,2.3350,2.3880,0.152974,0.133075,-0.019900,-0.130085,confirmed,numeric,0,0,rel=-0.130 abs=-0.0199,v1
+RUGMUB/mn20,RUGMUB,Ti1-C5,C-Ti,paired,2.3302,2.3857,0.152402,0.131964,-0.020438,-0.134109,confirmed,numeric,0,0,rel=-0.134 abs=-0.0204,v1
+RUGMUB/mn20,RUGMUB,C6-Ti1,,absent,,,,,,,absent,none,0,0,absent,v1
+RUGMUB/mn20,RUGMUB,C7-Ti1,,absent,,,,,,,absent,none,0,0,absent,v1
+RUGMUB/mn20,RUGMUB,C8-Ti1,,absent,,,,,,,absent,none,0,0,absent,v1
+RUGMUB/mn20,RUGMUB,Ti1-C9,C-Ti,paired,2.3302,2.3858,0.152412,0.131969,-0.020444,-0.134135,confirmed,numeric,0,0,rel=-0.134 abs=-0.0204,v1
+RUGMUB/mn20,RUGMUB,Ti1-C10,C-Ti,paired,2.3349,2.3879,0.152966,0.133070,-0.019896,-0.130068,confirmed,numeric,0,0,rel=-0.130 abs=-0.0199,v1
+RUGMUB/mn20,RUGMUB,C11-Ti1,,absent,,,,,,,absent,none,0,0,absent,v1
+RUGMUB/mn20,RUGMUB,C12-Ti1,,absent,,,,,,,absent,none,0,0,absent,v1
+RUGMUB/mn20,RUGMUB,C13-Ti1,,absent,,,,,,,absent,none,0,0,absent,v1
+RUGMUB/mn20,RUGMUB,C4-C5,C-C,paired,1.4600,1.4700,-0.648366,-0.626507,0.021859,-0.033713,confirmed,numeric,0,0,rel=-0.034 abs=+0.0219,v1
+RUGMUB/mn20,RUGMUB,C4-C8,C-C,paired,1.4320,1.4316,-0.747139,-0.752205,-0.005065,0.006780,confirmed,numeric,0,0,rel=+0.007 abs=-0.0051,v1
+RUGMUB/mn20,RUGMUB,C5-C6,C-C,paired,1.4309,1.4328,-0.750977,-0.749618,0.001358,-0.001809,confirmed,numeric,0,0,rel=-0.002 abs=+0.0014,v1
+RUGMUB/mn20,RUGMUB,C6-C7,C-C,paired,1.4194,1.4188,-0.809087,-0.813898,-0.004811,0.005946,confirmed,numeric,0,0,rel=+0.006 abs=-0.0048,v1
+RUGMUB/mn20,RUGMUB,C7-C8,C-C,paired,1.4197,1.4210,-0.808942,-0.807796,0.001146,-0.001417,confirmed,numeric,0,0,rel=-0.001 abs=+0.0011,v1
+RUGMUB/mn20,RUGMUB,C9-C10,C-C,paired,1.4600,1.4700,-0.648324,-0.626487,0.021837,-0.033683,confirmed,numeric,0,0,rel=-0.034 abs=+0.0218,v1
+RUGMUB/mn20,RUGMUB,C9-C13,C-C,paired,1.4309,1.4327,-0.751031,-0.749661,0.001370,-0.001824,confirmed,numeric,0,0,rel=-0.002 abs=+0.0014,v1
+RUGMUB/mn20,RUGMUB,C10-C11,C-C,paired,1.4320,1.4316,-0.747094,-0.752179,-0.005085,0.006806,confirmed,numeric,0,0,rel=+0.007 abs=-0.0051,v1
+RUGMUB/mn20,RUGMUB,C11-C12,C-C,paired,1.4197,1.4210,-0.808942,-0.807809,0.001134,-0.001402,confirmed,numeric,0,0,rel=-0.001 abs=+0.0011,v1
+RUGMUB/mn20,RUGMUB,C12-C13,C-C,paired,1.4194,1.4188,-0.809090,-0.813914,-0.004823,0.005961,confirmed,numeric,0,0,rel=+0.006 abs=-0.0048,v1
+SUPVOP/mn20,SUPVOP,Ti1-Cl2,Cl-Ti,paired,2.2729,2.2750,0.209762,0.205042,-0.004720,-0.022502,confirmed,numeric,0,0,rel=-0.023 abs=-0.0047,v1
+SUPVOP/mn20,SUPVOP,Ti1-Cl3,Cl-Ti,paired,2.2713,2.2772,0.209838,0.202714,-0.007125,-0.033953,confirmed,numeric,0,0,rel=-0.034 abs=-0.0071,v1
+SUPVOP/mn20,SUPVOP,Ti1-N4,N-Ti,paired,2.0374,2.0824,0.353069,0.314502,-0.038567,-0.109234,confirmed,numeric,0,0,rel=-0.109 abs=-0.0386,v1
+SUPVOP/mn20,SUPVOP,Ti1-N5,N-Ti,paired,2.0385,2.0738,0.351663,0.316704,-0.034959,-0.099411,confirmed,numeric,0,0,rel=-0.099 abs=-0.0350,v1
+SUPVOP/mn20,SUPVOP,Ti1-C6,C-Ti,paired,2.3819,2.4383,0.137441,0.117822,-0.019619,-0.142742,confirmed,numeric,0,0,rel=-0.143 abs=-0.0196,v1
+SUPVOP/mn20,SUPVOP,Ti1-C7,C-Ti,paired,2.3822,2.4351,0.140709,0.119788,-0.020921,-0.148685,confirmed,numeric,0,0,rel=-0.149 abs=-0.0209,v1
+SUPVOP/mn20,SUPVOP,Ti1-C8,C-Ti,paired,2.3529,2.4186,0.135336,0.116200,-0.019136,-0.141395,confirmed,numeric,0,0,rel=-0.141 abs=-0.0191,v1
+SUPVOP/mn20,SUPVOP,C9-Ti1,,absent,,,,,,,absent,none,0,0,absent,v1
+SUPVOP/mn20,SUPVOP,Ti1-C10,C-Ti,paired,2.3641,2.4300,0.135668,0.116122,-0.019545,-0.144068,confirmed,numeric,0,0,rel=-0.144 abs=-0.0195,v1
+SUPVOP/mn20,SUPVOP,C6-C7,C-C,paired,1.4315,1.4344,-0.780379,-0.776703,0.003676,-0.004710,confirmed,numeric,0,0,rel=-0.005 abs=+0.0037,v1
+SUPVOP/mn20,SUPVOP,C6-C10,C-C,paired,1.4390,1.4397,-0.762857,-0.764350,-0.001493,0.001957,confirmed,numeric,0,0,rel=+0.002 abs=-0.0015,v1
+SUPVOP/mn20,SUPVOP,C7-C8,C-C,paired,1.4377,1.4391,-0.765366,-0.764882,0.000484,-0.000633,confirmed,numeric,0,0,rel=-0.001 abs=+0.0005,v1
+SUPVOP/mn20,SUPVOP,C8-C9,C-C,paired,1.4347,1.4352,-0.768914,-0.773583,-0.004670,0.006073,confirmed,numeric,0,0,rel=+0.006 abs=-0.0047,v1
+SUPVOP/mn20,SUPVOP,C9-C10,C-C,paired,1.4338,1.4352,-0.770293,-0.772176,-0.001883,0.002444,confirmed,numeric,0,0,rel=+0.002 abs=-0.0019,v1
+TISHEI/mn100,TISHEI,Ti1-Cl2,Cl-Ti,paired,2.2301,2.1815,0.231402,0.260297,0.028895,0.124870,confirmed,numeric,0,0,rel=+0.125 abs=+0.0289,v1
+TISHEI/mn100,TISHEI,Ti1-Cl3,Cl-Ti,paired,2.2235,2.1807,0.233229,0.260716,0.027488,0.117857,confirmed,numeric,0,0,rel=+0.118 abs=+0.0275,v1
+TISHEI/mn100,TISHEI,Ti1-Cl4,Cl-Ti,paired,2.2202,2.1848,0.233781,0.251176,0.017395,0.074405,confirmed,numeric,0,0,rel=+0.074 abs=+0.0174,v1
+TISHEI/mn100,TISHEI,C5-Ti1,,absent,,,,,,,absent,none,0,0,absent,v1
+TISHEI/mn100,TISHEI,Ti1-C6,C-Ti,paired,2.3375,2.4492,0.146662,0.111594,-0.035069,-0.239110,confirmed,numeric,1,1,rel=-0.239 abs=-0.0351,v1
+TISHEI/mn100,TISHEI,Ti1-C7,C-Ti,paired,2.3471,2.4540,0.150653,0.115928,-0.034725,-0.230499,confirmed,numeric,1,1,rel=-0.230 abs=-0.0347,v1
+TISHEI/mn100,TISHEI,C8-Ti1,,absent,,,,,,,absent,none,0,0,absent,v1
+TISHEI/mn100,TISHEI,Ti1-C9,C-Ti,lost,2.4062,2.6182,0.128218,,,,pending,unknown,,,D 待定标签,v1
+TISHEI/mn100,TISHEI,C5-C6,C-C,paired,1.4237,1.3777,-0.791644,-0.951873,-0.160229,0.202401,confirmed,numeric,1,1,rel=+0.202 abs=-0.1602,v1
+TISHEI/mn100,TISHEI,C5-C9,C-C,paired,1.4320,1.4640,-0.775736,-0.702610,0.073126,-0.094267,confirmed,numeric,0,0,rel=-0.094 abs=+0.0731,v1
+TISHEI/mn100,TISHEI,C6-C7,C-C,paired,1.4267,1.4695,-0.783430,-0.674665,0.108766,-0.138833,confirmed,numeric,0,0,rel=-0.139 abs=+0.1088,v1
+TISHEI/mn100,TISHEI,C7-C8,C-C,paired,1.4222,1.3905,-0.798365,-0.907602,-0.109237,0.136826,confirmed,numeric,0,0,rel=+0.137 abs=-0.1092,v1
+TISHEI/mn100,TISHEI,C8-C9,C-C,paired,1.4335,1.4435,-0.770703,-0.755693,0.015010,-0.019475,confirmed,numeric,0,0,rel=-0.019 abs=+0.0150,v1
+TISHEI/mn20,TISHEI,Ti1-Cl2,Cl-Ti,paired,2.2301,2.2511,0.231402,0.217405,-0.013997,-0.060490,confirmed,numeric,0,0,rel=-0.060 abs=-0.0140,v1
+TISHEI/mn20,TISHEI,Ti1-Cl3,Cl-Ti,paired,2.2235,2.2479,0.233229,0.217872,-0.015356,-0.065843,confirmed,numeric,0,0,rel=-0.066 abs=-0.0154,v1
+TISHEI/mn20,TISHEI,Ti1-Cl4,Cl-Ti,paired,2.2202,2.2454,0.233781,0.217758,-0.016023,-0.068540,confirmed,numeric,0,0,rel=-0.069 abs=-0.0160,v1
+TISHEI/mn20,TISHEI,C5-Ti1,,absent,,,,,,,absent,none,0,0,absent,v1
+TISHEI/mn20,TISHEI,Ti1-C6,C-Ti,paired,2.3375,2.3789,0.146662,0.131523,-0.015139,-0.103225,confirmed,numeric,0,0,rel=-0.103 abs=-0.0151,v1
+TISHEI/mn20,TISHEI,Ti1-C7,C-Ti,paired,2.3471,2.3842,0.150653,0.135252,-0.015401,-0.102228,confirmed,numeric,0,0,rel=-0.102 abs=-0.0154,v1
+TISHEI/mn20,TISHEI,C8-Ti1,,absent,,,,,,,absent,none,0,0,absent,v1
+TISHEI/mn20,TISHEI,Ti1-C9,C-Ti,lost,2.4062,2.4764,0.128218,,,,confirmed,topo,1,2,status=lost,v1
+TISHEI/mn20,TISHEI,C5-C6,C-C,paired,1.4237,1.4248,-0.791644,-0.793257,-0.001613,0.002037,confirmed,numeric,0,0,rel=+0.002 abs=-0.0016,v1
+TISHEI/mn20,TISHEI,C5-C9,C-C,paired,1.4320,1.4347,-0.775736,-0.772653,0.003083,-0.003975,confirmed,numeric,0,0,rel=-0.004 abs=+0.0031,v1
+TISHEI/mn20,TISHEI,C6-C7,C-C,paired,1.4267,1.4246,-0.783430,-0.793251,-0.009820,0.012535,confirmed,numeric,0,0,rel=+0.013 abs=-0.0098,v1
+TISHEI/mn20,TISHEI,C7-C8,C-C,paired,1.4222,1.4239,-0.798365,-0.797875,0.000490,-0.000614,confirmed,numeric,0,0,rel=-0.001 abs=+0.0005,v1
+TISHEI/mn20,TISHEI,C8-C9,C-C,paired,1.4335,1.4363,-0.770703,-0.766834,0.003869,-0.005020,confirmed,numeric,0,0,rel=-0.005 abs=+0.0039,v1
+VAQXAN/mn20,VAQXAN,Ti1-Cl2,Cl-Ti,paired,2.2221,2.2586,0.237471,0.214524,-0.022946,-0.096628,confirmed,numeric,0,0,rel=-0.097 abs=-0.0229,v1
+VAQXAN/mn20,VAQXAN,Ti1-Cl3,Cl-Ti,paired,2.2220,2.2586,0.237522,0.214540,-0.022982,-0.096758,confirmed,numeric,0,0,rel=-0.097 abs=-0.0230,v1
+VAQXAN/mn20,VAQXAN,Ti1-O4,O-Ti,paired,1.8851,1.9258,0.543762,0.475297,-0.068465,-0.125910,confirmed,numeric,0,0,rel=-0.126 abs=-0.0685,v1
+VAQXAN/mn20,VAQXAN,C5-Ti1,,absent,,,,,,,absent,none,0,0,absent,v1
+VAQXAN/mn20,VAQXAN,Ti1-S15,S-Ti,paired,2.7291,2.7546,0.076842,0.071001,-0.005841,-0.076014,confirmed,numeric,0,0,rel=-0.076 abs=-0.0058,v1
+VAQXAN/mn20,VAQXAN,Ti1-S22,S-Ti,paired,2.7287,2.7545,0.076880,0.071020,-0.005860,-0.076220,confirmed,numeric,0,0,rel=-0.076 abs=-0.0059,v1
+VAQXAN/mn20,VAQXAN,C32-Ti1,,absent,,,,,,,absent,none,0,0,absent,v1
+VAQXAN/mn20,VAQXAN,Ti1-O33,O-Ti,paired,1.8853,1.9258,0.543492,0.475309,-0.068183,-0.125453,confirmed,numeric,0,0,rel=-0.125 abs=-0.0682,v1
+WILDON/mn20,WILDON,Ti1-O3,O-Ti,paired,1.8826,1.9075,0.526901,0.479208,-0.047693,-0.090516,confirmed,numeric,0,0,rel=-0.091 abs=-0.0477,v1
+WILDON/mn20,WILDON,Ti1-O5,O-Ti,paired,1.9283,1.9293,0.459866,0.449358,-0.010509,-0.022851,confirmed,numeric,0,0,rel=-0.023 abs=-0.0105,v1
+WILDON/mn20,WILDON,C8-Ti1,,absent,,,,,,,absent,none,0,0,absent,v1
+WILDON/mn20,WILDON,C10-Ti1,,absent,,,,,,,absent,none,0,0,absent,v1
+WILDON/mn20,WILDON,Ti1-C28,C-Ti,new,2.4065,2.5149,,0.103687,,,confirmed,topo,1,2,status=new,v1
+WILDON/mn20,WILDON,Ti1-C30,C-Ti,paired,2.4263,2.5164,0.136988,0.108352,-0.028636,-0.209039,confirmed,numeric,1,1,rel=-0.209 abs=-0.0286,v1
+WILDON/mn20,WILDON,C32-Ti1,,absent,,,,,,,absent,none,0,0,absent,v1
+WILDON/mn20,WILDON,Ti1-C34,C-Ti,paired,2.3892,2.5115,0.132131,0.100991,-0.031140,-0.235678,confirmed,numeric,1,1,rel=-0.236 abs=-0.0311,v1
+WILDON/mn20,WILDON,Ti1-C36,C-Ti,paired,2.3970,2.5119,0.140284,0.104256,-0.036027,-0.256817,confirmed,numeric,1,1,rel=-0.257 abs=-0.0360,v1
+WILDON/mn20,WILDON,Ti1-C38,C-Ti,lost,2.3960,2.5000,0.138829,,,,confirmed,topo,1,2,status=lost,v1
+WILDON/mn20,WILDON,Ti1-C40,C-Ti,paired,2.3966,2.4977,0.132977,0.104561,-0.028416,-0.213692,confirmed,numeric,1,1,rel=-0.214 abs=-0.0284,v1
+WILDON/mn20,WILDON,C42-Ti1,,absent,,,,,,,absent,none,0,0,absent,v1
+WILDON/mn20,WILDON,C44-Ti1,,absent,,,,,,,absent,none,0,0,absent,v1
+WILDON/mn20,WILDON,Ti1-C46,C-Ti,paired,2.3940,2.4846,0.134246,0.107673,-0.026573,-0.197942,confirmed,numeric,0,0,rel=-0.198 abs=-0.0266,v1
+WILDON/mn20,WILDON,C28-C30,C-C,paired,1.4284,1.4258,-0.784008,-0.796075,-0.012067,0.015391,confirmed,numeric,0,0,rel=+0.015 abs=-0.0121,v1
+WILDON/mn20,WILDON,C28-C36,C-C,paired,1.4177,1.4176,-0.804391,-0.813722,-0.009330,0.011599,confirmed,numeric,0,0,rel=+0.012 abs=-0.0093,v1
+WILDON/mn20,WILDON,C30-C32,C-C,paired,1.4189,1.4203,-0.805572,-0.806130,-0.000559,0.000693,confirmed,numeric,0,0,rel=+0.001 abs=-0.0006,v1
+WILDON/mn20,WILDON,C32-C34,C-C,paired,1.4221,1.4200,-0.797759,-0.811122,-0.013363,0.016751,confirmed,numeric,0,0,rel=+0.017 abs=-0.0134,v1
+WILDON/mn20,WILDON,C34-C36,C-C,paired,1.4339,1.4303,-0.763519,-0.781578,-0.018059,0.023652,confirmed,numeric,0,0,rel=+0.024 abs=-0.0181,v1
+WILDON/mn20,WILDON,C38-C40,C-C,paired,1.4294,1.4282,-0.773729,-0.785299,-0.011570,0.014953,confirmed,numeric,0,0,rel=+0.015 abs=-0.0116,v1
+WILDON/mn20,WILDON,C38-C46,C-C,paired,1.4222,1.4203,-0.793212,-0.807227,-0.014015,0.017669,confirmed,numeric,0,0,rel=+0.018 abs=-0.0140,v1
+WILDON/mn20,WILDON,C40-C42,C-C,paired,1.4233,1.4212,-0.793381,-0.806721,-0.013340,0.016814,confirmed,numeric,0,0,rel=+0.017 abs=-0.0133,v1
+WILDON/mn20,WILDON,C42-C44,C-C,paired,1.4186,1.4201,-0.806289,-0.806168,0.000120,-0.000149,confirmed,numeric,0,0,rel=-0.000 abs=+0.0001,v1
+WILDON/mn20,WILDON,C44-C46,C-C,paired,1.4261,1.4248,-0.787593,-0.796337,-0.008744,0.011102,confirmed,numeric,0,0,rel=+0.011 abs=-0.0087,v1
+WOQNOH/mn20,WOQNOH,Ti1-P2,P-Ti,paired,2.5578,2.6092,0.061631,0.054606,-0.007024,-0.113977,confirmed,numeric,0,0,rel=-0.114 abs=-0.0070,v1
+WOQNOH/mn20,WOQNOH,Ti1-Cl3,Cl-Ti,paired,2.3086,2.3289,0.197356,0.186479,-0.010877,-0.055112,confirmed,numeric,0,0,rel=-0.055 abs=-0.0109,v1
+WOQNOH/mn20,WOQNOH,Ti1-S4,S-Ti,paired,2.4450,2.4764,0.098302,0.089873,-0.008429,-0.085747,confirmed,numeric,0,0,rel=-0.086 abs=-0.0084,v1
+WOQNOH/mn20,WOQNOH,Ti1-Cl5,Cl-Ti,paired,2.2695,2.2992,0.215850,0.199486,-0.016364,-0.075813,confirmed,numeric,0,0,rel=-0.076 abs=-0.0164,v1
+WOQNOH/mn20,WOQNOH,Ti1-C14,C-Ti,paired,2.3874,2.4135,0.146304,0.138002,-0.008302,-0.056743,confirmed,numeric,0,0,rel=-0.057 abs=-0.0083,v1
+WOQNOH/mn20,WOQNOH,C38-Ti1,,absent,,,,,,,absent,none,0,0,absent,v1
+WOQNOH/mn20,WOQNOH,C40-Ti1,,absent,,,,,,,absent,none,0,0,absent,v1
+WOQNOH/mn20,WOQNOH,Ti1-C44,C-Ti,paired,2.3389,2.3546,0.148065,0.141041,-0.007025,-0.047442,confirmed,numeric,0,0,rel=-0.047 abs=-0.0070,v1
+WOQNOH/mn20,WOQNOH,Ti1-C46,C-Ti,paired,2.3491,2.3658,0.152366,0.145313,-0.007053,-0.046291,confirmed,numeric,0,0,rel=-0.046 abs=-0.0071,v1
+WOQNOH/mn20,WOQNOH,C14-C38,C-C,paired,1.4264,1.4272,-0.789445,-0.788825,0.000620,-0.000786,confirmed,numeric,0,0,rel=-0.001 abs=+0.0006,v1
+WOQNOH/mn20,WOQNOH,C14-C40,C-C,paired,1.4255,1.4259,-0.790143,-0.791243,-0.001100,0.001392,confirmed,numeric,0,0,rel=+0.001 abs=-0.0011,v1
+WOQNOH/mn20,WOQNOH,C38-C46,C-C,paired,1.4218,1.4221,-0.796305,-0.797672,-0.001367,0.001717,confirmed,numeric,0,0,rel=+0.002 abs=-0.0014,v1
+WOQNOH/mn20,WOQNOH,C40-C44,C-C,paired,1.4236,1.4248,-0.791137,-0.789148,0.001988,-0.002513,confirmed,numeric,0,0,rel=-0.003 abs=+0.0020,v1
+WOQNOH/mn20,WOQNOH,C44-C46,C-C,paired,1.4288,1.4289,-0.778684,-0.779289,-0.000605,0.000777,confirmed,numeric,0,0,rel=+0.001 abs=-0.0006,v1
+XISCAD/mn20,XISCAD,Ti1-Cl2,Cl-Ti,paired,2.2457,2.2511,0.230753,0.225938,-0.004816,-0.020869,confirmed,numeric,0,0,rel=-0.021 abs=-0.0048,v1
+XISCAD/mn20,XISCAD,Ti1-Cl3,Cl-Ti,paired,2.2715,2.2785,0.219230,0.211947,-0.007283,-0.033220,confirmed,numeric,0,0,rel=-0.033 abs=-0.0073,v1
+XISCAD/mn20,XISCAD,Ti1-N6,N-Ti,paired,1.9085,1.9634,0.380938,0.334652,-0.046287,-0.121507,confirmed,numeric,0,0,rel=-0.122 abs=-0.0463,v1
+XISCAD/mn20,XISCAD,Ti1-C7,C-Ti,paired,2.2992,2.3045,0.140077,0.130269,-0.009807,-0.070014,confirmed,numeric,0,0,rel=-0.070 abs=-0.0098,v1
+XISCAD/mn20,XISCAD,C8-Ti1,,absent,,,,,,,absent,none,0,0,absent,v1
+XISCAD/mn20,XISCAD,C9-Ti1,,absent,,,,,,,absent,none,0,0,absent,v1
+XISCAD/mn20,XISCAD,C14-Ti1,,absent,,,,,,,absent,none,0,0,absent,v1
+XISCAD/mn20,XISCAD,C15-Ti1,,absent,,,,,,,absent,none,0,0,absent,v1
+XISCAD/mn20,XISCAD,C7-C8,C-C,paired,1.4419,1.4481,-0.738071,-0.723923,0.014147,-0.019168,confirmed,numeric,0,0,rel=-0.019 abs=+0.0141,v1
+XISCAD/mn20,XISCAD,C7-C14,C-C,paired,1.4544,1.4613,-0.696395,-0.678523,0.017872,-0.025664,confirmed,numeric,0,0,rel=-0.026 abs=+0.0179,v1
+XISCAD/mn20,XISCAD,C8-C9,C-C,paired,1.4234,1.4239,-0.793612,-0.795103,-0.001491,0.001878,confirmed,numeric,0,0,rel=+0.002 abs=-0.0015,v1
+XISCAD/mn20,XISCAD,C9-C15,C-C,paired,1.4408,1.4395,-0.761409,-0.771133,-0.009724,0.012771,confirmed,numeric,0,0,rel=+0.013 abs=-0.0097,v1
+XISCAD/mn20,XISCAD,C14-C15,C-C,paired,1.4521,1.4497,-0.750997,-0.760609,-0.009612,0.012798,confirmed,numeric,0,0,rel=+0.013 abs=-0.0096,v1
+XUYCAV/mn20,XUYCAV,Ti1-Cl2,Cl-Ti,paired,2.2283,2.2497,0.240130,0.227485,-0.012645,-0.052658,excluded_bug,unknown,,,D 数据bug:XUYCAV,v1
+XUYCAV/mn20,XUYCAV,Ti1-Cl3,Cl-Ti,paired,2.2287,2.2513,0.239989,0.226683,-0.013306,-0.055445,excluded_bug,unknown,,,D 数据bug:XUYCAV,v1
+XUYCAV/mn20,XUYCAV,Ti1-S4,S-Ti,paired,2.3032,2.3158,0.124017,0.119515,-0.004502,-0.036302,excluded_bug,unknown,,,D 数据bug:XUYCAV,v1
+XUYCAV/mn20,XUYCAV,C5-Ti1,,absent,,,,,,,absent,none,0,0,absent,v1
+XUYCAV/mn20,XUYCAV,C6-Ti1,,absent,,,,,,,absent,none,0,0,absent,v1
+XUYCAV/mn20,XUYCAV,C7-Ti1,,absent,,,,,,,absent,none,0,0,absent,v1
+XUYCAV/mn20,XUYCAV,C8-Ti1,,absent,,,,,,,absent,none,0,0,absent,v1
+XUYCAV/mn20,XUYCAV,Ti1-C9,C-Ti,paired,2.3193,2.3238,0.147310,0.146575,-0.000735,-0.004988,excluded_bug,unknown,,,D 数据bug:XUYCAV,v1
+XUYCAV/mn20,XUYCAV,C5-C6,C-C,paired,1.4207,1.4218,-0.799634,-0.796963,0.002672,-0.003341,excluded_bug,unknown,,,D 数据bug:XUYCAV,v1
+XUYCAV/mn20,XUYCAV,C5-C9,C-C,paired,1.4279,1.4271,-0.778157,-0.781012,-0.002854,0.003668,excluded_bug,unknown,,,D 数据bug:XUYCAV,v1
+XUYCAV/mn20,XUYCAV,C6-C7,C-C,paired,1.4332,1.4314,-0.772576,-0.777912,-0.005336,0.006907,excluded_bug,unknown,,,D 数据bug:XUYCAV,v1
+XUYCAV/mn20,XUYCAV,C7-C8,C-C,paired,1.4207,1.4216,-0.799594,-0.797677,0.001917,-0.002397,excluded_bug,unknown,,,D 数据bug:XUYCAV,v1
+XUYCAV/mn20,XUYCAV,C8-C9,C-C,paired,1.4281,1.4276,-0.777824,-0.779744,-0.001920,0.002469,excluded_bug,unknown,,,D 数据bug:XUYCAV,v1
+YUPCIV/mn20,YUPCIV,Ti1-I2,I-Ti,paired,2.7382,2.3972,0.054178,0.168374,0.114197,2.107826,confirmed,numeric,1,2,rel=+2.108 abs=+0.1142,v1
+YUPCIV/mn20,YUPCIV,Ti1-I3,I-Ti,paired,2.7627,2.3891,0.051328,0.248063,0.196735,3.832909,confirmed,numeric,1,2,rel=+3.833 abs=+0.1967,v1
+YUPCIV/mn20,YUPCIV,C4-Ti1,,absent,,,,,,,absent,none,0,0,absent,v1
+YUPCIV/mn20,YUPCIV,Ti1-C5,C-Ti,paired,2.4020,2.4307,0.142204,0.125565,-0.016640,-0.117013,confirmed,numeric,0,0,rel=-0.117 abs=-0.0166,v1
+YUPCIV/mn20,YUPCIV,C6-Ti1,,absent,,,,,,,absent,none,0,0,absent,v1
+YUPCIV/mn20,YUPCIV,Ti1-C7,C-Ti,lost,2.3505,2.3653,0.144770,,,,pending,unknown,,,D 待定标签,v1
+YUPCIV/mn20,YUPCIV,Ti1-C8,C-Ti,paired,2.3442,2.3444,0.142652,0.136904,-0.005748,-0.040294,confirmed,numeric,0,0,rel=-0.040 abs=-0.0057,v1
+YUPCIV/mn20,YUPCIV,Ti1-C11,C-Ti,new,2.3818,2.3613,,0.133975,,,pending,unknown,,,D 待定标签,v1
+YUPCIV/mn20,YUPCIV,Ti1-C12,C-Ti,lost,2.3780,2.4056,0.136571,,,,pending,unknown,,,D 待定标签,v1
+YUPCIV/mn20,YUPCIV,Ti1-C13,C-Ti,paired,2.3999,2.4080,0.144625,0.133322,-0.011304,-0.078159,confirmed,numeric,0,0,rel=-0.078 abs=-0.0113,v1
+YUPCIV/mn20,YUPCIV,C14-Ti1,,absent,,,,,,,absent,none,0,0,absent,v1
+YUPCIV/mn20,YUPCIV,Ti1-C15,C-Ti,lost,2.3505,2.3448,0.136427,,,,pending,unknown,,,D 待定标签,v1
+YUPCIV/mn20,YUPCIV,C4-C5,C-C,paired,1.4245,1.4269,-0.799490,-0.782981,0.016510,-0.020650,confirmed,numeric,0,0,rel=-0.021 abs=+0.0165,v1
+YUPCIV/mn20,YUPCIV,C4-C8,C-C,paired,1.4266,1.4349,-0.781651,-0.742720,0.038932,-0.049807,confirmed,numeric,0,0,rel=-0.050 abs=+0.0389,v1
+YUPCIV/mn20,YUPCIV,C5-C6,C-C,paired,1.4203,1.4256,-0.810103,-0.780479,0.029624,-0.036568,confirmed,numeric,0,0,rel=-0.037 abs=+0.0296,v1
+YUPCIV/mn20,YUPCIV,C6-C7,C-C,paired,1.4186,1.4241,-0.813233,-0.784003,0.029230,-0.035942,confirmed,numeric,0,0,rel=-0.036 abs=+0.0292,v1
+YUPCIV/mn20,YUPCIV,C7-C8,C-C,paired,1.4419,1.4434,-0.738676,-0.727351,0.011325,-0.015331,confirmed,numeric,0,0,rel=-0.015 abs=+0.0113,v1
+YUPCIV/mn20,YUPCIV,C11-C12,C-C,paired,1.4254,1.4334,-0.787297,-0.753433,0.033864,-0.043013,confirmed,numeric,0,0,rel=-0.043 abs=+0.0339,v1
+YUPCIV/mn20,YUPCIV,C11-C15,C-C,paired,1.4375,1.4424,-0.753898,-0.729250,0.024648,-0.032694,confirmed,numeric,0,0,rel=-0.033 abs=+0.0246,v1
+YUPCIV/mn20,YUPCIV,C12-C13,C-C,paired,1.4301,1.4265,-0.784486,-0.782167,0.002319,-0.002956,confirmed,numeric,0,0,rel=-0.003 abs=+0.0023,v1
+YUPCIV/mn20,YUPCIV,C13-C14,C-C,paired,1.4150,1.4293,-0.821185,-0.762331,0.058854,-0.071669,confirmed,numeric,0,0,rel=-0.072 abs=+0.0589,v1
+YUPCIV/mn20,YUPCIV,C14-C15,C-C,paired,1.4241,1.4264,-0.799884,-0.776210,0.023673,-0.029596,confirmed,numeric,0,0,rel=-0.030 abs=+0.0237,v1
+ZIHDUR/mn20,ZIHDUR,Ti1-C2,C-Ti,paired,2.3759,2.4067,0.145918,0.132060,-0.013859,-0.094976,confirmed,numeric,0,0,rel=-0.095 abs=-0.0139,v1
+ZIHDUR/mn20,ZIHDUR,Ti1-C3,C-Ti,paired,2.3717,2.4127,0.140921,0.127509,-0.013411,-0.095168,confirmed,numeric,0,0,rel=-0.095 abs=-0.0134,v1
+ZIHDUR/mn20,ZIHDUR,Ti1-C4,C-Ti,paired,2.3694,2.4096,0.137472,0.124002,-0.013469,-0.097979,confirmed,numeric,0,0,rel=-0.098 abs=-0.0135,v1
+ZIHDUR/mn20,ZIHDUR,Ti1-C5,C-Ti,new,2.3841,2.4120,,0.127934,,,pending,unknown,,,D 待定标签,v1
+ZIHDUR/mn20,ZIHDUR,Ti1-C6,C-Ti,paired,2.3768,2.4145,0.137314,0.125302,-0.012012,-0.087477,confirmed,numeric,0,0,rel=-0.087 abs=-0.0120,v1
+ZIHDUR/mn20,ZIHDUR,Ti1-Cl7,Cl-Ti,paired,2.2844,2.3250,0.194500,0.173578,-0.020922,-0.107567,confirmed,numeric,0,0,rel=-0.108 abs=-0.0209,v1
+ZIHDUR/mn20,ZIHDUR,Ti1-Cl8,Cl-Ti,paired,2.2801,2.3189,0.195610,0.176339,-0.019271,-0.098517,confirmed,numeric,0,0,rel=-0.099 abs=-0.0193,v1
+ZIHDUR/mn20,ZIHDUR,Ti1-O9,O-Ti,paired,1.9288,1.9746,0.482783,0.415517,-0.067266,-0.139330,confirmed,numeric,0,0,rel=-0.139 abs=-0.0673,v1
+ZIHDUR/mn20,ZIHDUR,Ti1-N10,N-Ti,paired,2.2548,2.2870,0.197852,0.180822,-0.017030,-0.086074,confirmed,numeric,0,0,rel=-0.086 abs=-0.0170,v1
+ZIHDUR/mn20,ZIHDUR,C2-C3,C-C,paired,1.4212,1.4240,-0.795737,-0.792110,0.003627,-0.004558,confirmed,numeric,0,0,rel=-0.005 abs=+0.0036,v1
+ZIHDUR/mn20,ZIHDUR,C2-C6,C-C,paired,1.4272,1.4278,-0.784653,-0.786560,-0.001906,0.002430,confirmed,numeric,0,0,rel=+0.002 abs=-0.0019,v1
+ZIHDUR/mn20,ZIHDUR,C3-C4,C-C,paired,1.4272,1.4256,-0.785668,-0.794734,-0.009066,0.011540,confirmed,numeric,0,0,rel=+0.012 abs=-0.0091,v1
+ZIHDUR/mn20,ZIHDUR,C4-C5,C-C,paired,1.4237,1.4266,-0.795795,-0.791859,0.003936,-0.004946,confirmed,numeric,0,0,rel=-0.005 abs=+0.0039,v1
+ZIHDUR/mn20,ZIHDUR,C5-C6,C-C,paired,1.4236,1.4236,-0.794286,-0.798578,-0.004291,0.005403,confirmed,numeric,0,0,rel=+0.005 abs=-0.0043,v1
