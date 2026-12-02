@@ -1,0 +1,75 @@
+<svg viewBox="0 0 680 504" width="100%" role="img" xmlns="http://www.w3.org/2000/svg">
+<title>qchem-eval 项目架构（v0.15 口径）</title>
+<desc>仓库包含两条互不共享代码的子系统：左侧为 Gaussian 日志质量检查的 Python 包与 CLI，右侧为 QTAIM 描述符评测的六层离线管线，复核层回写标签。</desc>
+<defs>
+<marker id="ar" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+<path d="M2 1L8 5L2 9" fill="none" stroke="#5F5E5A" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+</marker>
+<marker id="arA" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+<path d="M2 1L8 5L2 9" fill="none" stroke="#854F0B" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+</marker>
+</defs>
+
+<text x="40" y="48" font-family="system-ui,sans-serif" font-size="13" font-weight="500" fill="#2C2C2A">子系统 A · 日志质量检查</text>
+<text x="290" y="48" font-family="system-ui,sans-serif" font-size="13" font-weight="500" fill="#2C2C2A">子系统 B · 描述符评测</text>
+
+<rect x="40" y="64" width="210" height="40" rx="8" fill="#E1F5EE" stroke="#0F6E56" stroke-width="0.5"/>
+<text x="56" y="79" dominant-baseline="central" font-family="system-ui,sans-serif" font-size="13" font-weight="500" fill="#04342C">Gaussian 日志</text>
+<text x="56" y="94" dominant-baseline="central" font-family="system-ui,sans-serif" font-size="12" fill="#0F6E56">.log / .out，单份或批量</text>
+
+<rect x="40" y="124" width="210" height="40" rx="8" fill="#E1F5EE" stroke="#0F6E56" stroke-width="0.5"/>
+<text x="56" y="139" dominant-baseline="central" font-family="system-ui,sans-serif" font-size="13" font-weight="500" fill="#04342C">解析 → CalcData</text>
+<text x="56" y="154" dominant-baseline="central" font-family="system-ui,sans-serif" font-size="12" fill="#0F6E56">单遍流式，1–2 M 行/秒</text>
+
+<rect x="40" y="184" width="210" height="40" rx="8" fill="#E1F5EE" stroke="#0F6E56" stroke-width="0.5"/>
+<text x="56" y="199" dominant-baseline="central" font-family="system-ui,sans-serif" font-size="13" font-weight="500" fill="#04342C">规则 39 + 签名 28</text>
+<text x="56" y="214" dominant-baseline="central" font-family="system-ui,sans-serif" font-size="12" fill="#0F6E56">四态 hit/miss/unknown/na</text>
+
+<rect x="40" y="244" width="210" height="40" rx="8" fill="#E1F5EE" stroke="#0F6E56" stroke-width="0.5"/>
+<text x="56" y="259" dominant-baseline="central" font-family="system-ui,sans-serif" font-size="13" font-weight="500" fill="#04342C">引擎 → EvalResult</text>
+<text x="56" y="274" dominant-baseline="central" font-family="system-ui,sans-serif" font-size="12" fill="#0F6E56">判定 · 评分 · 动作 · 退出码</text>
+
+<path d="M145 104 L145 120" fill="none" stroke="#5F5E5A" stroke-width="1.5" marker-end="url(#ar)"/>
+<path d="M145 164 L145 180" fill="none" stroke="#5F5E5A" stroke-width="1.5" marker-end="url(#ar)"/>
+<path d="M145 224 L145 240" fill="none" stroke="#5F5E5A" stroke-width="1.5" marker-end="url(#ar)"/>
+
+<rect x="290" y="64" width="350" height="40" rx="8" fill="#E1F5EE" stroke="#0F6E56" stroke-width="0.5"/>
+<text x="306" y="79" dominant-baseline="central" font-family="system-ui,sans-serif" font-size="13" font-weight="500" fill="#04342C">采集（服务器）</text>
+<text x="306" y="94" dominant-baseline="central" font-family="system-ui,sans-serif" font-size="12" fill="#0F6E56">PBE0 单点 + Multiwfn QTAIM</text>
+
+<rect x="290" y="124" width="350" height="40" rx="8" fill="#E1F5EE" stroke="#0F6E56" stroke-width="0.5"/>
+<text x="306" y="139" dominant-baseline="central" font-family="system-ui,sans-serif" font-size="13" font-weight="500" fill="#04342C">解析与配对</text>
+<text x="306" y="154" dominant-baseline="central" font-family="system-ui,sans-serif" font-size="12" fill="#0F6E56">eval_table · scope（按几何定单元）</text>
+
+<rect x="290" y="184" width="350" height="40" rx="8" fill="#E1F5EE" stroke="#0F6E56" stroke-width="0.5"/>
+<text x="306" y="199" dominant-baseline="central" font-family="system-ui,sans-serif" font-size="13" font-weight="500" fill="#04342C">标签</text>
+<text x="306" y="214" dominant-baseline="central" font-family="system-ui,sans-serif" font-size="12" fill="#0F6E56">units.py：四态 + 三标签，唯一出口</text>
+
+<rect x="290" y="244" width="350" height="40" rx="8" fill="#FAEEDA" stroke="#854F0B" stroke-width="0.5"/>
+<text x="306" y="259" dominant-baseline="central" font-family="system-ui,sans-serif" font-size="13" font-weight="500" fill="#412402">复核取证</text>
+<text x="306" y="274" dominant-baseline="central" font-family="system-ui,sans-serif" font-size="12" fill="#854F0B">audit_graph · chk_cpfile · label_verdict</text>
+
+<rect x="290" y="304" width="350" height="40" rx="8" fill="#E1F5EE" stroke="#0F6E56" stroke-width="0.5"/>
+<text x="306" y="319" dominant-baseline="central" font-family="system-ui,sans-serif" font-size="13" font-weight="500" fill="#04342C">排序</text>
+<text x="306" y="334" dominant-baseline="central" font-family="system-ui,sans-serif" font-size="12" fill="#0F6E56">two_track 特征 · 规则 · LR（按分子留一）</text>
+
+<rect x="290" y="364" width="350" height="40" rx="8" fill="#E1F5EE" stroke="#0F6E56" stroke-width="0.5"/>
+<text x="306" y="379" dominant-baseline="central" font-family="system-ui,sans-serif" font-size="13" font-weight="500" fill="#04342C">评估</text>
+<text x="306" y="394" dominant-baseline="central" font-family="system-ui,sans-serif" font-size="12" fill="#0F6E56">topk_tasks · budget_* · 2000 次随机</text>
+
+<path d="M465 104 L465 120" fill="none" stroke="#5F5E5A" stroke-width="1.5" marker-end="url(#ar)"/>
+<path d="M465 164 L465 180" fill="none" stroke="#5F5E5A" stroke-width="1.5" marker-end="url(#ar)"/>
+<path d="M465 224 L465 240" fill="none" stroke="#5F5E5A" stroke-width="1.5" marker-end="url(#ar)"/>
+<path d="M465 284 L465 300" fill="none" stroke="#5F5E5A" stroke-width="1.5" marker-end="url(#ar)"/>
+<path d="M465 344 L465 360" fill="none" stroke="#5F5E5A" stroke-width="1.5" marker-end="url(#ar)"/>
+
+<path d="M290 266 L272 266 L272 204 L290 204" fill="none" stroke="#854F0B" stroke-width="1.5" stroke-dasharray="4 3" marker-end="url(#arA)"/>
+
+<rect x="40" y="432" width="280" height="52" rx="12" fill="#E1F5EE" stroke="#0F6E56" stroke-width="0.5" stroke-dasharray="5 4"/>
+<text x="58" y="450" dominant-baseline="central" font-family="system-ui,sans-serif" font-size="13" font-weight="500" fill="#04342C">docs/</text>
+<text x="58" y="468" dominant-baseline="central" font-family="system-ui,sans-serif" font-size="12" fill="#0F6E56">v0.1–v0.15 评测表 · 图 · 调研</text>
+
+<rect x="360" y="432" width="280" height="52" rx="12" fill="#E1F5EE" stroke="#0F6E56" stroke-width="0.5" stroke-dasharray="5 4"/>
+<text x="378" y="450" dominant-baseline="central" font-family="system-ui,sans-serif" font-size="13" font-weight="500" fill="#04342C">field_test/eval_out_v2/</text>
+<text x="378" y="468" dominant-baseline="central" font-family="system-ui,sans-serif" font-size="12" fill="#0F6E56">表 · 分数 · 审计记录 · manifest</text>
+</svg>
